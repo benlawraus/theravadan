@@ -9022,10 +9022,19 @@
 "texts":{
 "patton":{
 "sa1:0.1":{
-"verse":"Related Discourses 1 "
+"verse":"The Related Discourses "
 },
 "sa1:0.2":{
-"verse":"1-4. Impermanent, Painful, Empty, and Not Self "
+"verse":"Fascicle 1 of the Related Discourses "
+},
+"sa1:0.3":{
+"verse":"Translated by the Indian Tripiṭa Guṇabhadra during the [Liu] Song dynasty (ca. 435–443) "
+},
+"sa1:0.4":{
+"verse":"1. The Aggregates "
+},
+"sa1:0.5":{
+"verse":"1-4 (1). Impermanent, Painful, Empty, and Not Self "
 },
 "sa1:1.1":{
 "verse":"Thus I have heard: "
@@ -9040,46 +9049,46 @@
 "verse":"“You should observe that form is [1] impermanent … [2] painful … [3] empty … [4] not self. "
 },
 "sa1:2.3":{
-"verse":"Such observation then is right view. "
+"verse":"Observing it in this way is right view. "
 },
 "sa1:2.4":{
 "verse":"Correctly observing it gives rise to disillusionment. "
 },
 "sa1:2.5":{
-"verse":"Being disillusioned, delight and greed [for form] will end. "
+"verse":"When someone is disillusioned, delight and greed end. "
 },
 "sa1:2.6":{
-"verse":"When delight and greed [for form] have ended, that’s said to be the mind’s liberation. "
+"verse":"When delight and greed end, I say one’s mind is liberated. "
 },
 "sa1:3.1":{
-"verse":"“Thus observe that feeling … perception … volition … consciousness is [1] impermanent … [2] painful … [3] empty … [4] not self. "
+"verse":"“Thus observe that feeling … conception … volition … awareness is [1] impermanent … [2] painful … [3] empty … [4] not self. "
 },
 "sa1:3.2":{
-"verse":"Such observation then is right view. "
+"verse":"Observing it in this way is right view. "
 },
 "sa1:3.3":{
 "verse":"Correctly observing it gives rise to disillusionment. "
 },
 "sa1:3.4":{
-"verse":"Being disillusioned, delight and greed [for consciousness] will end. "
+"verse":"When someone is disillusioned, delight and greed end. "
 },
 "sa1:3.5":{
-"verse":"When delight and greed [for consciousness] have ended, that’s said to be the mind’s liberation. "
+"verse":"When delight and greed end, I say one’s mind is liberated. "
 },
 "sa1:4.1":{
-"verse":"“Thus, monks, someone wanting to realize the mind’s liberation for themselves then can realize it: "
+"verse":"“In this way, monks, someone who wants to realize the mind’s liberation for themselves can realize: "
 },
 "sa1:4.2":{
-"verse":"‘My births have been ended, the religious practice has been established, and the task has been accomplished. "
+"verse":"‘My births have been ended, the religious practice has been established, and the task has been accomplished.’ "
 },
 "sa1:4.3":{
-"verse":"I myself know that I won’t be subject to a later existence.’” "
+"verse":"They themselves know they won’t be subject to a later existence.” "
 },
 "sa1:5.1":{
-"verse":"When the monks heard what the Buddha taught, they rejoiced and approved. "
+"verse":"(Like “observe … impermanent,” “pain,” “emptiness,” and “not self” are taught in the same way.) "
 },
 "sa1:6.1":{
-"verse":""
+"verse":"When the monks heard what the Buddha taught, they rejoiced and approved. "
 }
 }
 }
@@ -9089,10 +9098,13 @@
 "texts":{
 "patton":{
 "sa2:0.1":{
-"verse":"Related Discourses 1 "
+"verse":"The Related Discourses "
 },
 "sa2:0.2":{
-"verse":"5. Correctly Contemplated "
+"verse":"1. The Aggregates "
+},
+"sa2:0.3":{
+"verse":"5 (2). Correctly Contemplated "
 },
 "sa2:1.1":{
 "verse":"Thus I have heard: "
@@ -9104,39 +9116,42 @@
 "verse":"It was then that the Bhagavān addressed the monks, "
 },
 "sa2:2.2":{
-"verse":"“You must correctly contemplate form, observing that form is impermanent, and truly know it. "
+"verse":"“One should correctly contemplate form, observe that form is impermanent, and truly know it. "
 },
 "sa2:2.3":{
 "verse":"Why is that? "
 },
 "sa2:2.4":{
-"verse":"Monks, when form is correctly contemplated, observed to be impermanent and truly known, that stops desire and greed for form. "
+"verse":"Monks, when someone correctly contemplates form, observes it to be impermanent, and truly knows it, they stop desire and greed for form. "
 },
 "sa2:2.5":{
-"verse":"When desire and greed [for form] are stopped, that’s said to be the mind’s liberation. "
+"verse":"When someone stops desire and greed, I say their mind is liberated. "
 },
 "sa2:3.1":{
-"verse":"“Thus, you should correctly contemplate feeling … perception … volition … consciousness, observe that consciousness is impermanent, and truly know it. "
+"verse":"“Thus, one should correctly contemplate feeling … conception … volition … awareness, observe that awareness is impermanent, and truly know it. "
 },
 "sa2:3.2":{
 "verse":"Why is that? "
 },
 "sa2:3.3":{
-"verse":"When consciousness is correctly contemplated, observed to be impermanent, and truly known, that stops desire and greed for consciousness. "
+"verse":"When someone correctly contemplates awareness, observes it to be impermanent[, and truly knows it], they stop desire and greed for awareness. "
 },
 "sa2:3.4":{
-"verse":"When desire and greed for it are stopped, that’s said to be the mind’s liberation. "
+"verse":"When someone stops desire and greed, I say their mind is liberated. "
 },
 "sa2:4.1":{
-"verse":"“Thus, someone wanting to realize the mind’s liberation for themselves can then realize it: "
+"verse":"“In this way, someone who wants to realize the mind’s liberation for themselves can realize: "
 },
 "sa2:4.2":{
-"verse":"‘My births have been ended, the religious practice has been established, and the task has been accomplished. "
+"verse":"‘My births have been ended, the religious practice has been established, and the task has been accomplished.’ "
 },
 "sa2:4.3":{
-"verse":"I myself know that I won’t be subject to a later existence.’” "
+"verse":"They themselves know they won’t be subject to a later existence.” "
 },
 "sa2:5.1":{
+"verse":""
+},
+"sa2:6.1":{
 "verse":"When the monks heard what the Buddha taught, they rejoiced and approved. "
 }
 }
@@ -9147,10 +9162,13 @@
 "texts":{
 "patton":{
 "sa3:0.1":{
-"verse":"Related Discourses 1 "
+"verse":"The Related Discourses "
 },
 "sa3:0.2":{
-"verse":"6. Not Knowing "
+"verse":"1. The Aggregates "
+},
+"sa3:0.3":{
+"verse":"6 (3). Not Knowing "
 },
 "sa3:1.1":{
 "verse":"Thus I have heard: "
@@ -9162,16 +9180,16 @@
 "verse":"It was then that the Bhagavān addressed the monks, "
 },
 "sa3:2.2":{
-"verse":"“When you don’t know or understand form and don’t stop or become free of desire for it, it’s not possible to stop suffering. "
+"verse":"“When one doesn’t know or understand form and doesn’t stop or become free of desire for it, it’s not possible to stop suffering. "
 },
 "sa3:2.3":{
-"verse":"Thus, when you don’t know or understand feeling … perception … volition … consciousness and don’t stop or become free of desire for it, it’s not possible to stop suffering. "
+"verse":"Thus, when one doesn’t know or understand feeling … conception … volition … awareness and doesn’t stop or become free of desire for it, it’s not possible to stop suffering. "
 },
 "sa3:3.1":{
-"verse":"“Monks, if you know and understand form and stop and become free of desire for it, it’s possible to end suffering. "
+"verse":"“Monks, if someone knows and understands form and stops and becomes free of desire for it, it’s possible to stop suffering. "
 },
 "sa3:3.2":{
-"verse":"Thus, if you know and understand feeling … perception … volition … consciousness and stop and become free of desire for it, it’s possible to end suffering.” "
+"verse":"Thus, if someone knows and understands feeling … conception … volition … awareness and stops and becomes free of desire for it, it’s possible to end suffering.” "
 },
 "sa3:4.1":{
 "verse":"When the monks heard what the Buddha taught, they rejoiced and approved. "
@@ -9184,13 +9202,16 @@
 "texts":{
 "patton":{
 "sa4:0.1":{
-"verse":"Related Discourses 1 "
+"verse":"The Related Discourses "
 },
 "sa4:0.2":{
-"verse":"7. Not Knowing (2) "
+"verse":"1. The Aggregates "
+},
+"sa4:0.3":{
+"verse":"7 (4). Not Knowing (2) "
 },
 "sa4:1.1":{
-"verse":"Thus I have I heard: "
+"verse":"Thus I have heard: "
 },
 "sa4:1.2":{
 "verse":"One time, the Buddha was staying at Anāthapiṇḍada’s Park in Jeta’s Grove of Śrāvastī. "
@@ -9199,19 +9220,19 @@
 "verse":"It was then that the Bhagavān addressed the monks, "
 },
 "sa4:2.2":{
-"verse":"“When you don’t know or understanding form and don’t stop or become free of desire for it, the mind isn’t liberated, and it isn’t possible to transcend the fear of birth, old age, illness, and death. "
+"verse":"“When one doesn’t know and understand form and doesn’t stop and become free of desire for it, their mind isn’t liberated, and then they can’t transcend the fear of birth, old age, illness, and death. "
 },
 "sa4:2.3":{
-"verse":"Thus, when you don’t know or understanding feeling … perception … volition … consciousness and don’t stop or become free of desire for it, the mind isn’t liberated, and it isn’t possible to transcend the fear of birth, old age, illness, and death. "
+"verse":"Thus, when one doesn’t know and understand feeling … conception … volition … awareness and doesn’t stop and become free of desire for it, their mind isn’t liberated, and then they can’t transcend the fear of birth, old age, illness, and death. "
 },
 "sa4:3.1":{
-"verse":"“Monks, if you know and understand form and stop and become free of desire for it, the mind is liberated, and it’s possible to transcend the fear of birth, old age, illness, and death. "
+"verse":"“Monks, if someone knows and understands form and stops and becomes free of desire for it, their mind is liberated, and then they can transcend the fear of birth, old age, illness, and death. "
 },
 "sa4:3.2":{
-"verse":"Thus, if you know and understand feeling … perception … volition … consciousness and stop and become free of desire for it, the mind is liberated, and it’s possible to transcend the fear of birth, old age, illness, and death.” "
+"verse":"Thus, if someone knows and understands feeling … perception … volition … awareness and stops and becomes free of desire for it, their mind is liberated, and then they can transcend the fear of birth, old age, illness, and death.” "
 },
 "sa4:4.1":{
-"verse":"When the monks who heard what the Buddha taught, they rejoiced and approved. "
+"verse":"When the monks heard what the Buddha taught, they rejoiced and approved. "
 }
 }
 }
@@ -9221,10 +9242,13 @@
 "texts":{
 "patton":{
 "sa5:0.1":{
-"verse":"Related Discourses 1 "
+"verse":"The Related Discourses "
 },
 "sa5:0.2":{
-"verse":"8. Not Knowing (3) "
+"verse":"1. The Aggregates "
+},
+"sa5:0.3":{
+"verse":"8 (5). Not Knowing (3) "
 },
 "sa5:1.1":{
 "verse":"Thus I have heard: "
@@ -9236,21 +9260,24 @@
 "verse":"It was then that the Bhagavān addressed the monks, "
 },
 "sa5:2.2":{
-"verse":"“When you don’t know or understand form and don’t become free of desire for it, the mind isn’t liberated. "
+"verse":"“When one doesn’t know and understand form and doesn’t become free of desire for it, their mind isn’t liberated. Their mind not being liberated, they can’t stop suffering. "
 },
 "sa5:2.3":{
-"verse":"When the mind isn’t liberated, it’s not possible to stop suffering. "
-},
-"sa5:2.4":{
-"verse":"Thus, when you don’t know or understand feeling … perception … volition … consciousness and don’t become free of desire for it, the mind isn’t liberated, and it’s not possible to stop suffering. "
+"verse":"Thus, when one doesn’t know and understand feeling … conception … volition … awareness and doesn’t become free of desire for it, their mind isn’t liberated, and then they can’t stop suffering. "
 },
 "sa5:3.1":{
-"verse":"“Monks, if you know and understand form and become free of desire for it, the mind is liberated, and it’s possible to stop suffering. "
-},
-"sa5:3.2":{
-"verse":"Thus, if you know and understand feeling … perception … volition … consciousness and become free of desire for it, the mind is liberated, and it’s possible to stop suffering.” "
+"verse":""
 },
 "sa5:4.1":{
+"verse":""
+},
+"sa5:5.1":{
+"verse":"“Monks, if someone knows and understands form and becomes free of desire for it, their mind is liberated, and then they can stop suffering. "
+},
+"sa5:5.2":{
+"verse":"Thus, if someone knows and understands feeling … conception … volition … awareness and becomes free of desire for it, their mind is liberated, and then they can stop suffering.” "
+},
+"sa5:6.1":{
 "verse":"When the monks heard what the Buddha taught, they rejoiced and approved. "
 }
 }
@@ -9261,10 +9288,13 @@
 "texts":{
 "patton":{
 "sa6:0.1":{
-"verse":"Related Discourses 1 "
+"verse":"The Related Discourses "
 },
 "sa6:0.2":{
-"verse":"9. Not Knowing (4) "
+"verse":"1. The Aggregates "
+},
+"sa6:0.3":{
+"verse":"9 (6). Not Knowing (4) "
 },
 "sa6:1.1":{
 "verse":"Thus I have heard: "
@@ -9276,16 +9306,16 @@
 "verse":"It was then that the Bhagavān addressed the monks, "
 },
 "sa6:2.2":{
-"verse":"“When you don’t know or understand form and don’t become free of desire for it, the mind isn’t liberated, and it’s not possible to transcend the fear of birth, old age, illness, and death. "
+"verse":"“When one doesn’t know or understand form and doesn’t become free of desire for it, their mind isn’t liberated, and then they can’t transcend the fear of birth, old age, illness, and death. "
 },
 "sa6:2.3":{
-"verse":"Thus, when you don’t know or understand feeling … perception … volition … consciousness and don’t become free of desire for it, the mind isn’t liberated, and it’s not possible to transcend the fear of birth, old age, illness, and death. "
+"verse":"Thus, when one doesn’t know or understand feeling … conception … volition … awareness and doesn’t become free of desire for it, their mind isn’t liberated, and then they can’t transcend the fear of birth, old age, illness, and death. "
 },
 "sa6:3.1":{
-"verse":"“Monks, if you know and understand form and become free of desire for it, the mind is liberated, and it’s possible to transcend the fear of birth, old age, illness, and death. "
+"verse":"“Monks, if someone knows and understands form and becomes free of desire for it, their mind is liberated, and then they can transcend the fear of birth, old age, illness, and death. "
 },
 "sa6:3.2":{
-"verse":"Thus, if you know and understand feeling … perception … volition … consciousness and become free of desire for it, the mind is liberated, and it’s possible to transcend the fear of birth, old age, illness, and death.” "
+"verse":"Thus, if someone knows and understands feeling … conception … volition … awareness and becomes free of desire for it, their mind is liberated, and then they can transcend the fear of birth, old age, illness, and death.” "
 },
 "sa6:4.1":{
 "verse":"When the monks heard what the Buddha taught, they rejoiced and approved. "
@@ -9298,10 +9328,13 @@
 "texts":{
 "patton":{
 "sa7:0.1":{
-"verse":"Related Discourses 1 "
+"verse":"The Related Discourses "
 },
 "sa7:0.2":{
-"verse":"10. Delighting in Form "
+"verse":"1. The Aggregates "
+},
+"sa7:0.3":{
+"verse":"10 (7). Delighting in Form "
 },
 "sa7:1.1":{
 "verse":"Thus I have heard: "
@@ -9313,42 +9346,45 @@
 "verse":"It was then that the Bhagavān addressed the monks, "
 },
 "sa7:2.2":{
-"verse":"“When you delight in form, you delight in suffering. "
+"verse":"“When one delights in form, they delight in suffering. "
 },
 "sa7:2.3":{
-"verse":"Delighting in suffering, it’s not possible to be liberated from suffering. "
+"verse":"When one delights in suffering, they can’t be liberated from suffering. "
 },
 "sa7:2.4":{
-"verse":"Thus, when you delight in feeling … perception … volition … consciousness, you delight in suffering. "
+"verse":"Thus, when one delights in feeling … conception … volition … awareness, they delight in suffering. "
 },
 "sa7:2.5":{
-"verse":"Delighting in suffering, it’s not possible to be liberated from suffering. "
+"verse":"When one delights in suffering, they can’t be liberated from suffering. "
 },
 "sa7:3.1":{
-"verse":"“Monks, when you don’t delight in form, you don’t delight in suffering. "
+"verse":"“Monks, when someone doesn’t delight in form, they don’t delight in suffering. "
 },
 "sa7:3.2":{
-"verse":"Not delighting in suffering, it’s possible to be liberated from suffering. "
+"verse":"When someone doesn’t delight in suffering, they can be liberated from suffering. "
 },
 "sa7:3.3":{
-"verse":"Thus, when you don’t delight in feeling … perception … volition … consciousness, you don’t delight in suffering. "
+"verse":"Thus, when someone doesn’t delight in feeling … conception … volition … awareness, they don’t delight in suffering. "
 },
 "sa7:3.4":{
-"verse":"Not delighting in suffering, it’s possible to be liberated from suffering.” "
+"verse":"When someone doesn’t delight in suffering, they can be liberated from suffering.” "
 },
 "sa7:4.1":{
-"verse":"When the monks who heard what the Buddha taught, they rejoiced and approved. "
+"verse":"When the monks heard what the Buddha taught, they rejoiced and approved. "
 },
 "sa7:5.1":{
+"verse":"Summary Verse "
+},
+"sa7:6.1":{
 "verse":"[1] Impermanent, [2] painful, [3] empty, "
 },
-"sa7:5.2":{
+"sa7:6.2":{
 "verse":"And [4] not self; [5] correctly contemplated; "
 },
-"sa7:5.3":{
+"sa7:6.3":{
 "verse":"[6-9] Four ways of not knowing; "
 },
-"sa7:5.4":{
+"sa7:6.4":{
 "verse":"And [10] delighting in form. "
 }
 }
@@ -9359,10 +9395,13 @@
 "texts":{
 "patton":{
 "sa8:0.1":{
-"verse":"Related Discourses 1 "
+"verse":"The Related Discourses "
 },
 "sa8:0.2":{
-"verse":"11-14. Past Is Impermanent, Painful, Empty, and Not Self "
+"verse":"1. The Aggregates "
+},
+"sa8:0.3":{
+"verse":"11-14 (8). The Past Is Impermanent, Painful, Empty, and Not Self "
 },
 "sa8:1.1":{
 "verse":"Thus I have heard: "
@@ -9374,34 +9413,28 @@
 "verse":"It was then that the Bhagavān addressed the monks, "
 },
 "sa8:2.2":{
-"verse":"“Past and future form is [11] impermanent … [12] painful … [13] empty … [14] not self, so why wouldn’t present form? "
+"verse":"“Past and future form are [11] impermanent … [12] painful … [13] empty … [14] not self, so why wouldn’t that be for present form? "
 },
 "sa8:2.3":{
-"verse":"Noble disciples thus observe them. "
+"verse":"Noble disciples who observe them in this way don’t look back to past form or wish for future form. "
 },
 "sa8:2.4":{
-"verse":"They don’t look back to past form, don’t wish for future form, and become free of desire for present form. "
-},
-"sa8:2.5":{
-"verse":"They’re correctly headed toward complete cessation. "
+"verse":"Regarding present form, they become disillusioned, free of desire, and headed straight to its cessation. "
 },
 "sa8:3.1":{
-"verse":"Thus, past and future feeling … perception … volition … consciousness is [11] impermanent … [12] painful … [13] empty … [14] not self, so why wouldn’t present consciousness? "
+"verse":"“Thus, past and future feeling … conception … volition … awareness are [11] impermanent … [12] painful … [13] empty … [14] not self, so why wouldn’t that be for present awareness? "
 },
 "sa8:3.2":{
-"verse":"Noble disciples thus observe them. "
+"verse":"Noble disciples who observe them in this way don’t look back to past awareness or wish for future awareness. "
 },
 "sa8:3.3":{
-"verse":"They don’t look back to past consciousness, don’t wishing for future consciousness, and become free of desire for present consciousness. "
-},
-"sa8:3.4":{
-"verse":"They’re correctly headed toward complete cessation.” "
+"verse":"Regarding present awareness, they become disillusioned, free of desire, and headed straight to its cessation.” "
 },
 "sa8:4.1":{
-"verse":"When the monks heard what the Buddha taught, they rejoiced and approved. "
+"verse":"(Like “impermanent,” “pain,” “emptiness,” and “not self” are taught in the same way.) "
 },
 "sa8:5.1":{
-"verse":""
+"verse":"When the monks heard what the Buddha taught, they rejoiced and approved. "
 }
 }
 }
@@ -9411,10 +9444,13 @@
 "texts":{
 "patton":{
 "sa9:0.1":{
-"verse":"Related Discourses 1 "
+"verse":"The Related Discourses "
 },
 "sa9:0.2":{
-"verse":"15. Teaching Disillusionment "
+"verse":"1. The Aggregates "
+},
+"sa9:0.3":{
+"verse":"15 (9). Disillusionment "
 },
 "sa9:1.1":{
 "verse":"Thus I have heard: "
@@ -9429,43 +9465,43 @@
 "verse":"“Form is impermanent. "
 },
 "sa9:2.3":{
-"verse":"What’s impermanent is painful, what’s painful is not self, and what’s not self doesn’t belong to self, either. "
+"verse":"What’s impermanent is painful, something painful is not self, and something that’s not self doesn’t belong to self, either. "
 },
 "sa9:2.4":{
-"verse":"Such an observation is called a true and correct observation. "
+"verse":"Observing it in this way is called true and correct observation. "
 },
 "sa9:2.5":{
-"verse":"Thus, feeling … perception … volition … consciousness is impermanent. "
+"verse":"Thus, feeling … conception … volition … awareness is impermanent. "
 },
 "sa9:2.6":{
-"verse":"What’s impermanent is painful, what’s painful is not self, and what’s not self doesn’t belong to self, either. "
+"verse":"What’s impermanent is painful, something painful is not self, and something that’s not self doesn’t belong to self, either. "
 },
 "sa9:2.7":{
-"verse":"Such an observation is called a true and correct observation. "
+"verse":"Observing it in this way is called a true observation. "
 },
 "sa9:3.1":{
-"verse":"“Noble disciples thus observe and become disillusioned with form. "
+"verse":"“Noble disciples who observe it in this way become disillusioned with form … "
 },
 "sa9:3.2":{
-"verse":"They become disillusioned with sensation … perception … volition … consciousness. "
+"verse":"become disillusioned with sensation … conception … volition … awareness. "
 },
 "sa9:3.3":{
-"verse":"Because they’re disillusioned, they don’t enjoy it. "
+"verse":"Because they’re disillusioned, they don’t enjoy them. "
 },
 "sa9:3.4":{
-"verse":"Because they don’t enjoy it, they attain liberation. "
+"verse":"Because they don’t enjoy them, they attain liberation. "
 },
 "sa9:3.5":{
-"verse":"For someone who’s liberated, this true knowledge arises: "
+"verse":"This true knowledge arises in someone who is liberated: "
 },
 "sa9:3.6":{
-"verse":"‘My births have been ended, the religious practice has been established, and the task has been accomplished. "
+"verse":"‘My births have been ended, the religious practice has been established, and the task has been accomplished.’ "
 },
 "sa9:3.7":{
-"verse":"I myself know that I won’t be subject to a later existence.’” "
+"verse":"They themselves know they won’t be subject to a later existence.” "
 },
 "sa9:4.1":{
-"verse":"When the monks who heard what the Buddha taught, they rejoiced and approved. "
+"verse":"When the monks heard what the Buddha taught, they rejoiced and approved. "
 }
 }
 }
@@ -9475,10 +9511,13 @@
 "texts":{
 "patton":{
 "sa10:0.1":{
-"verse":"Related Discourses 2 "
+"verse":"The Related Discourses "
 },
 "sa10:0.2":{
-"verse":"16. Teaching Liberation "
+"verse":"1. The Aggregates "
+},
+"sa10:0.3":{
+"verse":"16 (10). Liberation "
 },
 "sa10:1.1":{
 "verse":"Thus I have heard: "
@@ -9493,25 +9532,28 @@
 "verse":"“Form is impermanent. "
 },
 "sa10:2.3":{
-"verse":"What’s impermanent is painful, what’s painful is not self, and what’s not self doesn’t belong to self. "
+"verse":"What’s impermanent is painful, something painful is not self, and something that’s not self doesn’t belong to self, either. "
 },
 "sa10:2.4":{
-"verse":"Such observation is called true and correct observation. "
+"verse":"Observing it in this way is called a true observation. "
 },
 "sa10:2.5":{
-"verse":"Thus, feeling … perception … volition … consciousness is impermanent. "
+"verse":"Thus, feeling … conception … volition … awareness is impermanent. "
 },
 "sa10:2.6":{
-"verse":"What’s impermanent is painful, what’s painful is not self, and what’s not self doesn’t belong to self. "
+"verse":"What’s impermanent is painful, something painful is not self, and something that’s not self doesn’t belong to self, either. "
 },
 "sa10:2.7":{
-"verse":"Such observation is called true and correct observation. "
+"verse":"Observing it in this way is called true observation. "
 },
 "sa10:3.1":{
-"verse":"“Noble disciples who thus observe are liberated from form and liberated from sensation … perception … volition … consciousness. "
+"verse":"“Noble disciples who observe it in this way are liberated from form … "
 },
 "sa10:3.2":{
-"verse":"I say that this is complete liberation from birth, old age, illness, death, grief, sorrow, pain, and vexation.” "
+"verse":"liberated from sensation … conception … volition … awareness. "
+},
+"sa10:3.3":{
+"verse":"I say that this is liberation from birth, old age, illness, death, sorrow, lamentation, pain, and trouble.” "
 },
 "sa10:4.1":{
 "verse":"When the monks heard what the Buddha taught, they rejoiced and approved. "
@@ -9524,10 +9566,13 @@
 "texts":{
 "patton":{
 "sa11:0.1":{
-"verse":"Related Discourses 2 "
+"verse":"The Related Discourses "
 },
 "sa11:0.2":{
-"verse":"17. Cause and Condition "
+"verse":"1. The Aggregates "
+},
+"sa11:0.3":{
+"verse":"17 (11) Causes and Conditions "
 },
 "sa11:1.1":{
 "verse":"Thus I have heard: "
@@ -9545,43 +9590,49 @@
 "verse":"Whatever causes and conditions give rise to forms, they are also impermanent. "
 },
 "sa11:2.4":{
-"verse":"How could forms that arise impermanent causes and impermanent conditions be permanent? "
+"verse":"How could forms that arise from impermanent causes and conditions be permanent? "
 },
 "sa11:2.5":{
-"verse":"Thus, feeling … perception … volition … consciousness is impermanent. "
+"verse":"Thus, feeling … conception … volition … awareness is impermanent. "
 },
 "sa11:2.6":{
-"verse":"Whatever causes and conditions give rise to consciousnesses, they are also impermanent. "
+"verse":"Whatever causes and conditions give rise to instances of awareness, they are also impermanent. "
 },
 "sa11:2.7":{
-"verse":"How could consciousnesses that arise from impermanent causes and impermanent conditions be permanent? "
-},
-"sa11:2.8":{
-"verse":"“Thus, monks, form is impermanent, and feeling … perception … volition … consciousness is impermanent. "
-},
-"sa11:2.9":{
-"verse":"What’s impermanent then is painful, what’s painful is not self, and what’s not self doesn’t belong to self. "
+"verse":"How could instances of awareness that arise from impermanent causes and conditions be permanent? "
 },
 "sa11:3.1":{
-"verse":"“Noble disciples who thus observe become disillusioned with form, and they become disillusioned with feeling … perception … volition … consciousness. "
+"verse":"“Thus, monks, form is impermanent. "
 },
 "sa11:3.2":{
-"verse":"Being disillusioned, they don’t enjoy it. "
+"verse":"Feeling … conception … volition … awareness is impermanent. "
 },
 "sa11:3.3":{
-"verse":"Not enjoying it, they are liberated. "
-},
-"sa11:3.4":{
-"verse":"Being liberated, they know and see: "
-},
-"sa11:3.5":{
-"verse":"‘My births have been ended, the religious practice has been established, and the task has been accomplished. "
-},
-"sa11:3.6":{
-"verse":"I myself know that I won’t be subject to a later existence.’” "
+"verse":"What’s impermanent is painful, something painful is not self, and something that’s not self doesn’t belong to self. "
 },
 "sa11:4.1":{
-"verse":"When the monks heard what the Buddha taught, they rejoiced and approved. "
+"verse":"“Noble disciples who observe it in this way become disillusioned with form … "
+},
+"sa11:4.2":{
+"verse":"become disillusioned with feeling … conception … volition … awareness. "
+},
+"sa11:4.3":{
+"verse":"Being disillusioned, they don’t enjoy it. "
+},
+"sa11:4.4":{
+"verse":"Not enjoying it, they are liberated. "
+},
+"sa11:4.5":{
+"verse":"Being liberated, they know and see: "
+},
+"sa11:4.6":{
+"verse":"‘My births have been ended, the religious practice has been established, and the task has been accomplished.’ "
+},
+"sa11:4.7":{
+"verse":"They themselves know they won’t be subject to a later existence.” "
+},
+"sa11:5.1":{
+"verse":"When the monks who heard what the Buddha taught, they rejoiced and approved. "
 }
 }
 }
@@ -10096,10 +10147,7 @@
 "verse":"I understand the Bhagavān’s brief explanation of the Dharma in this way.” "
 },
 "sa16:10.1":{
-"verse":"[The Buddha told the monk, “Good! It’s good, monk, that you understand the meaning of my brief explanation of the Dharma in full. Why is that? Suppose form brings about the tendencies and brings about death. "
-},
-"sa16:10.2":{
-"verse":"Something that brings about the tendencies and brings about death increases in number. Thus, suppose feeling … conception … volition … awareness brings about the tendencies and brings about death. Something that brings about the tendencies and brings about death increases in number.] "
+"verse":"[The Buddha told the monk, “Good! It’s good, monk, that you understand the meaning of my brief explanation of the Dharma in full. Why is that? Suppose form brings about the tendencies and brings about death. Something that brings about the tendencies and brings about death increases in number. Thus, suppose feeling … conception … volition … awareness brings about the tendencies and brings about death. Something that brings about the tendencies and brings about death increases in number.] "
 },
 "sa16:11.1":{
 "verse":"[“Suppose form doesn’t bring about the tendencies and doesn’t bring about death. Something that doesn’t bring about the tendencies or bring about death doesn’t increase in number. Thus, suppose feeling … conception … volition … awareness doesn’t bring about the tendencies and doesn’t bring about death. Something that doesn’t bring about the tendencies or bring about death doesn’t increase in number.”] "

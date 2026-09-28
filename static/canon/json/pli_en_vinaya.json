@@ -38529,9 +38529,6 @@
 "verse":""
 },
 "pli-tv-bu-vb-pc1:1.1":{
-"verse":""
-},
-"pli-tv-bu-vb-pc1:1.1.1":{
 "verse":"At one time when the Buddha was staying at Sāvatthī in the Jeta grove, Anāthapiṇḍika’s Monastery, "
 },
 "pli-tv-bu-vb-pc1:1.2":{
@@ -113945,6 +113942,9 @@
 "pli-tv-kd3:5.12.43":{
 "verse":"And you should return within seven days. "
 },
+"pli-tv-kd3:5.13.0":{
+"verse":"Others send a message"
+},
 "pli-tv-kd3:5.13.1":{
 "verse":"It may happen that a monk, "
 },
@@ -158290,34 +158290,34 @@
 "pli-tv-kd14:14.9.17":{
 "verse":"this is called an indeterminate legal issue arising from an accusation.” "
 },
-"pli-tv-kd14:14.9.18":{
-"verse":"“Is a legal issue arising from an offense wholesome, unwholesome, or indeterminate? "
-},
 "pli-tv-kd14:14.10.0":{
 "verse":"Ethical qualities of legal issues arising from offenses"
 },
 "pli-tv-kd14:14.10.1":{
-"verse":"A legal issue arising from an offense may be unwholesome or indeterminate. "
+"verse":"“Is a legal issue arising from an offense wholesome, unwholesome, or indeterminate? "
 },
 "pli-tv-kd14:14.10.2":{
-"verse":"There are no wholesome legal issues arising from an offense. "
+"verse":"A legal issue arising from an offense may be unwholesome or indeterminate. "
 },
 "pli-tv-kd14:14.10.3":{
-"verse":"What’s an unwholesome legal issue arising from an offense? "
+"verse":"There are no wholesome legal issues arising from an offense. "
 },
 "pli-tv-kd14:14.10.4":{
-"verse":"When one transgresses, knowing, perceiving, having intended, having decided—"
+"verse":"What’s an unwholesome legal issue arising from an offense? "
 },
 "pli-tv-kd14:14.10.5":{
-"verse":"this is called an unwholesome legal issue arising from an offense. "
+"verse":"When one transgresses, knowing, perceiving, having intended, having decided—"
 },
 "pli-tv-kd14:14.10.6":{
-"verse":"What’s an indeterminate legal issue arising from an offense? "
+"verse":"this is called an unwholesome legal issue arising from an offense. "
 },
 "pli-tv-kd14:14.10.7":{
-"verse":"When one transgresses, not knowing, not perceiving, not having intended, not having decided—"
+"verse":"What’s an indeterminate legal issue arising from an offense? "
 },
 "pli-tv-kd14:14.10.8":{
+"verse":"When one transgresses, not knowing, not perceiving, not having intended, not having decided—"
+},
+"pli-tv-kd14:14.10.9":{
 "verse":"this is called an indeterminate legal issue arising from an offense.” "
 },
 "pli-tv-kd14:14.11.0":{
@@ -178393,7 +178393,10 @@
 "verse":"‘Please, venerables, I ask the Sangha to listen. "
 },
 "pli-tv-kd19:2.1.11":{
-"verse":"So-and-so has an unconfessed offense. I cancel his hearing of the Monastic Code. The Monastic Code shouldn’t be recited in his presence.’ Then his hearing of the Monastic Code is canceled.” "
+"verse":"So-and-so has an unconfessed offense. I cancel his hearing of the Monastic Code. The Monastic Code shouldn’t be recited in his presence.’ "
+},
+"pli-tv-kd19:2.1.12":{
+"verse":"Then his hearing of the Monastic Code is canceled.” "
 },
 "pli-tv-kd19:3.1.1":{
 "verse":"Soon afterwards, "
