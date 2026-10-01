@@ -96,7 +96,8 @@ function renderResults(results, searchTerm) {
         vinaya: "Vinaya",
         abhidhamma: "Abhidhamma",
         paritta: "Paritta",
-        vsm: "Visuddhimagga"
+        vsm: "Visuddhimagga",
+        dhpak: "Dhammapada Commentary"
     };
     const knownCategories = typeof TEXT_CATEGORIES !== 'undefined'
         ? TEXT_CATEGORIES
