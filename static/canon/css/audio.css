@@ -1,0 +1,35 @@
+/* Page audio: the player stays on screen while scrolling, and the verse being
+   read is highlighted (audio.js). */
+.page-audio-bar {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.page-audio {
+  flex: 1;
+}
+
+.page-audio-bar select.audio-speed {
+  width: auto;
+  margin: 0;
+}
+
+/* A bar in the margin to the left of the verse; the text itself is untouched. */
+.verse-container.audio-current {
+  position: relative;
+}
+
+.verse-container.audio-current::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -0.75rem;
+  width: 3px;
+  border-radius: 2px;
+  background: var(--pico-primary);
+}
