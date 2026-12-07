@@ -1,0 +1,1167 @@
+{
+  "audio_duration": 277.04,
+  "screens": [
+    {
+      "end": 5.276,
+      "segments": [
+        "dhp334:0.1",
+        "dhp334:0.2",
+        "dhp334:0.3"
+      ],
+      "start": 0.0
+    },
+    {
+      "end": 16.677,
+      "segments": [
+        "dhp334:0.4",
+        "dhp334:1",
+        "dhp334:2",
+        "dhp334:3",
+        "dhp334:4"
+      ],
+      "start": 5.276
+    },
+    {
+      "end": 25.236,
+      "segments": [
+        "dhp335:1",
+        "dhp335:2",
+        "dhp335:3",
+        "dhp335:4"
+      ],
+      "start": 16.677
+    },
+    {
+      "end": 33.464,
+      "segments": [
+        "dhp336:1",
+        "dhp336:2",
+        "dhp336:3",
+        "dhp336:4"
+      ],
+      "start": 25.236
+    },
+    {
+      "end": 45.836,
+      "segments": [
+        "dhp337:1",
+        "dhp337:2",
+        "dhp337:3",
+        "dhp337:4",
+        "dhp337:5",
+        "dhp337:6"
+      ],
+      "start": 33.464
+    },
+    {
+      "end": 59.222,
+      "segments": [
+        "dhp338:0",
+        "dhp338:1",
+        "dhp338:2",
+        "dhp338:3",
+        "dhp338:4"
+      ],
+      "start": 45.836
+    },
+    {
+      "end": 67.317,
+      "segments": [
+        "dhp339:1",
+        "dhp339:2",
+        "dhp339:3",
+        "dhp339:4"
+      ],
+      "start": 59.222
+    },
+    {
+      "end": 75.599,
+      "segments": [
+        "dhp340:1",
+        "dhp340:2",
+        "dhp340:3",
+        "dhp340:4"
+      ],
+      "start": 67.317
+    },
+    {
+      "end": 84.813,
+      "segments": [
+        "dhp341:1",
+        "dhp341:2",
+        "dhp341:3",
+        "dhp341:4"
+      ],
+      "start": 75.599
+    },
+    {
+      "end": 94.083,
+      "segments": [
+        "dhp342:1",
+        "dhp342:2",
+        "dhp342:3",
+        "dhp342:4"
+      ],
+      "start": 84.813
+    },
+    {
+      "end": 102.972,
+      "segments": [
+        "dhp343:1",
+        "dhp343:2",
+        "dhp343:3",
+        "dhp343:4"
+      ],
+      "start": 94.083
+    },
+    {
+      "end": 114.286,
+      "segments": [
+        "dhp344:0",
+        "dhp344:1",
+        "dhp344:2",
+        "dhp344:3",
+        "dhp344:4"
+      ],
+      "start": 102.972
+    },
+    {
+      "end": 127.693,
+      "segments": [
+        "dhp345:0",
+        "dhp345:1",
+        "dhp345:2",
+        "dhp345:3",
+        "dhp345:4"
+      ],
+      "start": 114.286
+    },
+    {
+      "end": 137.99,
+      "segments": [
+        "dhp346:1",
+        "dhp346:2",
+        "dhp346:3",
+        "dhp346:4"
+      ],
+      "start": 127.693
+    },
+    {
+      "end": 150.147,
+      "segments": [
+        "dhp347:0",
+        "dhp347:1",
+        "dhp347:2",
+        "dhp347:3",
+        "dhp347:4"
+      ],
+      "start": 137.99
+    },
+    {
+      "end": 161.025,
+      "segments": [
+        "dhp348:0",
+        "dhp348:1",
+        "dhp348:2",
+        "dhp348:3",
+        "dhp348:4"
+      ],
+      "start": 150.147
+    },
+    {
+      "end": 172.481,
+      "segments": [
+        "dhp349:0",
+        "dhp349:1",
+        "dhp349:2",
+        "dhp349:3",
+        "dhp349:4"
+      ],
+      "start": 161.025
+    },
+    {
+      "end": 181.36,
+      "segments": [
+        "dhp350:1",
+        "dhp350:2",
+        "dhp350:3",
+        "dhp350:4"
+      ],
+      "start": 172.481
+    },
+    {
+      "end": 190.363,
+      "segments": [
+        "dhp351:0",
+        "dhp351:1",
+        "dhp351:2",
+        "dhp351:3",
+        "dhp351:4"
+      ],
+      "start": 181.36
+    },
+    {
+      "end": 202.104,
+      "segments": [
+        "dhp352:1",
+        "dhp352:2",
+        "dhp352:3",
+        "dhp352:4",
+        "dhp352:5",
+        "dhp352:6"
+      ],
+      "start": 190.363
+    },
+    {
+      "end": 214.297,
+      "segments": [
+        "dhp353:0",
+        "dhp353:1",
+        "dhp353:2",
+        "dhp353:3",
+        "dhp353:4"
+      ],
+      "start": 202.104
+    },
+    {
+      "end": 225.519,
+      "segments": [
+        "dhp354:0",
+        "dhp354:1",
+        "dhp354:2",
+        "dhp354:3",
+        "dhp354:4"
+      ],
+      "start": 214.297
+    },
+    {
+      "end": 235.237,
+      "segments": [
+        "dhp355:0",
+        "dhp355:1",
+        "dhp355:2",
+        "dhp355:3",
+        "dhp355:4"
+      ],
+      "start": 225.519
+    },
+    {
+      "end": 247.115,
+      "segments": [
+        "dhp356:0",
+        "dhp356:1",
+        "dhp356:2",
+        "dhp356:3",
+        "dhp356:4"
+      ],
+      "start": 235.237
+    },
+    {
+      "end": 256.258,
+      "segments": [
+        "dhp357:1",
+        "dhp357:2",
+        "dhp357:3",
+        "dhp357:4"
+      ],
+      "start": 247.115
+    },
+    {
+      "end": 265.156,
+      "segments": [
+        "dhp358:1",
+        "dhp358:2",
+        "dhp358:3",
+        "dhp358:4"
+      ],
+      "start": 256.258
+    },
+    {
+      "end": 273.582,
+      "segments": [
+        "dhp359:1",
+        "dhp359:2",
+        "dhp359:3",
+        "dhp359:4"
+      ],
+      "start": 265.156
+    },
+    {
+      "end": 277.04,
+      "segments": [
+        "dhp359:5"
+      ],
+      "start": 273.582
+    }
+  ],
+  "segments": [
+    {
+      "end": 1.365,
+      "english": "",
+      "id": "dhp334:0.1",
+      "pali": "Khuddakanikāya",
+      "start": 0.0
+    },
+    {
+      "end": 2.872,
+      "english": "",
+      "id": "dhp334:0.2",
+      "pali": "Dhammapada",
+      "start": 2.007
+    },
+    {
+      "end": 4.86,
+      "english": "The Chapter about Craving",
+      "id": "dhp334:0.3",
+      "pali": "Taṇhāvagga",
+      "start": 3.846
+    },
+    {
+      "end": 6.975,
+      "english": "",
+      "id": "dhp334:0.4",
+      "pali": "Kapilamacchavatthu",
+      "start": 5.691
+    },
+    {
+      "end": 9.663,
+      "english": "For a human who lives life heedlessly",
+      "id": "dhp334:1",
+      "pali": "Manujassa pamattacārino,",
+      "start": 7.874
+    },
+    {
+      "end": 11.869,
+      "english": "craving increases like a clinging creeper,",
+      "id": "dhp334:2",
+      "pali": "Taṇhā vaḍḍhati māluvā viya;",
+      "start": 9.973
+    },
+    {
+      "end": 13.968,
+      "english": "he rushes from one place to another",
+      "id": "dhp334:3",
+      "pali": "So plavatī hurā huraṁ,",
+      "start": 12.352
+    },
+    {
+      "end": 16.192,
+      "english": "like a monkey desiring fruit in the forest.",
+      "id": "dhp334:4",
+      "pali": "Phalamicchaṁva vanasmi vānaro.",
+      "start": 14.279
+    },
+    {
+      "end": 18.981,
+      "english": "That one who is overcome by these low cravings and attachments in the world,",
+      "id": "dhp335:1",
+      "pali": "Yaṁ esā sahate jammī,",
+      "start": 17.162
+    },
+    {
+      "end": 20.867,
+      "english": "",
+      "id": "dhp335:2",
+      "pali": "taṇhā loke visattikā;",
+      "start": 19.316
+    },
+    {
+      "end": 23.058,
+      "english": "for him griefs increase like grass that has had heavy rain.",
+      "id": "dhp335:3",
+      "pali": "Sokā tassa pavaḍḍhanti,",
+      "start": 21.352
+    },
+    {
+      "end": 24.814,
+      "english": "",
+      "id": "dhp335:4",
+      "pali": "abhivaṭṭhaṁva bīraṇaṁ.",
+      "start": 23.381
+    },
+    {
+      "end": 27.478,
+      "english": "Whoever overcomes this low craving in the world, which is difficult to get past,",
+      "id": "dhp336:1",
+      "pali": "Yo cetaṁ sahate jammiṁ,",
+      "start": 25.659
+    },
+    {
+      "end": 29.36,
+      "english": "",
+      "id": "dhp336:2",
+      "pali": "taṇhaṁ loke duraccayaṁ;",
+      "start": 27.686
+    },
+    {
+      "end": 31.389,
+      "english": "griefs fall from him like a drop of water from a lotus.",
+      "id": "dhp336:3",
+      "pali": "Sokā tamhā papatanti,",
+      "start": 29.791
+    },
+    {
+      "end": 32.99,
+      "english": "",
+      "id": "dhp336:4",
+      "pali": "udabinduva pokkharā.",
+      "start": 31.709
+    },
+    {
+      "end": 35.631,
+      "english": "This I say to you: “Good luck to as many as have assembled here”,",
+      "id": "dhp337:1",
+      "pali": "Taṁ vo vadāmi bhaddaṁ vo,",
+      "start": 33.938
+    },
+    {
+      "end": 37.45,
+      "english": "",
+      "id": "dhp337:2",
+      "pali": "yāvantettha samāgatā;",
+      "start": 35.874
+    },
+    {
+      "end": 39.529,
+      "english": "dig up the root of craving, like one seeking the root (digs up) grass,",
+      "id": "dhp337:3",
+      "pali": "Taṇhāya mūlaṁ khaṇatha,",
+      "start": 37.961
+    },
+    {
+      "end": 41.334,
+      "english": "",
+      "id": "dhp337:4",
+      "pali": "usīratthova bīraṇaṁ;",
+      "start": 39.867
+    },
+    {
+      "end": 43.537,
+      "english": "do not let Māra push you down again like a stream (pushes down) the reed.",
+      "id": "dhp337:5",
+      "pali": "Mā vo naḷaṁva sotova,",
+      "start": 41.848
+    },
+    {
+      "end": 45.412,
+      "english": "",
+      "id": "dhp337:6",
+      "pali": "māro bhañji punappunaṁ.",
+      "start": 43.807
+    },
+    {
+      "end": 47.871,
+      "english": "",
+      "id": "dhp338:0",
+      "pali": "Sūkarapotikāvatthu",
+      "start": 46.26
+    },
+    {
+      "end": 51.085,
+      "english": "Just as when the root remains firm and untroubled",
+      "id": "dhp338:1",
+      "pali": "Yathāpi mūle anupaddave daḷhe,",
+      "start": 48.745
+    },
+    {
+      "end": 53.499,
+      "english": "though the tree was cut down, it grows again,",
+      "id": "dhp338:2",
+      "pali": "Chinnopi rukkho punareva rūhati;",
+      "start": 51.397
+    },
+    {
+      "end": 56.237,
+      "english": "so when the tendency to craving is not rooted out",
+      "id": "dhp338:3",
+      "pali": "Evampi taṇhānusaye anūhate,",
+      "start": 54.043
+    },
+    {
+      "end": 58.821,
+      "english": "this suffering appears again and again.",
+      "id": "dhp338:4",
+      "pali": "Nibbattatī dukkhamidaṁ punappunaṁ.",
+      "start": 56.538
+    },
+    {
+      "end": 61.363,
+      "english": "He in whom the thirty-six streams flow pleasantly and strong,",
+      "id": "dhp339:1",
+      "pali": "Yassa chattiṁsati sotā,",
+      "start": 59.624
+    },
+    {
+      "end": 62.987,
+      "english": "",
+      "id": "dhp339:2",
+      "pali": "manāpasavanā bhusā;",
+      "start": 61.569
+    },
+    {
+      "end": 65.013,
+      "english": "the one with wrong view is carried away by his passionate intentions.",
+      "id": "dhp339:3",
+      "pali": "Mahāvahanti duddiṭṭhiṁ,",
+      "start": 63.44
+    },
+    {
+      "end": 66.913,
+      "english": "",
+      "id": "dhp339:4",
+      "pali": "saṅkappā rāganissitā.",
+      "start": 65.254
+    },
+    {
+      "end": 69.326,
+      "english": "Streams are flowing everywhere, the creepers remain where they grow,",
+      "id": "dhp340:1",
+      "pali": "Savanti sabbadhi sotā,",
+      "start": 67.721
+    },
+    {
+      "end": 71.135,
+      "english": "",
+      "id": "dhp340:2",
+      "pali": "latā uppajja tiṭṭhati;",
+      "start": 69.554
+    },
+    {
+      "end": 73.26,
+      "english": "seeing this, cut the creeper’s root that has arisen with wisdom.",
+      "id": "dhp340:3",
+      "pali": "Tañca disvā lataṁ jātaṁ,",
+      "start": 71.611
+    },
+    {
+      "end": 75.2,
+      "english": "",
+      "id": "dhp340:4",
+      "pali": "mūlaṁ paññāya chindatha.",
+      "start": 73.51
+    },
+    {
+      "end": 77.877,
+      "english": "* There are flowing streams of affection and",
+      "id": "dhp341:1",
+      "pali": "Saritāni sinehitāni ca,",
+      "start": 75.998
+    },
+    {
+      "end": 80.13,
+      "english": "mental happinesses for a person,",
+      "id": "dhp341:2",
+      "pali": "Somanassāni bhavanti jantuno;",
+      "start": 78.113
+    },
+    {
+      "end": 82.28,
+      "english": "pleasure-dependent they seek happiness,",
+      "id": "dhp341:3",
+      "pali": "Te sātasitā sukhesino,",
+      "start": 80.653
+    },
+    {
+      "end": 84.418,
+      "english": "those people undergo birth and old age.",
+      "id": "dhp341:4",
+      "pali": "Te ve jātijarūpagā narā.",
+      "start": 82.598
+    },
+    {
+      "end": 87.005,
+      "english": "People surrounded by craving",
+      "id": "dhp342:1",
+      "pali": "Tasiṇāya purakkhatā pajā,",
+      "start": 85.209
+    },
+    {
+      "end": 89.242,
+      "english": "crawl round like a hare in a trap,",
+      "id": "dhp342:2",
+      "pali": "Parisappanti sasova bandhito;",
+      "start": 87.284
+    },
+    {
+      "end": 91.323,
+      "english": "attached and clinging to fetters",
+      "id": "dhp342:3",
+      "pali": "Saṁyojanasaṅgasattakā,",
+      "start": 89.691
+    },
+    {
+      "end": 93.674,
+      "english": "they come back again and again to suffering for a long time.",
+      "id": "dhp342:4",
+      "pali": "Dukkhamupenti punappunaṁ cirāya.",
+      "start": 91.567
+    },
+    {
+      "end": 96.256,
+      "english": "People surrounded by craving",
+      "id": "dhp343:1",
+      "pali": "Tasiṇāya purakkhatā pajā,",
+      "start": 94.492
+    },
+    {
+      "end": 98.447,
+      "english": "crawl round like a hare in a trap,",
+      "id": "dhp343:2",
+      "pali": "Parisappanti sasova bandhito;",
+      "start": 96.531
+    },
+    {
+      "end": 100.51,
+      "english": "therefore he should remove craving –",
+      "id": "dhp343:3",
+      "pali": "Tasmā tasiṇaṁ vinodaye,",
+      "start": 98.907
+    },
+    {
+      "end": 102.568,
+      "english": "the monk who longs for dispassion for himself.",
+      "id": "dhp343:4",
+      "pali": "Ākaṅkhanta virāgamattano.",
+      "start": 100.805
+    },
+    {
+      "end": 104.861,
+      "english": "",
+      "id": "dhp344:0",
+      "pali": "Vibbhantabhikkhuvatthu",
+      "start": 103.376
+    },
+    {
+      "end": 107.665,
+      "english": "The one who is free from desires, who is intent on the forest,",
+      "id": "dhp344:1",
+      "pali": "Yo nibbanatho vanādhimutto,",
+      "start": 105.704
+    },
+    {
+      "end": 109.775,
+      "english": "(though) free from the forest, runs back to the forest,",
+      "id": "dhp344:2",
+      "pali": "Vanamutto vanameva dhāvati;",
+      "start": 107.922
+    },
+    {
+      "end": 111.857,
+      "english": "come here and look at that person,",
+      "id": "dhp344:3",
+      "pali": "Taṁ puggalametha passatha,",
+      "start": 110.231
+    },
+    {
+      "end": 113.932,
+      "english": "(though) free, he runs back to bondage.",
+      "id": "dhp344:4",
+      "pali": "Mutto bandhanameva dhāvati.",
+      "start": 112.116
+    },
+    {
+      "end": 116.34,
+      "english": "",
+      "id": "dhp345:0",
+      "pali": "Bandhanāgāravatthu",
+      "start": 114.64
+    },
+    {
+      "end": 119.533,
+      "english": "That bondage is not so strong say the wise,",
+      "id": "dhp345:1",
+      "pali": "Na taṁ daḷhaṁ bandhanamāhu dhīrā,",
+      "start": 117.195
+    },
+    {
+      "end": 122.012,
+      "english": "that is made of iron or wood or reeds,",
+      "id": "dhp345:2",
+      "pali": "Yadāyasaṁ dārujapabbajañca;",
+      "start": 119.894
+    },
+    {
+      "end": 124.619,
+      "english": "* impassioned and excited they seek out",
+      "id": "dhp345:3",
+      "pali": "Sārattarattā maṇikuṇḍalesu,",
+      "start": 122.429
+    },
+    {
+      "end": 127.274,
+      "english": "jewels and earrings and children and wives –",
+      "id": "dhp345:4",
+      "pali": "Puttesu dāresu ca yā apekkhā.",
+      "start": 124.908
+    },
+    {
+      "end": 130.318,
+      "english": "that bondage is strong say the wise,",
+      "id": "dhp346:1",
+      "pali": "Etaṁ daḷhaṁ bandhanamāhu dhīrā,",
+      "start": 128.112
+    },
+    {
+      "end": 132.696,
+      "english": "dragging down the lax, hard to get free from,",
+      "id": "dhp346:2",
+      "pali": "Ohārinaṁ sithilaṁ duppamuñcaṁ;",
+      "start": 130.644
+    },
+    {
+      "end": 135.293,
+      "english": "having cut this down they wander about",
+      "id": "dhp346:3",
+      "pali": "Etampi chetvāna paribbajanti,",
+      "start": 133.165
+    },
+    {
+      "end": 137.552,
+      "english": "seeking nothing, abandoning the happiness in pleasure.",
+      "id": "dhp346:4",
+      "pali": "Anapekkhino kāmasukhaṁ pahāya.",
+      "start": 135.598
+    },
+    {
+      "end": 139.75,
+      "english": "",
+      "id": "dhp347:0",
+      "pali": "Khemātherīvatthu",
+      "start": 138.429
+    },
+    {
+      "end": 142.609,
+      "english": "Those who are impassioned by passion follow the stream",
+      "id": "dhp347:1",
+      "pali": "Ye rāgarattānupatanti sotaṁ,",
+      "start": 140.41
+    },
+    {
+      "end": 144.91,
+      "english": "like a spider a web made by itself,",
+      "id": "dhp347:2",
+      "pali": "Sayaṅkataṁ makkaṭakova jālaṁ;",
+      "start": 142.835
+    },
+    {
+      "end": 147.367,
+      "english": "having cut this away the wise proceed,",
+      "id": "dhp347:3",
+      "pali": "Etampi chetvāna vajanti dhīrā,",
+      "start": 145.327
+    },
+    {
+      "end": 149.714,
+      "english": "seeking nothing, abandoning all suffering.",
+      "id": "dhp347:4",
+      "pali": "Anapekkhino sabbadukkhaṁ pahāya.",
+      "start": 147.675
+    },
+    {
+      "end": 151.673,
+      "english": "",
+      "id": "dhp348:0",
+      "pali": "Uggasenavatthu",
+      "start": 150.58
+    },
+    {
+      "end": 154.117,
+      "english": "Be free of the past, be free of the future,",
+      "id": "dhp348:1",
+      "pali": "Muñca pure muñca pacchato,",
+      "start": 152.285
+    },
+    {
+      "end": 156.338,
+      "english": "be free of the present, after crossing over (all) existence,",
+      "id": "dhp348:2",
+      "pali": "Majjhe muñca bhavassa pāragū;",
+      "start": 154.401
+    },
+    {
+      "end": 158.32,
+      "english": "with mind liberated in every way,",
+      "id": "dhp348:3",
+      "pali": "Sabbattha vimuttamānaso,",
+      "start": 156.669
+    },
+    {
+      "end": 160.616,
+      "english": "you will not return to birth and old age.",
+      "id": "dhp348:4",
+      "pali": "Na punaṁ jātijaraṁ upehisi.",
+      "start": 158.587
+    },
+    {
+      "end": 163.309,
+      "english": "",
+      "id": "dhp349:0",
+      "pali": "Cūḷadhanuggahapaṇḍitavatthu",
+      "start": 161.434
+    },
+    {
+      "end": 165.654,
+      "english": "For a person crushed by thoughts",
+      "id": "dhp349:1",
+      "pali": "Vitakkamathitassa jantuno,",
+      "start": 163.899
+    },
+    {
+      "end": 167.866,
+      "english": "and pierced by passion, contemplating the attractive,",
+      "id": "dhp349:2",
+      "pali": "Tibbarāgassa subhānupassino;",
+      "start": 165.969
+    },
+    {
+      "end": 169.822,
+      "english": "craving increases much more,",
+      "id": "dhp349:3",
+      "pali": "Bhiyyo taṇhā pavaḍḍhati,",
+      "start": 168.218
+    },
+    {
+      "end": 172.185,
+      "english": "this surely makes the bond more firm.",
+      "id": "dhp349:4",
+      "pali": "Esa kho daḷhaṁ karoti bandhanaṁ.",
+      "start": 170.128
+    },
+    {
+      "end": 174.615,
+      "english": "Whoever has delight in the calming of thoughts,",
+      "id": "dhp350:1",
+      "pali": "Vitakkūpasame ca yo rato,",
+      "start": 172.776
+    },
+    {
+      "end": 176.856,
+      "english": "who always mindfully cultivates what is unattractive,",
+      "id": "dhp350:2",
+      "pali": "Asubhaṁ bhāvayate sadā sato;",
+      "start": 174.93
+    },
+    {
+      "end": 178.81,
+      "english": "will surely abolish this (craving),",
+      "id": "dhp350:3",
+      "pali": "Esa kho byanti kāhiti,",
+      "start": 177.248
+    },
+    {
+      "end": 180.987,
+      "english": "he will cut off the bond of Māra.",
+      "id": "dhp350:4",
+      "pali": "Esa checchati mārabandhanaṁ.",
+      "start": 179.088
+    },
+    {
+      "end": 182.57,
+      "english": "",
+      "id": "dhp351:0",
+      "pali": "Māravatthu",
+      "start": 181.733
+    },
+    {
+      "end": 184.889,
+      "english": "Having gone to the end, without trembling, without craving, without impurity,",
+      "id": "dhp351:1",
+      "pali": "Niṭṭhaṅgato asantāsī,",
+      "start": 183.195
+    },
+    {
+      "end": 186.6,
+      "english": "",
+      "id": "dhp351:2",
+      "pali": "vītataṇho anaṅgaṇo;",
+      "start": 185.125
+    },
+    {
+      "end": 188.368,
+      "english": "cutting off the darts of existence, this one is his final body.",
+      "id": "dhp351:3",
+      "pali": "Acchindi bhavasallāni,",
+      "start": 186.974
+    },
+    {
+      "end": 190.061,
+      "english": "",
+      "id": "dhp351:4",
+      "pali": "antimoyaṁ samussayo.",
+      "start": 188.637
+    },
+    {
+      "end": 192.254,
+      "english": "Without craving, without attachment, skilled in words and their explanation,",
+      "id": "dhp352:1",
+      "pali": "Vītataṇho anādāno,",
+      "start": 190.664
+    },
+    {
+      "end": 193.74,
+      "english": "",
+      "id": "dhp352:2",
+      "pali": "Niruttipadakovido;",
+      "start": 192.51
+    },
+    {
+      "end": 195.643,
+      "english": "knowing how syllables are arranged, which come before and which after,",
+      "id": "dhp352:3",
+      "pali": "Akkharānaṁ sannipātaṁ,",
+      "start": 194.107
+    },
+    {
+      "end": 197.346,
+      "english": "",
+      "id": "dhp352:4",
+      "pali": "Jaññā pubbāparāni ca;",
+      "start": 195.883
+    },
+    {
+      "end": 199.266,
+      "english": "the one in his final body is said to be (a great person), one of great wisdom.",
+      "id": "dhp352:5",
+      "pali": "Sa ve “antimasārīro,",
+      "start": 197.693
+    },
+    {
+      "end": 201.757,
+      "english": "",
+      "id": "dhp352:6",
+      "pali": "Mahāpañño mahāpuriso”ti vuccati.",
+      "start": 199.484
+    },
+    {
+      "end": 203.745,
+      "english": "",
+      "id": "dhp353:0",
+      "pali": "Upakājīvakavatthu",
+      "start": 202.452
+    },
+    {
+      "end": 206.598,
+      "english": "All-Conquering, All-Wise am I,",
+      "id": "dhp353:1",
+      "pali": "Sabbābhibhū sabbavidūhamasmi,",
+      "start": 204.383
+    },
+    {
+      "end": 209.102,
+      "english": "undefiled regarding all things,",
+      "id": "dhp353:2",
+      "pali": "Sabbesu dhammesu anūpalitto;",
+      "start": 206.853
+    },
+    {
+      "end": 211.583,
+      "english": "having given up everything, liberated through craving’s destruction,",
+      "id": "dhp353:3",
+      "pali": "Sabbañjaho taṇhakkhaye vimutto,",
+      "start": 209.429
+    },
+    {
+      "end": 213.976,
+      "english": "when having deep knowledge myself, who should I point to (as Teacher)?",
+      "id": "dhp353:4",
+      "pali": "Sayaṁ abhiññāya kamuddiseyyaṁ.",
+      "start": 211.802
+    },
+    {
+      "end": 215.854,
+      "english": "",
+      "id": "dhp354:0",
+      "pali": "Sakkapañhavatthu",
+      "start": 214.618
+    },
+    {
+      "end": 218.567,
+      "english": "The gift of the Dhamma surpasses all other gifts,",
+      "id": "dhp354:1",
+      "pali": "Sabbadānaṁ dhammadānaṁ jināti,",
+      "start": 216.436
+    },
+    {
+      "end": 220.754,
+      "english": "the taste of the Dhamma surpasses all other tastes,",
+      "id": "dhp354:2",
+      "pali": "Sabbarasaṁ dhammaraso jināti;",
+      "start": 218.812
+    },
+    {
+      "end": 222.919,
+      "english": "the love of the Dhamma surpasses all other loves,",
+      "id": "dhp354:3",
+      "pali": "Sabbaratiṁ dhammarati jināti,",
+      "start": 221.054
+    },
+    {
+      "end": 225.17,
+      "english": "destruction of craving overcomes all suffering.",
+      "id": "dhp354:4",
+      "pali": "Taṇhakkhayo sabbadukkhaṁ jināti.",
+      "start": 223.168
+    },
+    {
+      "end": 227.286,
+      "english": "",
+      "id": "dhp355:0",
+      "pali": "Aputtakaseṭṭhivatthu",
+      "start": 225.869
+    },
+    {
+      "end": 229.534,
+      "english": "Riches destroy the stupid one who does not seek the way beyond,",
+      "id": "dhp355:1",
+      "pali": "Hananti bhogā dummedhaṁ,",
+      "start": 227.929
+    },
+    {
+      "end": 231.127,
+      "english": "",
+      "id": "dhp355:2",
+      "pali": "no ca pāragavesino;",
+      "start": 229.771
+    },
+    {
+      "end": 233.002,
+      "english": "through his craving for riches the stupid one destroys others and himself.",
+      "id": "dhp355:3",
+      "pali": "Bhogataṇhāya dummedho,",
+      "start": 231.436
+    },
+    {
+      "end": 234.836,
+      "english": "",
+      "id": "dhp355:4",
+      "pali": "hanti aññeva attanaṁ.",
+      "start": 233.219
+    },
+    {
+      "end": 236.916,
+      "english": "",
+      "id": "dhp356:0",
+      "pali": "Aṅkuravatthu",
+      "start": 235.639
+    },
+    {
+      "end": 239.876,
+      "english": "Fields are ruined by grassy weeds, these people are ruined by passion,",
+      "id": "dhp356:1",
+      "pali": "Tiṇadosāni khettāni,",
+      "start": 238.25
+    },
+    {
+      "end": 242.003,
+      "english": "",
+      "id": "dhp356:2",
+      "pali": "rāgadosā ayaṁ pajā;",
+      "start": 240.296
+    },
+    {
+      "end": 244.288,
+      "english": "therefore there is great fruit for that given to those without passion.",
+      "id": "dhp356:3",
+      "pali": "Tasmā hi vītarāgesu,",
+      "start": 242.605
+    },
+    {
+      "end": 246.388,
+      "english": "",
+      "id": "dhp356:4",
+      "pali": "dinnaṁ hoti mahapphalaṁ.",
+      "start": 244.651
+    },
+    {
+      "end": 249.427,
+      "english": "Fields are ruined by grassy weeds, these people are ruined by hatred,",
+      "id": "dhp357:1",
+      "pali": "Tiṇadosāni khettāni,",
+      "start": 247.841
+    },
+    {
+      "end": 251.397,
+      "english": "",
+      "id": "dhp357:2",
+      "pali": "dosadosā ayaṁ pajā;",
+      "start": 249.809
+    },
+    {
+      "end": 253.578,
+      "english": "therefore there is great fruit for that given to those without hatred.",
+      "id": "dhp357:3",
+      "pali": "Tasmā hi vītadosesu,",
+      "start": 251.962
+    },
+    {
+      "end": 255.592,
+      "english": "",
+      "id": "dhp357:4",
+      "pali": "dinnaṁ hoti mahapphalaṁ.",
+      "start": 253.909
+    },
+    {
+      "end": 258.511,
+      "english": "Fields are ruined by grassy weeds, these people are ruined by delusion,",
+      "id": "dhp358:1",
+      "pali": "Tiṇadosāni khettāni,",
+      "start": 256.925
+    },
+    {
+      "end": 260.429,
+      "english": "",
+      "id": "dhp358:2",
+      "pali": "mohadosā ayaṁ pajā;",
+      "start": 258.892
+    },
+    {
+      "end": 262.542,
+      "english": "therefore there is great fruit for that given to those without delusion.",
+      "id": "dhp358:3",
+      "pali": "Tasmā hi vītamohesu,",
+      "start": 260.968
+    },
+    {
+      "end": 264.508,
+      "english": "",
+      "id": "dhp358:4",
+      "pali": "dinnaṁ hoti mahapphalaṁ.",
+      "start": 262.854
+    },
+    {
+      "end": 267.358,
+      "english": "Fields are ruined by grassy weeds, these people are ruined by desire,",
+      "id": "dhp359:1",
+      "pali": "Tiṇadosāni khettāni,",
+      "start": 265.804
+    },
+    {
+      "end": 269.294,
+      "english": "",
+      "id": "dhp359:2",
+      "pali": "icchādosā ayaṁ pajā;",
+      "start": 267.721
+    },
+    {
+      "end": 271.333,
+      "english": "therefore there is great fruit for that given to those without desire.",
+      "id": "dhp359:3",
+      "pali": "Tasmā hi vigaticchesu,",
+      "start": 269.799
+    },
+    {
+      "end": 273.26,
+      "english": "",
+      "id": "dhp359:4",
+      "pali": "dinnaṁ hoti mahapphalaṁ.",
+      "start": 271.651
+    },
+    {
+      "end": 275.751,
+      "english": "The Chapter about Craving, the Twenty-Fourth",
+      "id": "dhp359:5",
+      "pali": "Taṇhāvaggo catuvīsatimo.",
+      "start": 273.905
+    }
+  ]
+}

@@ -1,0 +1,647 @@
+{
+  "audio_duration": 148.446,
+  "screens": [
+    {
+      "end": 4.722,
+      "segments": [
+        "dhp320:0.1",
+        "dhp320:0.2",
+        "dhp320:0.3"
+      ],
+      "start": 0.0
+    },
+    {
+      "end": 14.707,
+      "segments": [
+        "dhp320:0.4",
+        "dhp320:1",
+        "dhp320:2",
+        "dhp320:3",
+        "dhp320:4"
+      ],
+      "start": 4.722
+    },
+    {
+      "end": 22.909,
+      "segments": [
+        "dhp321:1",
+        "dhp321:2",
+        "dhp321:3",
+        "dhp321:4"
+      ],
+      "start": 14.707
+    },
+    {
+      "end": 30.118,
+      "segments": [
+        "dhp322:1",
+        "dhp322:2",
+        "dhp322:3",
+        "dhp322:4"
+      ],
+      "start": 22.909
+    },
+    {
+      "end": 40.602,
+      "segments": [
+        "dhp323:0",
+        "dhp323:1",
+        "dhp323:2",
+        "dhp323:3",
+        "dhp323:4"
+      ],
+      "start": 30.118
+    },
+    {
+      "end": 51.557,
+      "segments": [
+        "dhp324:0",
+        "dhp324:1",
+        "dhp324:2",
+        "dhp324:3",
+        "dhp324:4"
+      ],
+      "start": 40.602
+    },
+    {
+      "end": 63.052,
+      "segments": [
+        "dhp325:0",
+        "dhp325:1",
+        "dhp325:2",
+        "dhp325:3",
+        "dhp325:4"
+      ],
+      "start": 51.557
+    },
+    {
+      "end": 75.401,
+      "segments": [
+        "dhp326:0",
+        "dhp326:1",
+        "dhp326:2",
+        "dhp326:3",
+        "dhp326:4"
+      ],
+      "start": 63.052
+    },
+    {
+      "end": 84.636,
+      "segments": [
+        "dhp327:0",
+        "dhp327:1",
+        "dhp327:2",
+        "dhp327:3",
+        "dhp327:4"
+      ],
+      "start": 75.401
+    },
+    {
+      "end": 95.883,
+      "segments": [
+        "dhp328:0",
+        "dhp328:1",
+        "dhp328:2",
+        "dhp328:3",
+        "dhp328:4"
+      ],
+      "start": 84.636
+    },
+    {
+      "end": 105.412,
+      "segments": [
+        "dhp329:1",
+        "dhp329:2",
+        "dhp329:3",
+        "dhp329:4"
+      ],
+      "start": 95.883
+    },
+    {
+      "end": 114.114,
+      "segments": [
+        "dhp330:1",
+        "dhp330:2",
+        "dhp330:3",
+        "dhp330:4"
+      ],
+      "start": 105.412
+    },
+    {
+      "end": 127.935,
+      "segments": [
+        "dhp331:0",
+        "dhp331:1",
+        "dhp331:2",
+        "dhp331:3",
+        "dhp331:4"
+      ],
+      "start": 114.114
+    },
+    {
+      "end": 136.259,
+      "segments": [
+        "dhp332:1",
+        "dhp332:2",
+        "dhp332:3",
+        "dhp332:4"
+      ],
+      "start": 127.935
+    },
+    {
+      "end": 144.949,
+      "segments": [
+        "dhp333:1",
+        "dhp333:2",
+        "dhp333:3",
+        "dhp333:4"
+      ],
+      "start": 136.259
+    },
+    {
+      "end": 148.446,
+      "segments": [
+        "dhp333:5"
+      ],
+      "start": 144.949
+    }
+  ],
+  "segments": [
+    {
+      "end": 1.338,
+      "english": "",
+      "id": "dhp320:0.1",
+      "pali": "Khuddakanikāya",
+      "start": 0.0
+    },
+    {
+      "end": 2.792,
+      "english": "",
+      "id": "dhp320:0.2",
+      "pali": "Dhammapada",
+      "start": 1.917
+    },
+    {
+      "end": 4.378,
+      "english": "The Chapter about the Elephant",
+      "id": "dhp320:0.3",
+      "pali": "Nāgavagga",
+      "start": 3.398
+    },
+    {
+      "end": 6.34,
+      "english": "",
+      "id": "dhp320:0.4",
+      "pali": "Attadantavatthu",
+      "start": 5.065
+    },
+    {
+      "end": 8.635,
+      "english": "Like an elephant in battle (endures) an arrow shot from bow",
+      "id": "dhp320:1",
+      "pali": "Ahaṁ nāgova saṅgāme,",
+      "start": 6.968
+    },
+    {
+      "end": 10.376,
+      "english": "",
+      "id": "dhp320:2",
+      "pali": "cāpato patitaṁ saraṁ;",
+      "start": 8.915
+    },
+    {
+      "end": 12.451,
+      "english": "(so) will I endure abuse, for many people are unvirtuous.",
+      "id": "dhp320:3",
+      "pali": "Ativākyaṁ titikkhissaṁ,",
+      "start": 10.856
+    },
+    {
+      "end": 14.307,
+      "english": "",
+      "id": "dhp320:4",
+      "pali": "dussīlo hi bahujjano.",
+      "start": 12.725
+    },
+    {
+      "end": 16.672,
+      "english": "They lead one trained into a crowd, a king mounts one who has been trained,",
+      "id": "dhp321:1",
+      "pali": "Dantaṁ nayanti samitiṁ,",
+      "start": 15.107
+    },
+    {
+      "end": 18.547,
+      "english": "",
+      "id": "dhp321:2",
+      "pali": "dantaṁ rājābhirūhati;",
+      "start": 16.915
+    },
+    {
+      "end": 20.795,
+      "english": "amongst humans one trained is best, the one who can endure abuse.",
+      "id": "dhp321:3",
+      "pali": "Danto seṭṭho manussesu,",
+      "start": 19.028
+    },
+    {
+      "end": 22.612,
+      "english": "",
+      "id": "dhp321:4",
+      "pali": "yotivākyaṁ titikkhati.",
+      "start": 21.049
+    },
+    {
+      "end": 24.612,
+      "english": "Noble are the well-trained horses, the well-bred horses from Sindh,",
+      "id": "dhp322:1",
+      "pali": "Varamassatarā dantā,",
+      "start": 23.205
+    },
+    {
+      "end": 26.332,
+      "english": "",
+      "id": "dhp322:2",
+      "pali": "ājānīyā ca sindhavā;",
+      "start": 24.906
+    },
+    {
+      "end": 28.1,
+      "english": "and the great tusker elephants, (and even) more noble than that is the one who has trained himself.",
+      "id": "dhp322:3",
+      "pali": "Kuñjarā ca mahānāgā,",
+      "start": 26.774
+    },
+    {
+      "end": 29.848,
+      "english": "",
+      "id": "dhp322:4",
+      "pali": "attadanto tato varaṁ.",
+      "start": 28.375
+    },
+    {
+      "end": 32.61,
+      "english": "",
+      "id": "dhp323:0",
+      "pali": "Hatthācariyapubbakabhikkhuvatthu",
+      "start": 30.388
+    },
+    {
+      "end": 34.705,
+      "english": "Not by these vehicles can one go to the place beyond destinations,",
+      "id": "dhp323:1",
+      "pali": "Na hi etehi yānehi,",
+      "start": 33.116
+    },
+    {
+      "end": 36.533,
+      "english": "",
+      "id": "dhp323:2",
+      "pali": "gaccheyya agataṁ disaṁ;",
+      "start": 34.956
+    },
+    {
+      "end": 38.475,
+      "english": "as one through training himself well, being trained by the training, goes.",
+      "id": "dhp323:3",
+      "pali": "Yathāttanā sudantena,",
+      "start": 36.961
+    },
+    {
+      "end": 40.348,
+      "english": "",
+      "id": "dhp323:4",
+      "pali": "danto dantena gacchati.",
+      "start": 38.719
+    },
+    {
+      "end": 42.818,
+      "english": "",
+      "id": "dhp324:0",
+      "pali": "Parijiṇṇabrāhmaṇaputtavatthu",
+      "start": 40.856
+    },
+    {
+      "end": 44.921,
+      "english": "The tusker named Dhanapālaka",
+      "id": "dhp324:1",
+      "pali": "Dhanapālo nāma kuñjaro,",
+      "start": 43.284
+    },
+    {
+      "end": 47.017,
+      "english": "musty in rut, difficult to restrain,",
+      "id": "dhp324:2",
+      "pali": "Kaṭukabhedano dunnivārayo;",
+      "start": 45.24
+    },
+    {
+      "end": 49.102,
+      "english": "bound, he doesn’t eat (even) a morsel,",
+      "id": "dhp324:3",
+      "pali": "Baddho kabaḷaṁ na bhuñjati,",
+      "start": 47.443
+    },
+    {
+      "end": 51.323,
+      "english": "the tusker remembers the elephant forest.",
+      "id": "dhp324:4",
+      "pali": "Sumarati nāgavanassa kuñjaro.",
+      "start": 49.352
+    },
+    {
+      "end": 53.256,
+      "english": "",
+      "id": "dhp325:0",
+      "pali": "Pasenadikosalavatthu",
+      "start": 51.791
+    },
+    {
+      "end": 55.856,
+      "english": "When one is torpid and overeats,",
+      "id": "dhp325:1",
+      "pali": "Middhī yadā hoti mahagghaso ca,",
+      "start": 53.69
+    },
+    {
+      "end": 58.15,
+      "english": "sleepy and rolling on the bed,",
+      "id": "dhp325:2",
+      "pali": "Niddāyitā samparivattasāyī;",
+      "start": 56.155
+    },
+    {
+      "end": 60.573,
+      "english": "like a great pig fed on fodder,",
+      "id": "dhp325:3",
+      "pali": "Mahāvarāhova nivāpapuṭṭho,",
+      "start": 58.563
+    },
+    {
+      "end": 62.845,
+      "english": "that fool comes to the womb again.",
+      "id": "dhp325:4",
+      "pali": "Punappunaṁ gabbhamupeti mando.",
+      "start": 60.908
+    },
+    {
+      "end": 64.747,
+      "english": "",
+      "id": "dhp326:0",
+      "pali": "Sānusāmaṇeravatthu",
+      "start": 63.26
+    },
+    {
+      "end": 67.235,
+      "english": "Formerly this wandering mind wandered",
+      "id": "dhp326:1",
+      "pali": "Idaṁ pure cittamacāri cārikaṁ,",
+      "start": 65.207
+    },
+    {
+      "end": 69.89,
+      "english": "through desire, pleasure and happiness,",
+      "id": "dhp326:2",
+      "pali": "Yenicchakaṁ yatthakāmaṁ yathāsukhaṁ;",
+      "start": 67.513
+    },
+    {
+      "end": 72.525,
+      "english": "(but) today I will control it wisely,",
+      "id": "dhp326:3",
+      "pali": "Tadajjahaṁ niggahessāmi yoniso,",
+      "start": 70.332
+    },
+    {
+      "end": 75.16,
+      "english": "like one with goad an elephant in rut.",
+      "id": "dhp326:4",
+      "pali": "Hatthippabhinnaṁ viya aṅkusaggaho.",
+      "start": 72.824
+    },
+    {
+      "end": 77.088,
+      "english": "",
+      "id": "dhp327:0",
+      "pali": "Pāveyyakahatthivatthu",
+      "start": 75.642
+    },
+    {
+      "end": 78.97,
+      "english": "You should delight in heedfulness, you should always protect your mind,",
+      "id": "dhp327:1",
+      "pali": "Appamādaratā hotha,",
+      "start": 77.567
+    },
+    {
+      "end": 80.585,
+      "english": "",
+      "id": "dhp327:2",
+      "pali": "sacittamanurakkhatha;",
+      "start": 79.199
+    },
+    {
+      "end": 82.585,
+      "english": "you should raise yourself from this pit like the tusker sunk in the mud.",
+      "id": "dhp327:3",
+      "pali": "Duggā uddharathattānaṁ,",
+      "start": 80.916
+    },
+    {
+      "end": 84.414,
+      "english": "",
+      "id": "dhp327:4",
+      "pali": "paṅke sannova kuñjaro.",
+      "start": 82.879
+    },
+    {
+      "end": 86.369,
+      "english": "",
+      "id": "dhp328:0",
+      "pali": "Sambahulabhikkhuvatthu",
+      "start": 84.857
+    },
+    {
+      "end": 88.718,
+      "english": "If you should find a prudent friend",
+      "id": "dhp328:1",
+      "pali": "Sace labhetha nipakaṁ sahāyaṁ,",
+      "start": 86.777
+    },
+    {
+      "end": 91.149,
+      "english": "or companion, one who lives well, a wise one,",
+      "id": "dhp328:2",
+      "pali": "Saddhiṁ caraṁ sādhuvihāridhīraṁ;",
+      "start": 88.952
+    },
+    {
+      "end": 93.556,
+      "english": "overcoming all your troubles",
+      "id": "dhp328:3",
+      "pali": "Abhibhuyya sabbāni parissayāni,",
+      "start": 91.598
+    },
+    {
+      "end": 95.665,
+      "english": "you should live with that one, glad and mindful.",
+      "id": "dhp328:4",
+      "pali": "Careyya tenattamano satīmā.",
+      "start": 93.835
+    },
+    {
+      "end": 98.053,
+      "english": "If you do not find a prudent friend",
+      "id": "dhp329:1",
+      "pali": "No ce labhetha nipakaṁ sahāyaṁ,",
+      "start": 96.101
+    },
+    {
+      "end": 100.423,
+      "english": "or companion, one who lives well, a wise one,",
+      "id": "dhp329:2",
+      "pali": "Saddhiṁ caraṁ sādhuvihāridhīraṁ;",
+      "start": 98.277
+    },
+    {
+      "end": 102.698,
+      "english": "like a king who abandons his conquered kingdom",
+      "id": "dhp329:3",
+      "pali": "Rājāva raṭṭhaṁ vijitaṁ pahāya,",
+      "start": 100.806
+    },
+    {
+      "end": 105.217,
+      "english": "one should live alone like a solitary elephant in the forest.",
+      "id": "dhp329:4",
+      "pali": "Eko care mātaṅgaraññeva nāgo.",
+      "start": 102.988
+    },
+    {
+      "end": 107.066,
+      "english": "It is better to live alone, there can be no friendship with a fool,",
+      "id": "dhp330:1",
+      "pali": "Ekassa caritaṁ seyyo,",
+      "start": 105.607
+    },
+    {
+      "end": 108.775,
+      "english": "",
+      "id": "dhp330:2",
+      "pali": "Natthi bāle sahāyatā;",
+      "start": 107.299
+    },
+    {
+      "end": 111.14,
+      "english": "one should live alone and not do anything bad,",
+      "id": "dhp330:3",
+      "pali": "Eko care na ca pāpāni kayirā,",
+      "start": 109.145
+    },
+    {
+      "end": 113.821,
+      "english": "unconcerned like a solitary elephant in the forest.",
+      "id": "dhp330:4",
+      "pali": "Appossukko mātaṅgaraññeva nāgo.",
+      "start": 111.445
+    },
+    {
+      "end": 115.523,
+      "english": "",
+      "id": "dhp331:0",
+      "pali": "Māravatthu",
+      "start": 114.406
+    },
+    {
+      "end": 119.388,
+      "english": "Friends are good whenever need arises,",
+      "id": "dhp331:1",
+      "pali": "Atthamhi jātamhi sukhā sahāyā,",
+      "start": 116.707
+    },
+    {
+      "end": 121.902,
+      "english": "being content with everything is good,",
+      "id": "dhp331:2",
+      "pali": "Tuṭṭhī sukhā yā itarītarena;",
+      "start": 119.88
+    },
+    {
+      "end": 124.746,
+      "english": "at the break-up of life merit is good,",
+      "id": "dhp331:3",
+      "pali": "Puññaṁ sukhaṁ jīvitasaṅkhayamhi,",
+      "start": 122.328
+    },
+    {
+      "end": 127.526,
+      "english": "the abandoning of all suffering is good.",
+      "id": "dhp331:4",
+      "pali": "Sabbassa dukkhassa sukhaṁ pahānaṁ.",
+      "start": 125.1
+    },
+    {
+      "end": 130.103,
+      "english": "Respecting one’s mother is good in the world, also respecting one’s father is good,",
+      "id": "dhp332:1",
+      "pali": "Sukhā matteyyatā loke,",
+      "start": 128.344
+    },
+    {
+      "end": 131.984,
+      "english": "",
+      "id": "dhp332:2",
+      "pali": "atho petteyyatā sukhā;",
+      "start": 130.406
+    },
+    {
+      "end": 134.114,
+      "english": "respecting ascetics is good in the world, also respecting (true) brahmins is good.",
+      "id": "dhp332:3",
+      "pali": "Sukhā sāmaññatā loke,",
+      "start": 132.416
+    },
+    {
+      "end": 135.87,
+      "english": "",
+      "id": "dhp332:4",
+      "pali": "atho brahmaññatā sukhā.",
+      "start": 134.426
+    },
+    {
+      "end": 138.464,
+      "english": "Virtuous conduct till old age is good, the establishing of faith is good,",
+      "id": "dhp333:1",
+      "pali": "Sukhaṁ yāva jarā sīlaṁ,",
+      "start": 136.648
+    },
+    {
+      "end": 140.401,
+      "english": "",
+      "id": "dhp333:2",
+      "pali": "sukhā saddhā patiṭṭhitā;",
+      "start": 138.782
+    },
+    {
+      "end": 142.653,
+      "english": "the acquisition of wisdom is good, doing nothing wicked is good.",
+      "id": "dhp333:3",
+      "pali": "Sukho paññāya paṭilābho,",
+      "start": 140.966
+    },
+    {
+      "end": 144.671,
+      "english": "",
+      "id": "dhp333:4",
+      "pali": "pāpānaṁ akaraṇaṁ sukhaṁ.",
+      "start": 143.026
+    },
+    {
+      "end": 146.939,
+      "english": "The Chapter about the Elephant, the Twenty-Third",
+      "id": "dhp333:5",
+      "pali": "Nāgavaggo tevīsatimo.",
+      "start": 145.227
+    }
+  ]
+}

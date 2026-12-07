@@ -1,0 +1,673 @@
+{
+  "audio_duration": 156.276,
+  "screens": [
+    {
+      "end": 4.487,
+      "segments": [
+        "dhp116:0.1",
+        "dhp116:0.2",
+        "dhp116:0.3"
+      ],
+      "start": 0.0
+    },
+    {
+      "end": 15.33,
+      "segments": [
+        "dhp116:0.4",
+        "dhp116:1",
+        "dhp116:2",
+        "dhp116:3",
+        "dhp116:4"
+      ],
+      "start": 4.487
+    },
+    {
+      "end": 26.088,
+      "segments": [
+        "dhp117:0",
+        "dhp117:1",
+        "dhp117:2",
+        "dhp117:3",
+        "dhp117:4"
+      ],
+      "start": 15.33
+    },
+    {
+      "end": 35.95,
+      "segments": [
+        "dhp118:0",
+        "dhp118:1",
+        "dhp118:2",
+        "dhp118:3",
+        "dhp118:4"
+      ],
+      "start": 26.088
+    },
+    {
+      "end": 46.264,
+      "segments": [
+        "dhp119:0",
+        "dhp119:1",
+        "dhp119:2",
+        "dhp119:3",
+        "dhp119:4"
+      ],
+      "start": 35.95
+    },
+    {
+      "end": 54.272,
+      "segments": [
+        "dhp120:1",
+        "dhp120:2",
+        "dhp120:3",
+        "dhp120:4"
+      ],
+      "start": 46.264
+    },
+    {
+      "end": 67.551,
+      "segments": [
+        "dhp121:0",
+        "dhp121:1",
+        "dhp121:2",
+        "dhp121:3",
+        "dhp121:4",
+        "dhp121:5",
+        "dhp121:6"
+      ],
+      "start": 54.272
+    },
+    {
+      "end": 80.775,
+      "segments": [
+        "dhp122:0",
+        "dhp122:1",
+        "dhp122:2",
+        "dhp122:3",
+        "dhp122:4",
+        "dhp122:5",
+        "dhp122:6"
+      ],
+      "start": 67.551
+    },
+    {
+      "end": 90.204,
+      "segments": [
+        "dhp123:0",
+        "dhp123:1",
+        "dhp123:2",
+        "dhp123:3",
+        "dhp123:4"
+      ],
+      "start": 80.775
+    },
+    {
+      "end": 102.019,
+      "segments": [
+        "dhp124:0",
+        "dhp124:1",
+        "dhp124:2",
+        "dhp124:3",
+        "dhp124:4"
+      ],
+      "start": 90.204
+    },
+    {
+      "end": 115.46,
+      "segments": [
+        "dhp125:0",
+        "dhp125:1",
+        "dhp125:2",
+        "dhp125:3",
+        "dhp125:4"
+      ],
+      "start": 102.019
+    },
+    {
+      "end": 127.96,
+      "segments": [
+        "dhp126:0",
+        "dhp126:1",
+        "dhp126:2",
+        "dhp126:3",
+        "dhp126:4"
+      ],
+      "start": 115.46
+    },
+    {
+      "end": 141.152,
+      "segments": [
+        "dhp127:0",
+        "dhp127:1",
+        "dhp127:2",
+        "dhp127:3",
+        "dhp127:4"
+      ],
+      "start": 127.96
+    },
+    {
+      "end": 154.376,
+      "segments": [
+        "dhp128:0",
+        "dhp128:1",
+        "dhp128:2",
+        "dhp128:3",
+        "dhp128:4"
+      ],
+      "start": 141.152
+    },
+    {
+      "end": 156.276,
+      "segments": [
+        "dhp128:5"
+      ],
+      "start": 154.376
+    }
+  ],
+  "segments": [
+    {
+      "end": 1.276,
+      "english": "",
+      "id": "dhp116:0.1",
+      "pali": "Khuddakanikāya",
+      "start": 0.0
+    },
+    {
+      "end": 2.709,
+      "english": "",
+      "id": "dhp116:0.2",
+      "pali": "Dhammapada",
+      "start": 1.932
+    },
+    {
+      "end": 4.15,
+      "english": "The Chapter about Wickedness",
+      "id": "dhp116:0.3",
+      "pali": "Pāpavagga",
+      "start": 3.378
+    },
+    {
+      "end": 6.934,
+      "english": "",
+      "id": "dhp116:0.4",
+      "pali": "Cūḷekasāṭakabrāhmaṇavatthu",
+      "start": 4.825
+    },
+    {
+      "end": 9.116,
+      "english": "Hasten to do wholesome deeds, ward off the mind from wickedness,",
+      "id": "dhp116:1",
+      "pali": "Abhittharetha kalyāṇe,",
+      "start": 7.603
+    },
+    {
+      "end": 10.945,
+      "english": "",
+      "id": "dhp116:2",
+      "pali": "pāpā cittaṁ nivāraye;",
+      "start": 9.425
+    },
+    {
+      "end": 13.123,
+      "english": "for the mind of the one slow in merit delights in wickedness.",
+      "id": "dhp116:3",
+      "pali": "Dandhañhi karoto puññaṁ,",
+      "start": 11.401
+    },
+    {
+      "end": 14.896,
+      "english": "",
+      "id": "dhp116:4",
+      "pali": "pāpasmiṁ ramatī mano.",
+      "start": 13.43
+    },
+    {
+      "end": 17.467,
+      "english": "",
+      "id": "dhp117:0",
+      "pali": "Seyyasakattheravatthu",
+      "start": 15.763
+    },
+    {
+      "end": 19.753,
+      "english": "Should a person do that which is wicked, he should not do it again and again,",
+      "id": "dhp117:1",
+      "pali": "Pāpañce puriso kayirā,",
+      "start": 18.08
+    },
+    {
+      "end": 21.668,
+      "english": "",
+      "id": "dhp117:2",
+      "pali": "Na naṁ kayirā punappunaṁ;",
+      "start": 20.07
+    },
+    {
+      "end": 23.737,
+      "english": "let him not place his intention in it, (for) there is an accumulation of suffering for the wicked one.",
+      "id": "dhp117:3",
+      "pali": "Na tamhi chandaṁ kayirātha,",
+      "start": 22.077
+    },
+    {
+      "end": 25.677,
+      "english": "",
+      "id": "dhp117:4",
+      "pali": "Dukkho pāpassa uccayo.",
+      "start": 24.008
+    },
+    {
+      "end": 28.132,
+      "english": "",
+      "id": "dhp118:0",
+      "pali": "Lājadevadhītāvatthu",
+      "start": 26.499
+    },
+    {
+      "end": 30.38,
+      "english": "If a person should make merit, he should do it again and again,",
+      "id": "dhp118:1",
+      "pali": "Puññañce puriso kayirā,",
+      "start": 28.748
+    },
+    {
+      "end": 32.027,
+      "english": "",
+      "id": "dhp118:2",
+      "pali": "kayirā naṁ punappunaṁ;",
+      "start": 30.679
+    },
+    {
+      "end": 33.821,
+      "english": "let him place his intention there, there is an increase of joy for the one who has made merit.",
+      "id": "dhp118:3",
+      "pali": "Tamhi chandaṁ kayirātha,",
+      "start": 32.438
+    },
+    {
+      "end": 35.631,
+      "english": "",
+      "id": "dhp118:4",
+      "pali": "sukho puññassa uccayo.",
+      "start": 34.033
+    },
+    {
+      "end": 38.058,
+      "english": "",
+      "id": "dhp119:0",
+      "pali": "Anāthapiṇḍikaseṭṭhivatthu",
+      "start": 36.27
+    },
+    {
+      "end": 40.23,
+      "english": "Even the wicked one experiences good fortune while the wickedness does not ripen,",
+      "id": "dhp119:1",
+      "pali": "Pāpopi passati bhadraṁ,",
+      "start": 38.615
+    },
+    {
+      "end": 42.034,
+      "english": "",
+      "id": "dhp119:2",
+      "pali": "Yāva pāpaṁ na paccati;",
+      "start": 40.457
+    },
+    {
+      "end": 43.936,
+      "english": "but when the wickedness ripens then the wicked one experiences wicked things.",
+      "id": "dhp119:3",
+      "pali": "Yadā ca paccati pāpaṁ,",
+      "start": 42.465
+    },
+    {
+      "end": 46.012,
+      "english": "",
+      "id": "dhp119:4",
+      "pali": "Atha pāpo pāpāni passati.",
+      "start": 44.192
+    },
+    {
+      "end": 48.16,
+      "english": "Even the fortunate one experiences wickedness as long as the good fortune does not ripen,",
+      "id": "dhp120:1",
+      "pali": "Bhadropi passati pāpaṁ,",
+      "start": 46.517
+    },
+    {
+      "end": 49.995,
+      "english": "",
+      "id": "dhp120:2",
+      "pali": "Yāva bhadraṁ na paccati;",
+      "start": 48.408
+    },
+    {
+      "end": 51.891,
+      "english": "but when the fortune ripens then the fortunate one experiences good fortune.",
+      "id": "dhp120:3",
+      "pali": "Yadā ca paccati bhadraṁ,",
+      "start": 50.414
+    },
+    {
+      "end": 53.974,
+      "english": "",
+      "id": "dhp120:4",
+      "pali": "Atha bhadro bhadrāni passati.",
+      "start": 52.156
+    },
+    {
+      "end": 56.272,
+      "english": "",
+      "id": "dhp121:0",
+      "pali": "Asaññataparikkhāravatthu",
+      "start": 54.569
+    },
+    {
+      "end": 58.333,
+      "english": "One should not despise a wickedness (thinking): it will not come to me,",
+      "id": "dhp121:1",
+      "pali": "Māvamaññetha pāpassa,",
+      "start": 56.673
+    },
+    {
+      "end": 60.067,
+      "english": "",
+      "id": "dhp121:2",
+      "pali": "na mantaṁ āgamissati;",
+      "start": 58.551
+    },
+    {
+      "end": 61.768,
+      "english": "through the falling of water drops the water-pot is (quickly) filled,",
+      "id": "dhp121:3",
+      "pali": "Udabindunipātena,",
+      "start": 60.514
+    },
+    {
+      "end": 63.329,
+      "english": "",
+      "id": "dhp121:4",
+      "pali": "udakumbhopi pūrati;",
+      "start": 62.024
+    },
+    {
+      "end": 65.309,
+      "english": "the fool, gathering bit by bit, becomes full of wickedness.",
+      "id": "dhp121:5",
+      "pali": "Bālo pūrati pāpassa,",
+      "start": 63.728
+    },
+    {
+      "end": 67.271,
+      "english": "",
+      "id": "dhp121:6",
+      "pali": "thokaṁ thokampi ācinaṁ.",
+      "start": 65.604
+    },
+    {
+      "end": 69.632,
+      "english": "",
+      "id": "dhp122:0",
+      "pali": "Biḷālapādakaseṭṭhivatthu",
+      "start": 67.831
+    },
+    {
+      "end": 71.742,
+      "english": "One should not despise merit (thinking): it will not come to me,",
+      "id": "dhp122:1",
+      "pali": "Māvamaññetha puññassa,",
+      "start": 70.073
+    },
+    {
+      "end": 73.46,
+      "english": "",
+      "id": "dhp122:2",
+      "pali": "na mandaṁ āgamissati;",
+      "start": 71.956
+    },
+    {
+      "end": 75.119,
+      "english": "through the falling of water drops the water-pot is (quickly) filled,",
+      "id": "dhp122:3",
+      "pali": "Udabindunipātena,",
+      "start": 73.894
+    },
+    {
+      "end": 76.633,
+      "english": "",
+      "id": "dhp122:4",
+      "pali": "udakumbhopi pūrati;",
+      "start": 75.356
+    },
+    {
+      "end": 78.597,
+      "english": "the wise one, gathering bit by bit, becomes full of merit.",
+      "id": "dhp122:5",
+      "pali": "Dhīro pūrati puññassa,",
+      "start": 77.013
+    },
+    {
+      "end": 80.519,
+      "english": "",
+      "id": "dhp122:6",
+      "pali": "thokaṁ thokampi ācinaṁ.",
+      "start": 78.88
+    },
+    {
+      "end": 82.615,
+      "english": "",
+      "id": "dhp123:0",
+      "pali": "Mahādhanavāṇijavatthu",
+      "start": 81.031
+    },
+    {
+      "end": 84.708,
+      "english": "Like a merchant on a fearful path, with few friends and great wealth,",
+      "id": "dhp123:1",
+      "pali": "Vāṇijova bhayaṁ maggaṁ,",
+      "start": 83.052
+    },
+    {
+      "end": 86.478,
+      "english": "",
+      "id": "dhp123:2",
+      "pali": "appasattho mahaddhano;",
+      "start": 84.99
+    },
+    {
+      "end": 88.33,
+      "english": "as one loving life (would avoid) poison, (so) should one avoid wicked deeds.",
+      "id": "dhp123:3",
+      "pali": "Visaṁ jīvitukāmova,",
+      "start": 86.882
+    },
+    {
+      "end": 89.906,
+      "english": "",
+      "id": "dhp123:4",
+      "pali": "pāpāni parivajjaye.",
+      "start": 88.609
+    },
+    {
+      "end": 92.256,
+      "english": "",
+      "id": "dhp124:0",
+      "pali": "Kukkuṭamittanesādavatthu",
+      "start": 90.501
+    },
+    {
+      "end": 94.331,
+      "english": "If there is no wound in his hand he can carry poison with his hand,",
+      "id": "dhp124:1",
+      "pali": "Pāṇimhi ce vaṇo nāssa,",
+      "start": 92.696
+    },
+    {
+      "end": 96.028,
+      "english": "",
+      "id": "dhp124:2",
+      "pali": "hareyya pāṇinā visaṁ;",
+      "start": 94.552
+    },
+    {
+      "end": 99.706,
+      "english": "poison does not enter without a wound, there is no bad result for the one who does no (wrong).",
+      "id": "dhp124:3",
+      "pali": "Nābbaṇaṁ visamanveti,",
+      "start": 96.375
+    },
+    {
+      "end": 101.81,
+      "english": "",
+      "id": "dhp124:4",
+      "pali": "natthi pāpaṁ akubbato.",
+      "start": 100.196
+    },
+    {
+      "end": 104.645,
+      "english": "",
+      "id": "dhp125:0",
+      "pali": "Kokasunakhaluddakavatthu",
+      "start": 102.227
+    },
+    {
+      "end": 107.024,
+      "english": "One offends against the inoffensive one,",
+      "id": "dhp125:1",
+      "pali": "Yo appaduṭṭhassa narassa dussati,",
+      "start": 104.867
+    },
+    {
+      "end": 109.248,
+      "english": "a purified and passionless person,",
+      "id": "dhp125:2",
+      "pali": "Suddhassa posassa anaṅgaṇassa;",
+      "start": 107.382
+    },
+    {
+      "end": 111.735,
+      "english": "that wicked deed (then) returns to the fool,",
+      "id": "dhp125:3",
+      "pali": "Tameva bālaṁ pacceti pāpaṁ,",
+      "start": 109.457
+    },
+    {
+      "end": 115.141,
+      "english": "like fine dust that is thrown against the wind.",
+      "id": "dhp125:4",
+      "pali": "Sukhumo rajo paṭivātaṁva khitto.",
+      "start": 112.262
+    },
+    {
+      "end": 118.584,
+      "english": "",
+      "id": "dhp126:0",
+      "pali": "Maṇikārakulūpakatissattheravatthu",
+      "start": 115.778
+    },
+    {
+      "end": 121.412,
+      "english": "Some are reborn in the womb, (but) those who are wicked in the underworld,",
+      "id": "dhp126:1",
+      "pali": "Gabbhameke uppajjanti,",
+      "start": 119.438
+    },
+    {
+      "end": 123.197,
+      "english": "",
+      "id": "dhp126:2",
+      "pali": "nirayaṁ pāpakammino;",
+      "start": 121.73
+    },
+    {
+      "end": 125.544,
+      "english": "the righteous go to heaven, those who are pollutant-free are emancipated.",
+      "id": "dhp126:3",
+      "pali": "Saggaṁ sugatino yanti,",
+      "start": 123.81
+    },
+    {
+      "end": 127.542,
+      "english": "",
+      "id": "dhp126:4",
+      "pali": "parinibbanti anāsavā.",
+      "start": 125.899
+    },
+    {
+      "end": 129.392,
+      "english": "",
+      "id": "dhp127:0",
+      "pali": "Tayojanavatthu",
+      "start": 128.378
+    },
+    {
+      "end": 132.763,
+      "english": "Neither in the sky, nor in the middle of the ocean,",
+      "id": "dhp127:1",
+      "pali": "Na antalikkhe na samuddamajjhe,",
+      "start": 130.28
+    },
+    {
+      "end": 135.194,
+      "english": "nor after entering a mountain cleft:",
+      "id": "dhp127:2",
+      "pali": "Na pabbatānaṁ vivaraṁ pavissa;",
+      "start": 133.072
+    },
+    {
+      "end": 138.089,
+      "english": "there is no place found on this earth",
+      "id": "dhp127:3",
+      "pali": "Na vijjatī so jagatippadeso,",
+      "start": 135.784
+    },
+    {
+      "end": 140.775,
+      "english": "where one can be free from (the results of) wicked deeds.",
+      "id": "dhp127:4",
+      "pali": "Yatthaṭṭhito mucceyya pāpakammā.",
+      "start": 138.419
+    },
+    {
+      "end": 143.156,
+      "english": "",
+      "id": "dhp128:0",
+      "pali": "Suppabuddhasakyavatthu",
+      "start": 141.529
+    },
+    {
+      "end": 146.367,
+      "english": "Neither in the sky, nor in the middle of the ocean,",
+      "id": "dhp128:1",
+      "pali": "Na antalikkhe na samuddamajjhe,",
+      "start": 143.942
+    },
+    {
+      "end": 148.767,
+      "english": "nor after entering a mountain cleft:",
+      "id": "dhp128:2",
+      "pali": "Na pabbatānaṁ vivaraṁ pavissa;",
+      "start": 146.669
+    },
+    {
+      "end": 151.566,
+      "english": "there is no place found on this earth,",
+      "id": "dhp128:3",
+      "pali": "Na vijjatī so jagatippadeso,",
+      "start": 149.333
+    },
+    {
+      "end": 154.057,
+      "english": "in which death does not overcome one.",
+      "id": "dhp128:4",
+      "pali": "Yatthaṭṭhitaṁ nappasaheyya maccu.",
+      "start": 151.888
+    },
+    {
+      "end": 155.965,
+      "english": "The Chapter about Wickedness, the Ninth",
+      "id": "dhp128:5",
+      "pali": "Pāpavaggo navamo.",
+      "start": 154.695
+    }
+  ]
+}

@@ -1,0 +1,579 @@
+{
+  "audio_duration": 116.48,
+  "screens": [
+    {
+      "end": 4.61,
+      "segments": [
+        "dhp209:0.1",
+        "dhp209:0.2",
+        "dhp209:0.3"
+      ],
+      "start": 0.0
+    },
+    {
+      "end": 15.464,
+      "segments": [
+        "dhp209:0.4",
+        "dhp209:1",
+        "dhp209:2",
+        "dhp209:3",
+        "dhp209:4"
+      ],
+      "start": 4.61
+    },
+    {
+      "end": 23.511,
+      "segments": [
+        "dhp210:1",
+        "dhp210:2",
+        "dhp210:3",
+        "dhp210:4"
+      ],
+      "start": 15.464
+    },
+    {
+      "end": 31.758,
+      "segments": [
+        "dhp211:1",
+        "dhp211:2",
+        "dhp211:3",
+        "dhp211:4"
+      ],
+      "start": 23.511
+    },
+    {
+      "end": 41.561,
+      "segments": [
+        "dhp212:0",
+        "dhp212:1",
+        "dhp212:2",
+        "dhp212:3",
+        "dhp212:4"
+      ],
+      "start": 31.758
+    },
+    {
+      "end": 50.648,
+      "segments": [
+        "dhp213:0",
+        "dhp213:1",
+        "dhp213:2",
+        "dhp213:3",
+        "dhp213:4"
+      ],
+      "start": 41.561
+    },
+    {
+      "end": 59.489,
+      "segments": [
+        "dhp214:0",
+        "dhp214:1",
+        "dhp214:2",
+        "dhp214:3",
+        "dhp214:4"
+      ],
+      "start": 50.648
+    },
+    {
+      "end": 68.973,
+      "segments": [
+        "dhp215:0",
+        "dhp215:1",
+        "dhp215:2",
+        "dhp215:3",
+        "dhp215:4"
+      ],
+      "start": 59.489
+    },
+    {
+      "end": 78.413,
+      "segments": [
+        "dhp216:0",
+        "dhp216:1",
+        "dhp216:2",
+        "dhp216:3",
+        "dhp216:4"
+      ],
+      "start": 68.973
+    },
+    {
+      "end": 88.015,
+      "segments": [
+        "dhp217:0",
+        "dhp217:1",
+        "dhp217:2",
+        "dhp217:3",
+        "dhp217:4"
+      ],
+      "start": 78.413
+    },
+    {
+      "end": 98.504,
+      "segments": [
+        "dhp218:0",
+        "dhp218:1",
+        "dhp218:2",
+        "dhp218:3",
+        "dhp218:4"
+      ],
+      "start": 88.015
+    },
+    {
+      "end": 107.315,
+      "segments": [
+        "dhp219:0",
+        "dhp219:1",
+        "dhp219:2",
+        "dhp219:3",
+        "dhp219:4"
+      ],
+      "start": 98.504
+    },
+    {
+      "end": 114.541,
+      "segments": [
+        "dhp220:1",
+        "dhp220:2",
+        "dhp220:3",
+        "dhp220:4"
+      ],
+      "start": 107.315
+    },
+    {
+      "end": 116.48,
+      "segments": [
+        "dhp220:5"
+      ],
+      "start": 114.541
+    }
+  ],
+  "segments": [
+    {
+      "end": 1.205,
+      "english": "",
+      "id": "dhp209:0.1",
+      "pali": "Khuddakanikāya",
+      "start": 0.0
+    },
+    {
+      "end": 2.712,
+      "english": "",
+      "id": "dhp209:0.2",
+      "pali": "Dhammapada",
+      "start": 1.834
+    },
+    {
+      "end": 4.219,
+      "english": "The Chapter about Love",
+      "id": "dhp209:0.3",
+      "pali": "Piyavagga",
+      "start": 3.453
+    },
+    {
+      "end": 6.757,
+      "english": "",
+      "id": "dhp209:0.4",
+      "pali": "Tayojanapabbajitavatthu",
+      "start": 5.0
+    },
+    {
+      "end": 9.259,
+      "english": "Engaging oneself in what is not suitable, not engaging in what is suitable,",
+      "id": "dhp209:1",
+      "pali": "Ayoge yuñjamattānaṁ,",
+      "start": 7.558
+    },
+    {
+      "end": 11.176,
+      "english": "",
+      "id": "dhp209:2",
+      "pali": "yogasmiñca ayojayaṁ;",
+      "start": 9.561
+    },
+    {
+      "end": 13.335,
+      "english": "abandoning the good, grasping the loved, he envies the one who endeavours for himself.",
+      "id": "dhp209:3",
+      "pali": "Atthaṁ hitvā piyaggāhī,",
+      "start": 11.646
+    },
+    {
+      "end": 15.078,
+      "english": "",
+      "id": "dhp209:4",
+      "pali": "pihetattānuyoginaṁ.",
+      "start": 13.679
+    },
+    {
+      "end": 17.498,
+      "english": "Do not associate at any time with those who are loved or with those unloved,",
+      "id": "dhp210:1",
+      "pali": "Mā piyehi samāgañchi,",
+      "start": 15.849
+    },
+    {
+      "end": 19.172,
+      "english": "",
+      "id": "dhp210:2",
+      "pali": "appiyehi kudācanaṁ;",
+      "start": 17.79
+    },
+    {
+      "end": 21.428,
+      "english": "there is suffering not meeting those loved, and (suffering from) meeting those unloved.",
+      "id": "dhp210:3",
+      "pali": "Piyānaṁ adassanaṁ dukkhaṁ,",
+      "start": 19.66
+    },
+    {
+      "end": 23.182,
+      "english": "",
+      "id": "dhp210:4",
+      "pali": "appiyānañca dassanaṁ.",
+      "start": 21.746
+    },
+    {
+      "end": 25.594,
+      "english": "Therefore do not hold (anything) as loved, for losing those who are loved is loathsome.",
+      "id": "dhp211:1",
+      "pali": "Tasmā piyaṁ na kayirātha,",
+      "start": 23.841
+    },
+    {
+      "end": 27.339,
+      "english": "",
+      "id": "dhp211:2",
+      "pali": "piyāpāyo hi pāpako;",
+      "start": 25.923
+    },
+    {
+      "end": 29.604,
+      "english": "There are no knots for those who hold nothing as loved or as unloved.",
+      "id": "dhp211:3",
+      "pali": "Ganthā tesaṁ na vijjanti,",
+      "start": 27.794
+    },
+    {
+      "end": 31.473,
+      "english": "",
+      "id": "dhp211:4",
+      "pali": "yesaṁ natthi piyāppiyaṁ.",
+      "start": 29.89
+    },
+    {
+      "end": 33.651,
+      "english": "",
+      "id": "dhp212:0",
+      "pali": "Aññatarakuṭumbikavatthu",
+      "start": 32.042
+    },
+    {
+      "end": 35.761,
+      "english": "From love there arises grief, from love there arises fear,",
+      "id": "dhp212:1",
+      "pali": "Piyato jāyatī soko,",
+      "start": 34.227
+    },
+    {
+      "end": 37.426,
+      "english": "",
+      "id": "dhp212:2",
+      "pali": "piyato jāyatī bhayaṁ;",
+      "start": 36.021
+    },
+    {
+      "end": 39.399,
+      "english": "for one who is free from love there is no grief, how is there fear?",
+      "id": "dhp212:3",
+      "pali": "Piyato vippamuttassa,",
+      "start": 37.904
+    },
+    {
+      "end": 41.3,
+      "english": "",
+      "id": "dhp212:4",
+      "pali": "natthi soko kuto bhayaṁ.",
+      "start": 39.656
+    },
+    {
+      "end": 42.828,
+      "english": "",
+      "id": "dhp213:0",
+      "pali": "Visākhāvatthu",
+      "start": 41.822
+    },
+    {
+      "end": 44.888,
+      "english": "From fondness there arises grief, from fondness there arises fear,",
+      "id": "dhp213:1",
+      "pali": "Pemato jāyatī soko,",
+      "start": 43.344
+    },
+    {
+      "end": 46.585,
+      "english": "",
+      "id": "dhp213:2",
+      "pali": "pemato jāyatī bhayaṁ;",
+      "start": 45.151
+    },
+    {
+      "end": 48.549,
+      "english": "for one who is free from fondness there is no grief, how is there fear?",
+      "id": "dhp213:3",
+      "pali": "Pemato vippamuttassa,",
+      "start": 47.032
+    },
+    {
+      "end": 50.377,
+      "english": "",
+      "id": "dhp213:4",
+      "pali": "natthi soko kuto bhayaṁ.",
+      "start": 48.78
+    },
+    {
+      "end": 51.94,
+      "english": "",
+      "id": "dhp214:0",
+      "pali": "Licchavīvatthu",
+      "start": 50.92
+    },
+    {
+      "end": 54.005,
+      "english": "From delight there arises grief, from delight there arises fear,",
+      "id": "dhp214:1",
+      "pali": "Ratiyā jāyatī soko,",
+      "start": 52.493
+    },
+    {
+      "end": 55.584,
+      "english": "",
+      "id": "dhp214:2",
+      "pali": "ratiyā jāyatī bhayaṁ;",
+      "start": 54.191
+    },
+    {
+      "end": 57.437,
+      "english": "for one who is free from delight there is no grief, how is there fear?",
+      "id": "dhp214:3",
+      "pali": "Ratiyā vippamuttassa,",
+      "start": 55.977
+    },
+    {
+      "end": 59.235,
+      "english": "",
+      "id": "dhp214:4",
+      "pali": "natthi soko kuto bhayaṁ.",
+      "start": 57.651
+    },
+    {
+      "end": 61.355,
+      "english": "",
+      "id": "dhp215:0",
+      "pali": "Anitthigandhakumāravatthu",
+      "start": 59.743
+    },
+    {
+      "end": 63.405,
+      "english": "From desire there arises grief, from desire there arises fear,",
+      "id": "dhp215:1",
+      "pali": "Kāmato jāyatī soko,",
+      "start": 61.888
+    },
+    {
+      "end": 65.019,
+      "english": "",
+      "id": "dhp215:2",
+      "pali": "kāmato jāyatī bhayaṁ;",
+      "start": 63.632
+    },
+    {
+      "end": 66.928,
+      "english": "for one who is free from desire there is no grief, how is there fear?",
+      "id": "dhp215:3",
+      "pali": "Kāmato vippamuttassa,",
+      "start": 65.432
+    },
+    {
+      "end": 68.716,
+      "english": "",
+      "id": "dhp215:4",
+      "pali": "natthi soko kuto bhayaṁ.",
+      "start": 67.15
+    },
+    {
+      "end": 70.687,
+      "english": "",
+      "id": "dhp216:0",
+      "pali": "Aññatarabrāhmaṇavatthu",
+      "start": 69.23
+    },
+    {
+      "end": 72.75,
+      "english": "From craving there arises grief, from craving there arises fear,",
+      "id": "dhp216:1",
+      "pali": "Taṇhāya jāyatī soko,",
+      "start": 71.211
+    },
+    {
+      "end": 74.438,
+      "english": "",
+      "id": "dhp216:2",
+      "pali": "taṇhāya jāyatī bhayaṁ;",
+      "start": 73.006
+    },
+    {
+      "end": 76.34,
+      "english": "for one who is free from craving there is no grief, how is there fear?",
+      "id": "dhp216:3",
+      "pali": "Taṇhāya vippamuttassa,",
+      "start": 74.851
+    },
+    {
+      "end": 78.159,
+      "english": "",
+      "id": "dhp216:4",
+      "pali": "natthi soko kuto bhayaṁ.",
+      "start": 76.582
+    },
+    {
+      "end": 80.1,
+      "english": "",
+      "id": "dhp217:0",
+      "pali": "Pañcasatadārakavatthu",
+      "start": 78.668
+    },
+    {
+      "end": 82.235,
+      "english": "Endowed with virtue and insight, principled, knowing the truths,",
+      "id": "dhp217:1",
+      "pali": "Sīladassanasampannaṁ,",
+      "start": 80.61
+    },
+    {
+      "end": 84.104,
+      "english": "",
+      "id": "dhp217:2",
+      "pali": "dhammaṭṭhaṁ saccavedinaṁ;",
+      "start": 82.47
+    },
+    {
+      "end": 86.095,
+      "english": "doing the deeds that are his own, that one the people love.",
+      "id": "dhp217:3",
+      "pali": "Attano kamma kubbānaṁ,",
+      "start": 84.536
+    },
+    {
+      "end": 87.765,
+      "english": "",
+      "id": "dhp217:4",
+      "pali": "taṁ jano kurute piyaṁ.",
+      "start": 86.371
+    },
+    {
+      "end": 90.053,
+      "english": "",
+      "id": "dhp218:0",
+      "pali": "Ekaanāgāmittheravatthu",
+      "start": 88.265
+    },
+    {
+      "end": 92.275,
+      "english": "The one with desire arisen for the undeclared, will be suffused with the (awakening) mind,",
+      "id": "dhp218:1",
+      "pali": "Chandajāto anakkhāte,",
+      "start": 90.609
+    },
+    {
+      "end": 93.956,
+      "english": "",
+      "id": "dhp218:2",
+      "pali": "Manasā ca phuṭo siyā;",
+      "start": 92.503
+    },
+    {
+      "end": 96.373,
+      "english": "with a mind unconnected with sense pleasures, he is spoken of as ‘one gone upstream’.",
+      "id": "dhp218:3",
+      "pali": "Kāmesu ca appaṭibaddhacitto,",
+      "start": 94.366
+    },
+    {
+      "end": 98.226,
+      "english": "",
+      "id": "dhp218:4",
+      "pali": "Uddhaṁsototi vuccati.",
+      "start": 96.662
+    },
+    {
+      "end": 99.749,
+      "english": "",
+      "id": "dhp219:0",
+      "pali": "Nandiyavatthu",
+      "start": 98.783
+    },
+    {
+      "end": 101.758,
+      "english": "When one who lives abroad for a long time comes safely from afar,",
+      "id": "dhp219:1",
+      "pali": "Cirappavāsiṁ purisaṁ,",
+      "start": 100.275
+    },
+    {
+      "end": 103.567,
+      "english": "",
+      "id": "dhp219:2",
+      "pali": "dūrato sotthimāgataṁ;",
+      "start": 101.96
+    },
+    {
+      "end": 105.483,
+      "english": "his relatives, friends and companions come and greatly rejoice.",
+      "id": "dhp219:3",
+      "pali": "Ñātimittā suhajjā ca,",
+      "start": 103.928
+    },
+    {
+      "end": 107.1,
+      "english": "",
+      "id": "dhp219:4",
+      "pali": "abhinandanti āgataṁ.",
+      "start": 105.71
+    },
+    {
+      "end": 108.976,
+      "english": "Just so, when one who has performed merit goes from this world unto the next,",
+      "id": "dhp220:1",
+      "pali": "Tatheva katapuññampi,",
+      "start": 107.53
+    },
+    {
+      "end": 110.821,
+      "english": "",
+      "id": "dhp220:2",
+      "pali": "asmā lokā paraṁ gataṁ;",
+      "start": 109.245
+    },
+    {
+      "end": 112.611,
+      "english": "his merits are received just as relatives come to their loved one.",
+      "id": "dhp220:3",
+      "pali": "Puññāni paṭigaṇhanti,",
+      "start": 111.192
+    },
+    {
+      "end": 114.364,
+      "english": "",
+      "id": "dhp220:4",
+      "pali": "piyaṁ ñātīva āgataṁ.",
+      "start": 112.856
+    },
+    {
+      "end": 116.074,
+      "english": "The Chapter about Love, the Sixteenth",
+      "id": "dhp220:5",
+      "pali": "Piyavaggo soḷasamo.",
+      "start": 114.717
+    }
+  ]
+}

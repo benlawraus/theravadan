@@ -1,0 +1,595 @@
+{
+  "audio_duration": 127.706,
+  "screens": [
+    {
+      "end": 4.76,
+      "segments": [
+        "dhp167:0.1",
+        "dhp167:0.2",
+        "dhp167:0.3"
+      ],
+      "start": 0.0
+    },
+    {
+      "end": 15.351,
+      "segments": [
+        "dhp167:0.4",
+        "dhp167:1",
+        "dhp167:2",
+        "dhp167:3",
+        "dhp167:4"
+      ],
+      "start": 4.76
+    },
+    {
+      "end": 25.57,
+      "segments": [
+        "dhp168:0",
+        "dhp168:1",
+        "dhp168:2",
+        "dhp168:3",
+        "dhp168:4"
+      ],
+      "start": 15.351
+    },
+    {
+      "end": 33.633,
+      "segments": [
+        "dhp169:1",
+        "dhp169:2",
+        "dhp169:3",
+        "dhp169:4"
+      ],
+      "start": 25.57
+    },
+    {
+      "end": 44.158,
+      "segments": [
+        "dhp170:0",
+        "dhp170:1",
+        "dhp170:2",
+        "dhp170:3",
+        "dhp170:4"
+      ],
+      "start": 33.633
+    },
+    {
+      "end": 53.848,
+      "segments": [
+        "dhp171:0",
+        "dhp171:1",
+        "dhp171:2",
+        "dhp171:3",
+        "dhp171:4"
+      ],
+      "start": 44.158
+    },
+    {
+      "end": 64.058,
+      "segments": [
+        "dhp172:0",
+        "dhp172:1",
+        "dhp172:2",
+        "dhp172:3",
+        "dhp172:4"
+      ],
+      "start": 53.848
+    },
+    {
+      "end": 73.699,
+      "segments": [
+        "dhp173:0",
+        "dhp173:1",
+        "dhp173:2",
+        "dhp173:3",
+        "dhp173:4"
+      ],
+      "start": 64.058
+    },
+    {
+      "end": 83.157,
+      "segments": [
+        "dhp174:0",
+        "dhp174:1",
+        "dhp174:2",
+        "dhp174:3",
+        "dhp174:4"
+      ],
+      "start": 73.699
+    },
+    {
+      "end": 92.757,
+      "segments": [
+        "dhp175:0",
+        "dhp175:1",
+        "dhp175:2",
+        "dhp175:3",
+        "dhp175:4"
+      ],
+      "start": 83.157
+    },
+    {
+      "end": 102.212,
+      "segments": [
+        "dhp176:0",
+        "dhp176:1",
+        "dhp176:2",
+        "dhp176:3",
+        "dhp176:4"
+      ],
+      "start": 92.757
+    },
+    {
+      "end": 113.812,
+      "segments": [
+        "dhp177:0",
+        "dhp177:1",
+        "dhp177:2",
+        "dhp177:3",
+        "dhp177:4"
+      ],
+      "start": 102.212
+    },
+    {
+      "end": 125.489,
+      "segments": [
+        "dhp178:0",
+        "dhp178:1",
+        "dhp178:2",
+        "dhp178:3",
+        "dhp178:4"
+      ],
+      "start": 113.812
+    },
+    {
+      "end": 127.706,
+      "segments": [
+        "dhp178:5"
+      ],
+      "start": 125.489
+    }
+  ],
+  "segments": [
+    {
+      "end": 1.197,
+      "english": "",
+      "id": "dhp167:0.1",
+      "pali": "Khuddakanikāya",
+      "start": 0.0
+    },
+    {
+      "end": 2.715,
+      "english": "",
+      "id": "dhp167:0.2",
+      "pali": "Dhammapada",
+      "start": 1.856
+    },
+    {
+      "end": 4.373,
+      "english": "The Chapter about the World",
+      "id": "dhp167:0.3",
+      "pali": "Lokavagga",
+      "start": 3.437
+    },
+    {
+      "end": 6.452,
+      "english": "",
+      "id": "dhp167:0.4",
+      "pali": "Daharabhikkhuvatthu",
+      "start": 5.147
+    },
+    {
+      "end": 8.991,
+      "english": "One should not follow lowly things, one should not abide heedlessly,",
+      "id": "dhp167:1",
+      "pali": "Hīnaṁ dhammaṁ na seveyya,",
+      "start": 7.146
+    },
+    {
+      "end": 10.871,
+      "english": "",
+      "id": "dhp167:2",
+      "pali": "pamādena na saṁvase;",
+      "start": 9.434
+    },
+    {
+      "end": 13.187,
+      "english": "one should not follow a wrong view, one should not foster worldliness.",
+      "id": "dhp167:3",
+      "pali": "Micchādiṭṭhiṁ na seveyya,",
+      "start": 11.418
+    },
+    {
+      "end": 14.897,
+      "english": "",
+      "id": "dhp167:4",
+      "pali": "na siyā lokavaḍḍhano.",
+      "start": 13.493
+    },
+    {
+      "end": 16.99,
+      "english": "",
+      "id": "dhp168:0",
+      "pali": "Suddhodanavatthu",
+      "start": 15.804
+    },
+    {
+      "end": 19.476,
+      "english": "One should strive, not be heedless, one should live by Dhamma, with good conduct,",
+      "id": "dhp168:1",
+      "pali": "Uttiṭṭhe nappamajjeyya,",
+      "start": 17.686
+    },
+    {
+      "end": 21.265,
+      "english": "",
+      "id": "dhp168:2",
+      "pali": "dhammaṁ sucaritaṁ care;",
+      "start": 19.779
+    },
+    {
+      "end": 23.299,
+      "english": "living by Dhamma one lives at ease in this world and the next.",
+      "id": "dhp168:3",
+      "pali": "Dhammacārī sukhaṁ seti,",
+      "start": 21.714
+    },
+    {
+      "end": 25.153,
+      "english": "",
+      "id": "dhp168:4",
+      "pali": "asmiṁ loke paramhi ca.",
+      "start": 23.584
+    },
+    {
+      "end": 27.61,
+      "english": "One should live by Dhamma, with good conduct, not with bad conduct,",
+      "id": "dhp169:1",
+      "pali": "Dhammaṁ care sucaritaṁ,",
+      "start": 25.988
+    },
+    {
+      "end": 29.378,
+      "english": "",
+      "id": "dhp169:2",
+      "pali": "na naṁ duccaritaṁ care;",
+      "start": 27.877
+    },
+    {
+      "end": 31.461,
+      "english": "living by Dhamma one lives at ease in this world and the next.",
+      "id": "dhp169:3",
+      "pali": "Dhammacārī sukhaṁ seti,",
+      "start": 29.89
+    },
+    {
+      "end": 33.305,
+      "english": "",
+      "id": "dhp169:4",
+      "pali": "asmiṁ loke paramhi ca.",
+      "start": 31.739
+    },
+    {
+      "end": 35.953,
+      "english": "",
+      "id": "dhp170:0",
+      "pali": "Pañcasatavipassakabhikkhuvatthu",
+      "start": 33.961
+    },
+    {
+      "end": 38.176,
+      "english": "One should see it as a bubble, one should see it as a mirage,",
+      "id": "dhp170:1",
+      "pali": "Yathā pubbuḷakaṁ passe,",
+      "start": 36.534
+    },
+    {
+      "end": 39.989,
+      "english": "",
+      "id": "dhp170:2",
+      "pali": "yathā passe marīcikaṁ;",
+      "start": 38.445
+    },
+    {
+      "end": 42.08,
+      "english": "looking on the world in this way the King of Death does not see (one).",
+      "id": "dhp170:3",
+      "pali": "Evaṁ lokaṁ avekkhantaṁ,",
+      "start": 40.438
+    },
+    {
+      "end": 43.827,
+      "english": "",
+      "id": "dhp170:4",
+      "pali": "maccurājā na passati.",
+      "start": 42.34
+    },
+    {
+      "end": 45.977,
+      "english": "",
+      "id": "dhp171:0",
+      "pali": "Abhayarājakumāravatthu",
+      "start": 44.49
+    },
+    {
+      "end": 48.097,
+      "english": "Come, look upon this world adorned like a king’s gilded chariot,",
+      "id": "dhp171:1",
+      "pali": "Etha passathimaṁ lokaṁ,",
+      "start": 46.56
+    },
+    {
+      "end": 49.893,
+      "english": "",
+      "id": "dhp171:2",
+      "pali": "cittaṁ rājarathūpamaṁ;",
+      "start": 48.386
+    },
+    {
+      "end": 51.806,
+      "english": "where fools become depressed – there is no bond for those who understand.",
+      "id": "dhp171:3",
+      "pali": "Yattha bālā visīdanti,",
+      "start": 50.293
+    },
+    {
+      "end": 53.578,
+      "english": "",
+      "id": "dhp171:4",
+      "pali": "natthi saṅgo vijānataṁ.",
+      "start": 52.042
+    },
+    {
+      "end": 55.714,
+      "english": "",
+      "id": "dhp172:0",
+      "pali": "Sammajjanattheravatthu",
+      "start": 54.118
+    },
+    {
+      "end": 57.95,
+      "english": "Whoever was heedless before, but later is not heedless,",
+      "id": "dhp172:1",
+      "pali": "Yo ca pubbe pamajjitvā,",
+      "start": 56.208
+    },
+    {
+      "end": 59.852,
+      "english": "",
+      "id": "dhp172:2",
+      "pali": "pacchā so nappamajjati;",
+      "start": 58.288
+    },
+    {
+      "end": 61.908,
+      "english": "that one shines brightly on this world like the moon released from a cloud.",
+      "id": "dhp172:3",
+      "pali": "Somaṁ lokaṁ pabhāseti,",
+      "start": 60.192
+    },
+    {
+      "end": 63.754,
+      "english": "",
+      "id": "dhp172:4",
+      "pali": "abbhā muttova candimā.",
+      "start": 62.204
+    },
+    {
+      "end": 65.89,
+      "english": "",
+      "id": "dhp173:0",
+      "pali": "Aṅgulimālattheravatthu",
+      "start": 64.362
+    },
+    {
+      "end": 68.156,
+      "english": "The one whose wicked deed is covered over by a good deed –",
+      "id": "dhp173:1",
+      "pali": "Yassa pāpaṁ kataṁ kammaṁ,",
+      "start": 66.39
+    },
+    {
+      "end": 69.561,
+      "english": "",
+      "id": "dhp173:2",
+      "pali": "kusalena pidhīyati;",
+      "start": 68.412
+    },
+    {
+      "end": 71.611,
+      "english": "that one shines brightly on this world like the moon released from a cloud.",
+      "id": "dhp173:3",
+      "pali": "Somaṁ lokaṁ pabhāseti,",
+      "start": 69.913
+    },
+    {
+      "end": 73.404,
+      "english": "",
+      "id": "dhp173:4",
+      "pali": "abbhā muttova candimā.",
+      "start": 71.884
+    },
+    {
+      "end": 75.51,
+      "english": "",
+      "id": "dhp174:0",
+      "pali": "Pesakāradhītāvatthu",
+      "start": 73.995
+    },
+    {
+      "end": 77.598,
+      "english": "This world is blind, few here have true insight,",
+      "id": "dhp174:1",
+      "pali": "Andhabhūto ayaṁ loko,",
+      "start": 76.029
+    },
+    {
+      "end": 79.176,
+      "english": "",
+      "id": "dhp174:2",
+      "pali": "tanukettha vipassati;",
+      "start": 77.893
+    },
+    {
+      "end": 81.045,
+      "english": "as few go to heaven as birds that escape from the net.",
+      "id": "dhp174:3",
+      "pali": "Sakuṇo jālamuttova,",
+      "start": 79.545
+    },
+    {
+      "end": 82.884,
+      "english": "",
+      "id": "dhp174:4",
+      "pali": "appo saggāya gacchati.",
+      "start": 81.314
+    },
+    {
+      "end": 84.612,
+      "english": "",
+      "id": "dhp175:0",
+      "pali": "Tiṁsabhikkhuvatthu",
+      "start": 83.431
+    },
+    {
+      "end": 86.736,
+      "english": "Geese go through the path of the sky, they go through the firmament by their power,",
+      "id": "dhp175:1",
+      "pali": "Haṁsādiccapathe yanti,",
+      "start": 85.14
+    },
+    {
+      "end": 88.586,
+      "english": "",
+      "id": "dhp175:2",
+      "pali": "ākāse yanti iddhiyā;",
+      "start": 87.001
+    },
+    {
+      "end": 90.584,
+      "english": "the wise are led out of the world, after beating Māra and his host.",
+      "id": "dhp175:3",
+      "pali": "Nīyanti dhīrā lokamhā,",
+      "start": 88.987
+    },
+    {
+      "end": 92.501,
+      "english": "",
+      "id": "dhp175:4",
+      "pali": "jetvā māraṁ savāhiniṁ.",
+      "start": 90.804
+    },
+    {
+      "end": 94.433,
+      "english": "",
+      "id": "dhp176:0",
+      "pali": "Ciñcamāṇavikāvatthu",
+      "start": 93.014
+    },
+    {
+      "end": 96.719,
+      "english": "For the person speaking falsely, who has transgressed in this one thing,",
+      "id": "dhp176:1",
+      "pali": "Ekaṁ dhammaṁ atītassa,",
+      "start": 94.986
+    },
+    {
+      "end": 98.424,
+      "english": "",
+      "id": "dhp176:2",
+      "pali": "musāvādissa jantuno;",
+      "start": 96.982
+    },
+    {
+      "end": 100.171,
+      "english": "who has abandoned the next world, there is no wickedness left undone.",
+      "id": "dhp176:3",
+      "pali": "Vitiṇṇaparalokassa,",
+      "start": 98.828
+    },
+    {
+      "end": 101.957,
+      "english": "",
+      "id": "dhp176:4",
+      "pali": "natthi pāpaṁ akāriyaṁ.",
+      "start": 100.392
+    },
+    {
+      "end": 103.727,
+      "english": "",
+      "id": "dhp177:0",
+      "pali": "Asadisadānavatthu",
+      "start": 102.468
+    },
+    {
+      "end": 106.527,
+      "english": "The miserly go not to the world of the gods,",
+      "id": "dhp177:1",
+      "pali": "Na ve kadariyā devalokaṁ vajanti,",
+      "start": 104.229
+    },
+    {
+      "end": 108.94,
+      "english": "fools surely do not praise giving,",
+      "id": "dhp177:2",
+      "pali": "Bālā have nappasaṁsanti dānaṁ;",
+      "start": 106.775
+    },
+    {
+      "end": 111.244,
+      "english": "but the wise one rejoices in giving,",
+      "id": "dhp177:3",
+      "pali": "Dhīro ca dānaṁ anumodamāno,",
+      "start": 109.311
+    },
+    {
+      "end": 113.592,
+      "english": "and through that he is happy hereafter.",
+      "id": "dhp177:4",
+      "pali": "Teneva so hoti sukhī parattha.",
+      "start": 111.519
+    },
+    {
+      "end": 116.549,
+      "english": "",
+      "id": "dhp178:0",
+      "pali": "Anāthapiṇḍikaputtakālavatthu",
+      "start": 114.031
+    },
+    {
+      "end": 119.194,
+      "english": "Having sole sovereignty over the earth, or going to heaven,",
+      "id": "dhp178:1",
+      "pali": "Pathabyā ekarajjena,",
+      "start": 117.468
+    },
+    {
+      "end": 121.115,
+      "english": "",
+      "id": "dhp178:2",
+      "pali": "saggassa gamanena vā;",
+      "start": 119.583
+    },
+    {
+      "end": 123.304,
+      "english": "or lordship over the whole world – better is the fruit of stream-entry.",
+      "id": "dhp178:3",
+      "pali": "Sabbalokādhipaccena,",
+      "start": 121.647
+    },
+    {
+      "end": 125.251,
+      "english": "",
+      "id": "dhp178:4",
+      "pali": "sotāpattiphalaṁ varaṁ.",
+      "start": 123.658
+    },
+    {
+      "end": 127.379,
+      "english": "The Chapter about the World, the Thirteenth",
+      "id": "dhp178:5",
+      "pali": "Lokavaggo terasamo.",
+      "start": 125.727
+    }
+  ]
+}

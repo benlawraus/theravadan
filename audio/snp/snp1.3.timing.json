@@ -1,0 +1,1002 @@
+{
+  "audio": "snp1.3_root-pli-ms.mp3",
+  "audio_duration": 427.974,
+  "segments": [
+    {
+      "id": "snp1.3:0.2",
+      "start": 0.0,
+      "end": 1.806,
+      "text": "Khaggavisāṇasutta"
+    },
+    {
+      "id": "snp1.3:1.1",
+      "start": 2.767,
+      "end": 5.229,
+      "text": "“Sabbesu bhūtesu nidhāya daṇḍaṁ,"
+    },
+    {
+      "id": "snp1.3:1.2",
+      "start": 5.646,
+      "end": 7.838,
+      "text": "Aviheṭhayaṁ aññatarampi tesaṁ;"
+    },
+    {
+      "id": "snp1.3:1.3",
+      "start": 8.322,
+      "end": 10.528,
+      "text": "Na puttamiccheyya kuto sahāyaṁ,"
+    },
+    {
+      "id": "snp1.3:1.4",
+      "start": 10.882,
+      "end": 13.193,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:2.1",
+      "start": 13.993,
+      "end": 16.283,
+      "text": "“Saṁsaggajātassa bhavanti snehā,"
+    },
+    {
+      "id": "snp1.3:2.2",
+      "start": 16.627,
+      "end": 18.764,
+      "text": "Snehanvayaṁ dukkhamidaṁ pahoti;"
+    },
+    {
+      "id": "snp1.3:2.3",
+      "start": 19.242,
+      "end": 21.508,
+      "text": "Ādīnavaṁ snehajaṁ pekkhamāno,"
+    },
+    {
+      "id": "snp1.3:2.4",
+      "start": 21.871,
+      "end": 24.112,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:3.1",
+      "start": 24.785,
+      "end": 27.015,
+      "text": "“Mitte suhajje anukampamāno,"
+    },
+    {
+      "id": "snp1.3:3.2",
+      "start": 27.346,
+      "end": 29.604,
+      "text": "Hāpeti atthaṁ paṭibaddhacitto;"
+    },
+    {
+      "id": "snp1.3:3.3",
+      "start": 30.108,
+      "end": 32.351,
+      "text": "Etaṁ bhayaṁ santhave pekkhamāno,"
+    },
+    {
+      "id": "snp1.3:3.4",
+      "start": 32.682,
+      "end": 34.904,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:4.1",
+      "start": 35.513,
+      "end": 37.875,
+      "text": "“Vaṁso visālova yathā visatto,"
+    },
+    {
+      "id": "snp1.3:4.2",
+      "start": 38.269,
+      "end": 40.495,
+      "text": "Puttesu dāresu ca yā apekkhā;"
+    },
+    {
+      "id": "snp1.3:4.3",
+      "start": 40.937,
+      "end": 43.105,
+      "text": "Vaṁsakkaḷīrova asajjamāno,"
+    },
+    {
+      "id": "snp1.3:4.4",
+      "start": 43.431,
+      "end": 45.626,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:5.1",
+      "start": 46.16,
+      "end": 48.379,
+      "text": "“Migo araññamhi yathā abaddho,"
+    },
+    {
+      "id": "snp1.3:5.2",
+      "start": 48.699,
+      "end": 50.66,
+      "text": "Yenicchakaṁ gacchati gocarāya;"
+    },
+    {
+      "id": "snp1.3:5.3",
+      "start": 51.094,
+      "end": 53.356,
+      "text": "Viññū naro seritaṁ pekkhamāno,"
+    },
+    {
+      "id": "snp1.3:5.4",
+      "start": 53.655,
+      "end": 55.814,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:6.1",
+      "start": 56.323,
+      "end": 58.386,
+      "text": "“Āmantanā hoti sahāyamajjhe,"
+    },
+    {
+      "id": "snp1.3:6.2",
+      "start": 58.689,
+      "end": 60.7,
+      "text": "Vāse ṭhāne gamane cārikāya;"
+    },
+    {
+      "id": "snp1.3:6.3",
+      "start": 61.018,
+      "end": 63.39,
+      "text": "Anabhijjhitaṁ seritaṁ pekkhamāno,"
+    },
+    {
+      "id": "snp1.3:6.4",
+      "start": 63.683,
+      "end": 65.837,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:7.1",
+      "start": 66.324,
+      "end": 68.446,
+      "text": "“Khiḍḍā ratī hoti sahāyamajjhe,"
+    },
+    {
+      "id": "snp1.3:7.2",
+      "start": 68.808,
+      "end": 70.791,
+      "text": "Puttesu ca vipulaṁ hoti pemaṁ;"
+    },
+    {
+      "id": "snp1.3:7.3",
+      "start": 71.231,
+      "end": 73.271,
+      "text": "Piyavippayogaṁ vijigucchamāno,"
+    },
+    {
+      "id": "snp1.3:7.4",
+      "start": 73.578,
+      "end": 75.75,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:8.1",
+      "start": 76.086,
+      "end": 78.502,
+      "text": "“Cātuddiso appaṭigho ca hoti,"
+    },
+    {
+      "id": "snp1.3:8.2",
+      "start": 78.982,
+      "end": 81.004,
+      "text": "Santussamāno itarītarena;"
+    },
+    {
+      "id": "snp1.3:8.3",
+      "start": 81.614,
+      "end": 83.648,
+      "text": "Parissayānaṁ sahitā achambhī,"
+    },
+    {
+      "id": "snp1.3:8.4",
+      "start": 84.067,
+      "end": 86.134,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:9.1",
+      "start": 86.648,
+      "end": 88.918,
+      "text": "“Dussaṅgahā pabbajitāpi eke,"
+    },
+    {
+      "id": "snp1.3:9.2",
+      "start": 89.364,
+      "end": 91.265,
+      "text": "Atho gahaṭṭhā gharamāvasantā;"
+    },
+    {
+      "id": "snp1.3:9.3",
+      "start": 91.743,
+      "end": 94.056,
+      "text": "Appossukko paraputtesu hutvā,"
+    },
+    {
+      "id": "snp1.3:9.4",
+      "start": 94.445,
+      "end": 96.405,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:10.1",
+      "start": 96.926,
+      "end": 98.998,
+      "text": "“Oropayitvā gihibyañjanāni,"
+    },
+    {
+      "id": "snp1.3:10.2",
+      "start": 99.404,
+      "end": 101.564,
+      "text": "Sañchinnapatto yathā koviḷāro;"
+    },
+    {
+      "id": "snp1.3:10.3",
+      "start": 101.957,
+      "end": 104.167,
+      "text": "Chetvāna vīro gihibandhanāni,"
+    },
+    {
+      "id": "snp1.3:10.4",
+      "start": 104.522,
+      "end": 106.492,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:11.1",
+      "start": 106.998,
+      "end": 108.996,
+      "text": "“Sace labhetha nipakaṁ sahāyaṁ,"
+    },
+    {
+      "id": "snp1.3:11.2",
+      "start": 109.393,
+      "end": 111.546,
+      "text": "Saddhiṁ caraṁ sādhuvihāridhīraṁ;"
+    },
+    {
+      "id": "snp1.3:11.3",
+      "start": 112.007,
+      "end": 114.165,
+      "text": "Abhibhuyya sabbāni parissayāni,"
+    },
+    {
+      "id": "snp1.3:11.4",
+      "start": 114.512,
+      "end": 116.473,
+      "text": "Careyya tenattamano satīmā”."
+    },
+    {
+      "id": "snp1.3:12.1",
+      "start": 116.955,
+      "end": 119.027,
+      "text": "“No ce labhetha nipakaṁ sahāyaṁ,"
+    },
+    {
+      "id": "snp1.3:12.2",
+      "start": 119.417,
+      "end": 121.528,
+      "text": "Saddhiṁ caraṁ sādhuvihāridhīraṁ;"
+    },
+    {
+      "id": "snp1.3:12.3",
+      "start": 121.871,
+      "end": 123.998,
+      "text": "Rājāva raṭṭhaṁ vijitaṁ pahāya,"
+    },
+    {
+      "id": "snp1.3:12.4",
+      "start": 124.378,
+      "end": 126.576,
+      "text": "Eko care mātaṅgaraññeva nāgo”."
+    },
+    {
+      "id": "snp1.3:13.1",
+      "start": 127.028,
+      "end": 129.194,
+      "text": "“Addhā pasaṁsāma sahāyasampadaṁ,"
+    },
+    {
+      "id": "snp1.3:13.2",
+      "start": 129.577,
+      "end": 131.808,
+      "text": "Seṭṭhā samā sevitabbā sahāyā;"
+    },
+    {
+      "id": "snp1.3:13.3",
+      "start": 132.189,
+      "end": 134.327,
+      "text": "Ete aladdhā anavajjabhojī,"
+    },
+    {
+      "id": "snp1.3:13.4",
+      "start": 134.683,
+      "end": 136.604,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:14.1",
+      "start": 137.035,
+      "end": 139.159,
+      "text": "“Disvā suvaṇṇassa pabhassarāni,"
+    },
+    {
+      "id": "snp1.3:14.2",
+      "start": 139.584,
+      "end": 141.47,
+      "text": "Kammāraputtena suniṭṭhitāni;"
+    },
+    {
+      "id": "snp1.3:14.3",
+      "start": 141.915,
+      "end": 144.068,
+      "text": "Saṅghaṭṭamānāni duve bhujasmiṁ,"
+    },
+    {
+      "id": "snp1.3:14.4",
+      "start": 144.39,
+      "end": 146.323,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:15.1",
+      "start": 146.734,
+      "end": 149.032,
+      "text": "“Evaṁ dutīyena sahā mamassa,"
+    },
+    {
+      "id": "snp1.3:15.2",
+      "start": 149.441,
+      "end": 151.687,
+      "text": "Vācābhilāpo abhisajjanā vā;"
+    },
+    {
+      "id": "snp1.3:15.3",
+      "start": 152.276,
+      "end": 154.644,
+      "text": "Etaṁ bhayaṁ āyatiṁ pekkhamāno,"
+    },
+    {
+      "id": "snp1.3:15.4",
+      "start": 154.999,
+      "end": 157.053,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:16.1",
+      "start": 157.547,
+      "end": 159.7,
+      "text": "“Kāmā hi citrā madhurā manoramā,"
+    },
+    {
+      "id": "snp1.3:16.2",
+      "start": 160.058,
+      "end": 162.128,
+      "text": "Virūparūpena mathenti cittaṁ;"
+    },
+    {
+      "id": "snp1.3:16.3",
+      "start": 162.566,
+      "end": 164.652,
+      "text": "Ādīnavaṁ kāmaguṇesu disvā,"
+    },
+    {
+      "id": "snp1.3:16.4",
+      "start": 164.974,
+      "end": 166.935,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:17.1",
+      "start": 167.416,
+      "end": 169.462,
+      "text": "“Ītī ca gaṇḍo ca upaddavo ca,"
+    },
+    {
+      "id": "snp1.3:17.2",
+      "start": 169.796,
+      "end": 171.929,
+      "text": "Rogo ca sallañca bhayañca metaṁ;"
+    },
+    {
+      "id": "snp1.3:17.3",
+      "start": 172.368,
+      "end": 174.46,
+      "text": "Etaṁ bhayaṁ kāmaguṇesu disvā,"
+    },
+    {
+      "id": "snp1.3:17.4",
+      "start": 174.78,
+      "end": 176.706,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:18.1",
+      "start": 177.191,
+      "end": 179.417,
+      "text": "“Sītañca uṇhañca khudaṁ pipāsaṁ,"
+    },
+    {
+      "id": "snp1.3:18.2",
+      "start": 179.717,
+      "end": 181.821,
+      "text": "Vātātape ḍaṁsasarīsape ca;"
+    },
+    {
+      "id": "snp1.3:18.3",
+      "start": 182.226,
+      "end": 184.489,
+      "text": "Sabbānipetāni abhisambhavitvā,"
+    },
+    {
+      "id": "snp1.3:18.4",
+      "start": 184.812,
+      "end": 186.754,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:19.1",
+      "start": 187.218,
+      "end": 189.448,
+      "text": "“Nāgova yūthāni vivajjayitvā,"
+    },
+    {
+      "id": "snp1.3:19.2",
+      "start": 189.728,
+      "end": 191.744,
+      "text": "Sañjātakhandho padumī uḷāro;"
+    },
+    {
+      "id": "snp1.3:19.3",
+      "start": 192.169,
+      "end": 194.121,
+      "text": "Yathābhirantaṁ viharaṁ araññe,"
+    },
+    {
+      "id": "snp1.3:19.4",
+      "start": 194.439,
+      "end": 196.372,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:20.1",
+      "start": 196.847,
+      "end": 198.932,
+      "text": "“Aṭṭhānataṁ saṅgaṇikāratassa,"
+    },
+    {
+      "id": "snp1.3:20.2",
+      "start": 199.219,
+      "end": 201.457,
+      "text": "Yaṁ phassaye sāmayikaṁ vimuttiṁ;"
+    },
+    {
+      "id": "snp1.3:20.3",
+      "start": 201.909,
+      "end": 203.926,
+      "text": "Ādiccabandhussa vaco nisamma,"
+    },
+    {
+      "id": "snp1.3:20.4",
+      "start": 204.206,
+      "end": 206.123,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:21.1",
+      "start": 206.585,
+      "end": 208.701,
+      "text": "“Diṭṭhīvisūkāni upātivatto,"
+    },
+    {
+      "id": "snp1.3:21.2",
+      "start": 209.072,
+      "end": 211.066,
+      "text": "Patto niyāmaṁ paṭiladdhamaggo;"
+    },
+    {
+      "id": "snp1.3:21.3",
+      "start": 211.485,
+      "end": 213.6,
+      "text": "Uppannañāṇomhi anaññaneyyo,"
+    },
+    {
+      "id": "snp1.3:21.4",
+      "start": 213.924,
+      "end": 215.866,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:22.1",
+      "start": 216.34,
+      "end": 219.096,
+      "text": "“Nillolupo nikkuho nippipāso,"
+    },
+    {
+      "id": "snp1.3:22.2",
+      "start": 219.684,
+      "end": 222.022,
+      "text": "Nimmakkho niddhantakasāvamoho;"
+    },
+    {
+      "id": "snp1.3:22.3",
+      "start": 222.664,
+      "end": 224.835,
+      "text": "Nirāsayo sabbaloke bhavitvā,"
+    },
+    {
+      "id": "snp1.3:22.4",
+      "start": 225.305,
+      "end": 227.484,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:23.1",
+      "start": 228.146,
+      "end": 230.34,
+      "text": "“Pāpaṁ sahāyaṁ parivajjayetha,"
+    },
+    {
+      "id": "snp1.3:23.2",
+      "start": 230.884,
+      "end": 232.878,
+      "text": "Anatthadassiṁ visame niviṭṭhaṁ;"
+    },
+    {
+      "id": "snp1.3:23.3",
+      "start": 233.417,
+      "end": 235.593,
+      "text": "Sayaṁ na seve pasutaṁ pamattaṁ,"
+    },
+    {
+      "id": "snp1.3:23.4",
+      "start": 236.005,
+      "end": 238.084,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:24.1",
+      "start": 238.624,
+      "end": 240.769,
+      "text": "“Bahussutaṁ dhammadharaṁ bhajetha,"
+    },
+    {
+      "id": "snp1.3:24.2",
+      "start": 241.211,
+      "end": 243.423,
+      "text": "Mittaṁ uḷāraṁ paṭibhānavantaṁ;"
+    },
+    {
+      "id": "snp1.3:24.3",
+      "start": 243.97,
+      "end": 246.161,
+      "text": "Aññāya atthāni vineyya kaṅkhaṁ,"
+    },
+    {
+      "id": "snp1.3:24.4",
+      "start": 246.565,
+      "end": 248.608,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:25.1",
+      "start": 249.121,
+      "end": 251.27,
+      "text": "“Khiḍḍaṁ ratiṁ kāmasukhañca loke,"
+    },
+    {
+      "id": "snp1.3:25.2",
+      "start": 251.684,
+      "end": 253.704,
+      "text": "Analaṅkaritvā anapekkhamāno;"
+    },
+    {
+      "id": "snp1.3:25.3",
+      "start": 254.264,
+      "end": 256.604,
+      "text": "Vibhūsanaṭṭhānā virato saccavādī,"
+    },
+    {
+      "id": "snp1.3:25.4",
+      "start": 257.028,
+      "end": 259.064,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:26.1",
+      "start": 259.552,
+      "end": 261.714,
+      "text": "“Puttañca dāraṁ pitarañca mātaraṁ,"
+    },
+    {
+      "id": "snp1.3:26.2",
+      "start": 262.124,
+      "end": 264.182,
+      "text": "Dhanāni dhaññāni ca bandhavāni;"
+    },
+    {
+      "id": "snp1.3:26.3",
+      "start": 264.643,
+      "end": 266.668,
+      "text": "Hitvāna kāmāni yathodhikāni,"
+    },
+    {
+      "id": "snp1.3:26.4",
+      "start": 267.048,
+      "end": 269.087,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:27.1",
+      "start": 269.568,
+      "end": 271.996,
+      "text": "“Saṅgo eso parittamettha sokhyaṁ,"
+    },
+    {
+      "id": "snp1.3:27.2",
+      "start": 272.461,
+      "end": 274.51,
+      "text": "Appassādo dukkhamettha bhiyyo;"
+    },
+    {
+      "id": "snp1.3:27.3",
+      "start": 275.009,
+      "end": 277.147,
+      "text": "Gaḷo eso iti ñatvā matīmā,"
+    },
+    {
+      "id": "snp1.3:27.4",
+      "start": 277.525,
+      "end": 279.551,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:28.1",
+      "start": 279.977,
+      "end": 282.052,
+      "text": "“Sandālayitvāna saṁyojanāni,"
+    },
+    {
+      "id": "snp1.3:28.2",
+      "start": 282.446,
+      "end": 284.674,
+      "text": "Jālaṁva bhetvā salilambucārī;"
+    },
+    {
+      "id": "snp1.3:28.3",
+      "start": 285.201,
+      "end": 287.143,
+      "text": "Aggīva daḍḍhaṁ anivattamāno,"
+    },
+    {
+      "id": "snp1.3:28.4",
+      "start": 287.52,
+      "end": 289.572,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:29.1",
+      "start": 289.957,
+      "end": 292.346,
+      "text": "“Okkhittacakkhu na ca pādalolo,"
+    },
+    {
+      "id": "snp1.3:29.2",
+      "start": 292.657,
+      "end": 294.787,
+      "text": "Guttindriyo rakkhitamānasāno;"
+    },
+    {
+      "id": "snp1.3:29.3",
+      "start": 295.355,
+      "end": 297.36,
+      "text": "Anavassuto apariḍayhamāno,"
+    },
+    {
+      "id": "snp1.3:29.4",
+      "start": 297.719,
+      "end": 299.877,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:30.1",
+      "start": 300.762,
+      "end": 302.906,
+      "text": "“Ohārayitvā gihibyañjanāni,"
+    },
+    {
+      "id": "snp1.3:30.2",
+      "start": 303.235,
+      "end": 305.55,
+      "text": "Sañchannapatto yathā pārichatto;"
+    },
+    {
+      "id": "snp1.3:30.3",
+      "start": 306.081,
+      "end": 308.17,
+      "text": "Kāsāyavattho abhinikkhamitvā,"
+    },
+    {
+      "id": "snp1.3:30.4",
+      "start": 308.542,
+      "end": 310.55,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:31.1",
+      "start": 311.24,
+      "end": 313.395,
+      "text": "“Rasesu gedhaṁ akaraṁ alolo,"
+    },
+    {
+      "id": "snp1.3:31.2",
+      "start": 313.755,
+      "end": 315.591,
+      "text": "Anaññaposī sapadānacārī;"
+    },
+    {
+      "id": "snp1.3:31.3",
+      "start": 316.068,
+      "end": 318.097,
+      "text": "Kule kule appaṭibaddhacitto,"
+    },
+    {
+      "id": "snp1.3:31.4",
+      "start": 318.439,
+      "end": 320.475,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:32.1",
+      "start": 321.076,
+      "end": 323.134,
+      "text": "“Pahāya pañcāvaraṇāni cetaso,"
+    },
+    {
+      "id": "snp1.3:32.2",
+      "start": 323.493,
+      "end": 325.515,
+      "text": "Upakkilese byapanujja sabbe;"
+    },
+    {
+      "id": "snp1.3:32.3",
+      "start": 325.978,
+      "end": 328.024,
+      "text": "Anissito chetva sinehadosaṁ,"
+    },
+    {
+      "id": "snp1.3:32.4",
+      "start": 328.356,
+      "end": 330.366,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:33.1",
+      "start": 330.9,
+      "end": 333.07,
+      "text": "“Vipiṭṭhikatvāna sukhaṁ dukhañca,"
+    },
+    {
+      "id": "snp1.3:33.2",
+      "start": 333.444,
+      "end": 335.636,
+      "text": "Pubbeva ca somanassadomanassaṁ;"
+    },
+    {
+      "id": "snp1.3:33.3",
+      "start": 336.098,
+      "end": 338.342,
+      "text": "Laddhānupekkhaṁ samathaṁ visuddhaṁ,"
+    },
+    {
+      "id": "snp1.3:33.4",
+      "start": 338.678,
+      "end": 340.683,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:34.1",
+      "start": 341.229,
+      "end": 343.371,
+      "text": "“Āraddhaviriyo paramatthapattiyā,"
+    },
+    {
+      "id": "snp1.3:34.2",
+      "start": 343.716,
+      "end": 345.683,
+      "text": "Alīnacitto akusītavutti;"
+    },
+    {
+      "id": "snp1.3:34.3",
+      "start": 346.146,
+      "end": 348.351,
+      "text": "Daḷhanikkamo thāmabalūpapanno,"
+    },
+    {
+      "id": "snp1.3:34.4",
+      "start": 348.678,
+      "end": 350.655,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:35.1",
+      "start": 351.22,
+      "end": 353.379,
+      "text": "“Paṭisallānaṁ jhānamariñcamāno,"
+    },
+    {
+      "id": "snp1.3:35.2",
+      "start": 353.686,
+      "end": 355.782,
+      "text": "Dhammesu niccaṁ anudhammacārī;"
+    },
+    {
+      "id": "snp1.3:35.3",
+      "start": 356.263,
+      "end": 358.288,
+      "text": "Ādīnavaṁ sammasitā bhavesu,"
+    },
+    {
+      "id": "snp1.3:35.4",
+      "start": 358.62,
+      "end": 360.627,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:36.1",
+      "start": 360.956,
+      "end": 363.362,
+      "text": "“Taṇhakkhayaṁ patthayamappamatto,"
+    },
+    {
+      "id": "snp1.3:36.2",
+      "start": 363.787,
+      "end": 365.871,
+      "text": "Aneḷamūgo sutavā satīmā;"
+    },
+    {
+      "id": "snp1.3:36.3",
+      "start": 366.341,
+      "end": 368.797,
+      "text": "Saṅkhātadhammo niyato padhānavā,"
+    },
+    {
+      "id": "snp1.3:36.4",
+      "start": 369.201,
+      "end": 371.312,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:37.1",
+      "start": 372.122,
+      "end": 374.608,
+      "text": "“Sīhova saddesu asantasanto,"
+    },
+    {
+      "id": "snp1.3:37.2",
+      "start": 374.981,
+      "end": 377.293,
+      "text": "Vātova jālamhi asajjamāno;"
+    },
+    {
+      "id": "snp1.3:37.3",
+      "start": 377.857,
+      "end": 380.03,
+      "text": "Padumaṁva toyena alippamāno,"
+    },
+    {
+      "id": "snp1.3:37.4",
+      "start": 380.362,
+      "end": 382.342,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:38.1",
+      "start": 383.115,
+      "end": 385.372,
+      "text": "“Sīho yathā dāṭhabalī pasayha,"
+    },
+    {
+      "id": "snp1.3:38.2",
+      "start": 385.722,
+      "end": 387.843,
+      "text": "Rājā migānaṁ abhibhuyya cārī;"
+    },
+    {
+      "id": "snp1.3:38.3",
+      "start": 388.321,
+      "end": 390.477,
+      "text": "Sevetha pantāni senāsanāni,"
+    },
+    {
+      "id": "snp1.3:38.4",
+      "start": 390.807,
+      "end": 392.728,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:39.1",
+      "start": 393.505,
+      "end": 395.907,
+      "text": "“Mettaṁ upekkhaṁ karuṇaṁ vimuttiṁ,"
+    },
+    {
+      "id": "snp1.3:39.2",
+      "start": 396.251,
+      "end": 398.23,
+      "text": "Āsevamāno muditañca kāle;"
+    },
+    {
+      "id": "snp1.3:39.3",
+      "start": 398.649,
+      "end": 400.858,
+      "text": "Sabbena lokena avirujjhamāno,"
+    },
+    {
+      "id": "snp1.3:39.4",
+      "start": 401.163,
+      "end": 403.099,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:40.1",
+      "start": 403.857,
+      "end": 406.135,
+      "text": "“Rāgañca dosañca pahāya mohaṁ,"
+    },
+    {
+      "id": "snp1.3:40.2",
+      "start": 406.44,
+      "end": 408.52,
+      "text": "Sandālayitvāna saṁyojanāni;"
+    },
+    {
+      "id": "snp1.3:40.3",
+      "start": 408.983,
+      "end": 410.92,
+      "text": "Asantasaṁ jīvitasaṅkhayamhi,"
+    },
+    {
+      "id": "snp1.3:40.4",
+      "start": 411.245,
+      "end": 413.182,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:41.1",
+      "start": 413.895,
+      "end": 416.063,
+      "text": "“Bhajanti sevanti ca kāraṇatthā,"
+    },
+    {
+      "id": "snp1.3:41.2",
+      "start": 416.407,
+      "end": 418.656,
+      "text": "Nikkāraṇā dullabhā ajja mittā;"
+    },
+    {
+      "id": "snp1.3:41.3",
+      "start": 419.153,
+      "end": 421.382,
+      "text": "Attaṭṭhapaññā asucī manussā,"
+    },
+    {
+      "id": "snp1.3:41.4",
+      "start": 421.689,
+      "end": 423.618,
+      "text": "Eko care khaggavisāṇakappo”."
+    },
+    {
+      "id": "snp1.3:41.5",
+      "start": 424.445,
+      "end": 426.385,
+      "text": "Khaggavisāṇasuttaṁ tatiyaṁ."
+    }
+  ]
+}

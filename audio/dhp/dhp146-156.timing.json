@@ -1,0 +1,557 @@
+{
+  "audio_duration": 116.4,
+  "screens": [
+    {
+      "end": 4.569,
+      "segments": [
+        "dhp146:0.1",
+        "dhp146:0.2",
+        "dhp146:0.3"
+      ],
+      "start": 0.0
+    },
+    {
+      "end": 15.243,
+      "segments": [
+        "dhp146:0.4",
+        "dhp146:1",
+        "dhp146:2",
+        "dhp146:3",
+        "dhp146:4"
+      ],
+      "start": 4.569
+    },
+    {
+      "end": 24.729,
+      "segments": [
+        "dhp147:0",
+        "dhp147:1",
+        "dhp147:2",
+        "dhp147:3",
+        "dhp147:4"
+      ],
+      "start": 15.243
+    },
+    {
+      "end": 34.346,
+      "segments": [
+        "dhp148:0",
+        "dhp148:1",
+        "dhp148:2",
+        "dhp148:3",
+        "dhp148:4"
+      ],
+      "start": 24.729
+    },
+    {
+      "end": 44.51,
+      "segments": [
+        "dhp149:0",
+        "dhp149:1",
+        "dhp149:2",
+        "dhp149:3",
+        "dhp149:4"
+      ],
+      "start": 34.346
+    },
+    {
+      "end": 55.144,
+      "segments": [
+        "dhp150:0",
+        "dhp150:1",
+        "dhp150:2",
+        "dhp150:3",
+        "dhp150:4"
+      ],
+      "start": 44.51
+    },
+    {
+      "end": 66.754,
+      "segments": [
+        "dhp151:0",
+        "dhp151:1",
+        "dhp151:2",
+        "dhp151:3",
+        "dhp151:4"
+      ],
+      "start": 55.144
+    },
+    {
+      "end": 76.267,
+      "segments": [
+        "dhp152:0",
+        "dhp152:1",
+        "dhp152:2",
+        "dhp152:3",
+        "dhp152:4"
+      ],
+      "start": 66.754
+    },
+    {
+      "end": 85.341,
+      "segments": [
+        "dhp153:0",
+        "dhp153:1",
+        "dhp153:2",
+        "dhp153:3",
+        "dhp153:4"
+      ],
+      "start": 76.267
+    },
+    {
+      "end": 96.368,
+      "segments": [
+        "dhp154:1",
+        "dhp154:2",
+        "dhp154:3",
+        "dhp154:4",
+        "dhp154:5",
+        "dhp154:6"
+      ],
+      "start": 85.341
+    },
+    {
+      "end": 106.346,
+      "segments": [
+        "dhp155:0",
+        "dhp155:1",
+        "dhp155:2",
+        "dhp155:3",
+        "dhp155:4"
+      ],
+      "start": 96.368
+    },
+    {
+      "end": 113.908,
+      "segments": [
+        "dhp156:1",
+        "dhp156:2",
+        "dhp156:3",
+        "dhp156:4"
+      ],
+      "start": 106.346
+    },
+    {
+      "end": 116.4,
+      "segments": [
+        "dhp156:5"
+      ],
+      "start": 113.908
+    }
+  ],
+  "segments": [
+    {
+      "end": 1.324,
+      "english": "",
+      "id": "dhp146:0.1",
+      "pali": "Khuddakanikāya",
+      "start": 0.0
+    },
+    {
+      "end": 2.719,
+      "english": "",
+      "id": "dhp146:0.2",
+      "pali": "Dhammapada",
+      "start": 1.885
+    },
+    {
+      "end": 4.211,
+      "english": "The Chapter about Old Age",
+      "id": "dhp146:0.3",
+      "pali": "Jarāvagga",
+      "start": 3.349
+    },
+    {
+      "end": 7.095,
+      "english": "",
+      "id": "dhp146:0.4",
+      "pali": "Visākhāyasahāyikānaṁvatthu",
+      "start": 4.927
+    },
+    {
+      "end": 9.358,
+      "english": "Why this laughter, why this joy, when the world is constantly burning,",
+      "id": "dhp146:1",
+      "pali": "Ko nu hāso kimānando,",
+      "start": 7.771
+    },
+    {
+      "end": 11.214,
+      "english": "",
+      "id": "dhp146:2",
+      "pali": "niccaṁ pajjalite sati;",
+      "start": 9.646
+    },
+    {
+      "end": 13.125,
+      "english": "why, when enveloped by darkness, do you not seek for a light?",
+      "id": "dhp146:3",
+      "pali": "Andhakārena onaddhā,",
+      "start": 11.633
+    },
+    {
+      "end": 14.826,
+      "english": "",
+      "id": "dhp146:4",
+      "pali": "padīpaṁ na gavesatha.",
+      "start": 13.46
+    },
+    {
+      "end": 16.679,
+      "english": "",
+      "id": "dhp147:0",
+      "pali": "Sirimāvatthu",
+      "start": 15.659
+    },
+    {
+      "end": 18.854,
+      "english": "See this beautified manikin, a heap of sores that is raised up,",
+      "id": "dhp147:1",
+      "pali": "Passa cittakataṁ bimbaṁ,",
+      "start": 17.296
+    },
+    {
+      "end": 20.556,
+      "english": "",
+      "id": "dhp147:2",
+      "pali": "arukāyaṁ samussitaṁ;",
+      "start": 19.154
+    },
+    {
+      "end": 22.528,
+      "english": "sick, imagined in many ways, which has nothing stable or firm.",
+      "id": "dhp147:3",
+      "pali": "Āturaṁ bahusaṅkappaṁ,",
+      "start": 20.984
+    },
+    {
+      "end": 24.294,
+      "english": "",
+      "id": "dhp147:4",
+      "pali": "yassa natthi dhuvaṁ ṭhiti.",
+      "start": 22.822
+    },
+    {
+      "end": 26.464,
+      "english": "",
+      "id": "dhp148:0",
+      "pali": "Uttarātherīvatthu",
+      "start": 25.164
+    },
+    {
+      "end": 28.492,
+      "english": "This body is worn out, a nest of disease, perishing,",
+      "id": "dhp148:1",
+      "pali": "Parijiṇṇamidaṁ rūpaṁ,",
+      "start": 27.118
+    },
+    {
+      "end": 30.317,
+      "english": "",
+      "id": "dhp148:2",
+      "pali": "roganīḷaṁ pabhaṅguraṁ;",
+      "start": 28.757
+    },
+    {
+      "end": 32.307,
+      "english": "the putrid body comes to destruction, for life ends in death.",
+      "id": "dhp148:3",
+      "pali": "Bhijjati pūtisandeho,",
+      "start": 30.696
+    },
+    {
+      "end": 34.025,
+      "english": "",
+      "id": "dhp148:4",
+      "pali": "maraṇantañhi jīvitaṁ.",
+      "start": 32.583
+    },
+    {
+      "end": 36.904,
+      "english": "",
+      "id": "dhp149:0",
+      "pali": "Sambahulaadhimānikabhikkhuvatthu",
+      "start": 34.668
+    },
+    {
+      "end": 38.956,
+      "english": "Like discarded white gourds thrown away in autumn",
+      "id": "dhp149:1",
+      "pali": "Yānimāni apatthāni,",
+      "start": 37.409
+    },
+    {
+      "end": 40.559,
+      "english": "",
+      "id": "dhp149:2",
+      "pali": "alābūneva sārade;",
+      "start": 39.208
+    },
+    {
+      "end": 42.465,
+      "english": "are these grey bones; seeing them, why is there delight?",
+      "id": "dhp149:3",
+      "pali": "Kāpotakāni aṭṭhīni,",
+      "start": 40.952
+    },
+    {
+      "end": 44.215,
+      "english": "",
+      "id": "dhp149:4",
+      "pali": "tāni disvāna kā rati.",
+      "start": 42.788
+    },
+    {
+      "end": 47.491,
+      "english": "",
+      "id": "dhp150:0",
+      "pali": "Janapadakalyāṇīrūpanandātherīvatthu",
+      "start": 44.805
+    },
+    {
+      "end": 49.542,
+      "english": "This fortress is made out of bones,",
+      "id": "dhp150:1",
+      "pali": "Aṭṭhīnaṁ nagaraṁ kataṁ,",
+      "start": 48.092
+    },
+    {
+      "end": 51.136,
+      "english": "plastered over with flesh and blood,",
+      "id": "dhp150:2",
+      "pali": "maṁsalohitalepanaṁ;",
+      "start": 49.792
+    },
+    {
+      "end": 53.003,
+      "english": "but hidden within lie old age,",
+      "id": "dhp150:3",
+      "pali": "Yattha jarā ca maccu ca,",
+      "start": 51.497
+    },
+    {
+      "end": 54.828,
+      "english": "death, also conceit and anger.",
+      "id": "dhp150:4",
+      "pali": "māno makkho ca ohito.",
+      "start": 53.254
+    },
+    {
+      "end": 56.771,
+      "english": "",
+      "id": "dhp151:0",
+      "pali": "Mallikādevīvatthu",
+      "start": 55.459
+    },
+    {
+      "end": 59.477,
+      "english": "Decorated royal chariots decay,",
+      "id": "dhp151:1",
+      "pali": "Jīranti ve rājarathā sucittā,",
+      "start": 57.311
+    },
+    {
+      "end": 61.732,
+      "english": "and the body also decays,",
+      "id": "dhp151:2",
+      "pali": "Atho sarīrampi jaraṁ upeti;",
+      "start": 59.815
+    },
+    {
+      "end": 64.185,
+      "english": "but the good Dhamma does not decay,",
+      "id": "dhp151:3",
+      "pali": "Satañca dhammo na jaraṁ upeti,",
+      "start": 62.103
+    },
+    {
+      "end": 66.442,
+      "english": "the good surely pass it on to the good.",
+      "id": "dhp151:4",
+      "pali": "Santo have sabbhi pavedayanti.",
+      "start": 64.437
+    },
+    {
+      "end": 68.511,
+      "english": "",
+      "id": "dhp152:0",
+      "pali": "Lāḷudāyītheravatthu",
+      "start": 67.065
+    },
+    {
+      "end": 70.53,
+      "english": "The person of little learning increases in age like an ox,",
+      "id": "dhp152:1",
+      "pali": "Appassutāyaṁ puriso,",
+      "start": 69.035
+    },
+    {
+      "end": 72.147,
+      "english": "",
+      "id": "dhp152:2",
+      "pali": "balībaddhova jīrati;",
+      "start": 70.756
+    },
+    {
+      "end": 74.168,
+      "english": "(for although) his flesh does increase, his wisdom does not increase.",
+      "id": "dhp152:3",
+      "pali": "Maṁsāni tassa vaḍḍhanti,",
+      "start": 72.524
+    },
+    {
+      "end": 75.904,
+      "english": "",
+      "id": "dhp152:4",
+      "pali": "paññā tassa na vaḍḍhati.",
+      "start": 74.455
+    },
+    {
+      "end": 77.466,
+      "english": "",
+      "id": "dhp153:0",
+      "pali": "Udānavatthu",
+      "start": 76.629
+    },
+    {
+      "end": 79.407,
+      "english": "Through the round of countless births and deaths I have wandered without finding",
+      "id": "dhp153:1",
+      "pali": "Anekajātisaṁsāraṁ,",
+      "start": 78.006
+    },
+    {
+      "end": 81.355,
+      "english": "",
+      "id": "dhp153:2",
+      "pali": "sandhāvissaṁ anibbisaṁ;",
+      "start": 79.629
+    },
+    {
+      "end": 83.226,
+      "english": "the housebuilder I was seeking: born and suffering once again.",
+      "id": "dhp153:3",
+      "pali": "Gahakāraṁ gavesanto,",
+      "start": 81.739
+    },
+    {
+      "end": 85.076,
+      "english": "",
+      "id": "dhp153:4",
+      "pali": "dukkhā jāti punappunaṁ.",
+      "start": 83.453
+    },
+    {
+      "end": 87.072,
+      "english": "O housebuilder, now you are seen! You will not build the house again:",
+      "id": "dhp154:1",
+      "pali": "Gahakāraka diṭṭhosi,",
+      "start": 85.605
+    },
+    {
+      "end": 88.696,
+      "english": "",
+      "id": "dhp154:2",
+      "pali": "puna gehaṁ na kāhasi;",
+      "start": 87.336
+    },
+    {
+      "end": 90.825,
+      "english": "all your rafters have been broken, and the ridgepole has been destroyed,",
+      "id": "dhp154:3",
+      "pali": "Sabbā te phāsukā bhaggā,",
+      "start": 89.06
+    },
+    {
+      "end": 92.531,
+      "english": "",
+      "id": "dhp154:4",
+      "pali": "gahakūṭaṁ visaṅkhataṁ;",
+      "start": 91.058
+    },
+    {
+      "end": 94.365,
+      "english": "my mind has reached the unconditioned, and craving’s end has been achieved.",
+      "id": "dhp154:5",
+      "pali": "Visaṅkhāragataṁ cittaṁ,",
+      "start": 92.866
+    },
+    {
+      "end": 96.071,
+      "english": "",
+      "id": "dhp154:6",
+      "pali": "taṇhānaṁ khayamajjhagā.",
+      "start": 94.618
+    },
+    {
+      "end": 98.439,
+      "english": "",
+      "id": "dhp155:0",
+      "pali": "Mahādhanaseṭṭhiputtavatthu",
+      "start": 96.664
+    },
+    {
+      "end": 100.55,
+      "english": "Not having lived the holy life, not having gained wealth in their youth,",
+      "id": "dhp155:1",
+      "pali": "Acaritvā brahmacariyaṁ,",
+      "start": 99.037
+    },
+    {
+      "end": 102.335,
+      "english": "",
+      "id": "dhp155:2",
+      "pali": "aladdhā yobbane dhanaṁ;",
+      "start": 100.83
+    },
+    {
+      "end": 104.394,
+      "english": "they waste away like herons in a small lake devoid of fish.",
+      "id": "dhp155:3",
+      "pali": "Jiṇṇakoñcāva jhāyanti,",
+      "start": 102.688
+    },
+    {
+      "end": 106.048,
+      "english": "",
+      "id": "dhp155:4",
+      "pali": "khīṇamaccheva pallale.",
+      "start": 104.649
+    },
+    {
+      "end": 108.156,
+      "english": "Not having lived the holy life, not having gained wealth in their youth,",
+      "id": "dhp156:1",
+      "pali": "Acaritvā brahmacariyaṁ,",
+      "start": 106.644
+    },
+    {
+      "end": 109.947,
+      "english": "",
+      "id": "dhp156:2",
+      "pali": "aladdhā yobbane dhanaṁ;",
+      "start": 108.429
+    },
+    {
+      "end": 112.014,
+      "english": "they lie like (shafts) shot from a bow, wailing about things in the past.",
+      "id": "dhp156:3",
+      "pali": "Senti cāpātikhīṇāva,",
+      "start": 110.281
+    },
+    {
+      "end": 113.662,
+      "english": "",
+      "id": "dhp156:4",
+      "pali": "purāṇāni anutthunaṁ.",
+      "start": 112.311
+    },
+    {
+      "end": 115.681,
+      "english": "The Chapter about Old Age, the Eleventh",
+      "id": "dhp156:5",
+      "pali": "Jarāvaggo ekādasamo.",
+      "start": 114.155
+    }
+  ]
+}

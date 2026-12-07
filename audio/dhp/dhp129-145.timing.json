@@ -1,0 +1,801 @@
+{
+  "audio_duration": 183.487,
+  "screens": [
+    {
+      "end": 4.761,
+      "segments": [
+        "dhp129:0.1",
+        "dhp129:0.2",
+        "dhp129:0.3"
+      ],
+      "start": 0.0
+    },
+    {
+      "end": 15.974,
+      "segments": [
+        "dhp129:0.4",
+        "dhp129:1",
+        "dhp129:2",
+        "dhp129:3",
+        "dhp129:4"
+      ],
+      "start": 4.761
+    },
+    {
+      "end": 26.466,
+      "segments": [
+        "dhp130:0",
+        "dhp130:1",
+        "dhp130:2",
+        "dhp130:3",
+        "dhp130:4"
+      ],
+      "start": 15.974
+    },
+    {
+      "end": 37.165,
+      "segments": [
+        "dhp131:0",
+        "dhp131:1",
+        "dhp131:2",
+        "dhp131:3",
+        "dhp131:4"
+      ],
+      "start": 26.466
+    },
+    {
+      "end": 45.268,
+      "segments": [
+        "dhp132:1",
+        "dhp132:2",
+        "dhp132:3",
+        "dhp132:4"
+      ],
+      "start": 37.165
+    },
+    {
+      "end": 55.536,
+      "segments": [
+        "dhp133:0",
+        "dhp133:1",
+        "dhp133:2",
+        "dhp133:3",
+        "dhp133:4"
+      ],
+      "start": 45.268
+    },
+    {
+      "end": 63.712,
+      "segments": [
+        "dhp134:1",
+        "dhp134:2",
+        "dhp134:3",
+        "dhp134:4"
+      ],
+      "start": 55.536
+    },
+    {
+      "end": 74.112,
+      "segments": [
+        "dhp135:0",
+        "dhp135:1",
+        "dhp135:2",
+        "dhp135:3",
+        "dhp135:4"
+      ],
+      "start": 63.712
+    },
+    {
+      "end": 83.862,
+      "segments": [
+        "dhp136:0",
+        "dhp136:1",
+        "dhp136:2",
+        "dhp136:3",
+        "dhp136:4"
+      ],
+      "start": 74.112
+    },
+    {
+      "end": 94.507,
+      "segments": [
+        "dhp137:0",
+        "dhp137:1",
+        "dhp137:2",
+        "dhp137:3",
+        "dhp137:4"
+      ],
+      "start": 83.862
+    },
+    {
+      "end": 102.499,
+      "segments": [
+        "dhp138:1",
+        "dhp138:2",
+        "dhp138:3",
+        "dhp138:4"
+      ],
+      "start": 94.507
+    },
+    {
+      "end": 110.246,
+      "segments": [
+        "dhp139:1",
+        "dhp139:2",
+        "dhp139:3",
+        "dhp139:4"
+      ],
+      "start": 102.499
+    },
+    {
+      "end": 118.527,
+      "segments": [
+        "dhp140:1",
+        "dhp140:2",
+        "dhp140:3",
+        "dhp140:4"
+      ],
+      "start": 110.246
+    },
+    {
+      "end": 131.944,
+      "segments": [
+        "dhp141:0",
+        "dhp141:1",
+        "dhp141:2",
+        "dhp141:3",
+        "dhp141:4"
+      ],
+      "start": 118.527
+    },
+    {
+      "end": 145.183,
+      "segments": [
+        "dhp142:0",
+        "dhp142:1",
+        "dhp142:2",
+        "dhp142:3",
+        "dhp142:4"
+      ],
+      "start": 131.944
+    },
+    {
+      "end": 155.564,
+      "segments": [
+        "dhp143:0",
+        "dhp143:1",
+        "dhp143:2",
+        "dhp143:3",
+        "dhp143:4"
+      ],
+      "start": 145.183
+    },
+    {
+      "end": 170.958,
+      "segments": [
+        "dhp144:1",
+        "dhp144:2",
+        "dhp144:3",
+        "dhp144:4",
+        "dhp144:5",
+        "dhp144:6"
+      ],
+      "start": 155.564
+    },
+    {
+      "end": 181.566,
+      "segments": [
+        "dhp145:0",
+        "dhp145:1",
+        "dhp145:2",
+        "dhp145:3",
+        "dhp145:4"
+      ],
+      "start": 170.958
+    },
+    {
+      "end": 183.487,
+      "segments": [
+        "dhp145:5"
+      ],
+      "start": 181.566
+    }
+  ],
+  "segments": [
+    {
+      "end": 1.256,
+      "english": "",
+      "id": "dhp129:0.1",
+      "pali": "Khuddakanikāya",
+      "start": 0.0
+    },
+    {
+      "end": 2.704,
+      "english": "",
+      "id": "dhp129:0.2",
+      "pali": "Dhammapada",
+      "start": 1.909
+    },
+    {
+      "end": 4.347,
+      "english": "The Chapter about the Stick",
+      "id": "dhp129:0.3",
+      "pali": "Daṇḍavagga",
+      "start": 3.431
+    },
+    {
+      "end": 6.86,
+      "english": "",
+      "id": "dhp129:0.4",
+      "pali": "Chabbaggiyabhikkhuvatthu",
+      "start": 5.175
+    },
+    {
+      "end": 9.46,
+      "english": "Everyone trembles at the stick, everyone is in fear of death,",
+      "id": "dhp129:1",
+      "pali": "Sabbe tasanti daṇḍassa,",
+      "start": 7.706
+    },
+    {
+      "end": 11.468,
+      "english": "",
+      "id": "dhp129:2",
+      "pali": "sabbe bhāyanti maccuno;",
+      "start": 9.792
+    },
+    {
+      "end": 13.601,
+      "english": "comparing oneself (with others), one should not hurt or have (them) hurt.",
+      "id": "dhp129:3",
+      "pali": "Attānaṁ upamaṁ katvā,",
+      "start": 11.833
+    },
+    {
+      "end": 15.51,
+      "english": "",
+      "id": "dhp129:4",
+      "pali": "na haneyya na ghātaye.",
+      "start": 13.945
+    },
+    {
+      "end": 17.682,
+      "english": "",
+      "id": "dhp130:0",
+      "pali": "Chabbaggiyavatthu",
+      "start": 16.438
+    },
+    {
+      "end": 20.201,
+      "english": "Everyone trembles at the stick, for all of them life is dear,",
+      "id": "dhp130:1",
+      "pali": "Sabbe tasanti daṇḍassa,",
+      "start": 18.467
+    },
+    {
+      "end": 22.182,
+      "english": "",
+      "id": "dhp130:2",
+      "pali": "sabbesaṁ jīvitaṁ piyaṁ;",
+      "start": 20.476
+    },
+    {
+      "end": 24.185,
+      "english": "comparing oneself (with others), one should not hurt or have (them) hurt.",
+      "id": "dhp130:3",
+      "pali": "Attānaṁ upamaṁ katvā,",
+      "start": 22.599
+    },
+    {
+      "end": 26.019,
+      "english": "",
+      "id": "dhp130:4",
+      "pali": "na haneyya na ghātaye.",
+      "start": 24.489
+    },
+    {
+      "end": 28.59,
+      "english": "",
+      "id": "dhp131:0",
+      "pali": "Sambahulakumārakavatthu",
+      "start": 26.913
+    },
+    {
+      "end": 30.976,
+      "english": "One who harms with a stick beings who desire happiness,",
+      "id": "dhp131:1",
+      "pali": "Sukhakāmāni bhūtāni,",
+      "start": 29.387
+    },
+    {
+      "end": 32.761,
+      "english": "",
+      "id": "dhp131:2",
+      "pali": "yo daṇḍena vihiṁsati;",
+      "start": 31.213
+    },
+    {
+      "end": 34.669,
+      "english": "while seeking happiness for himself, won’t find happiness after death.",
+      "id": "dhp131:3",
+      "pali": "Attano sukhamesāno,",
+      "start": 33.24
+    },
+    {
+      "end": 36.713,
+      "english": "",
+      "id": "dhp131:4",
+      "pali": "pecca so na labhate sukhaṁ.",
+      "start": 34.997
+    },
+    {
+      "end": 39.209,
+      "english": "One who harms not with a stick beings who desire happiness,",
+      "id": "dhp132:1",
+      "pali": "Sukhakāmāni bhūtāni,",
+      "start": 37.617
+    },
+    {
+      "end": 41.084,
+      "english": "",
+      "id": "dhp132:2",
+      "pali": "yo daṇḍena na hiṁsati;",
+      "start": 39.46
+    },
+    {
+      "end": 42.897,
+      "english": "while seeking happiness for himself, will find happiness after death.",
+      "id": "dhp132:3",
+      "pali": "Attano sukhamesāno,",
+      "start": 41.487
+    },
+    {
+      "end": 44.831,
+      "english": "",
+      "id": "dhp132:4",
+      "pali": "pecca so labhate sukhaṁ.",
+      "start": 43.215
+    },
+    {
+      "end": 47.272,
+      "english": "",
+      "id": "dhp133:0",
+      "pali": "Koṇḍadhānattheravatthu",
+      "start": 45.706
+    },
+    {
+      "end": 49.57,
+      "english": "Do not say anything harsh, spoken to they might answer back to you,",
+      "id": "dhp133:1",
+      "pali": "Māvoca pharusaṁ kañci,",
+      "start": 47.842
+    },
+    {
+      "end": 51.377,
+      "english": "",
+      "id": "dhp133:2",
+      "pali": "vuttā paṭivadeyyu taṁ;",
+      "start": 49.831
+    },
+    {
+      "end": 53.296,
+      "english": "for arrogant talk entails misery, and they might strike you back with a stick.",
+      "id": "dhp133:3",
+      "pali": "Dukkhā hi sārambhakathā,",
+      "start": 51.764
+    },
+    {
+      "end": 55.121,
+      "english": "",
+      "id": "dhp133:4",
+      "pali": "paṭidaṇḍā phuseyyu taṁ.",
+      "start": 53.629
+    },
+    {
+      "end": 57.647,
+      "english": "If you make no sound like a gong that is broken,",
+      "id": "dhp134:1",
+      "pali": "Sace neresi attānaṁ,",
+      "start": 55.952
+    },
+    {
+      "end": 59.375,
+      "english": "",
+      "id": "dhp134:2",
+      "pali": "kaṁso upahato yathā;",
+      "start": 57.921
+    },
+    {
+      "end": 61.388,
+      "english": "you are (like) one who has attained Nibbāna, contention is not found in you.",
+      "id": "dhp134:3",
+      "pali": "Esa pattosi nibbānaṁ,",
+      "start": 59.789
+    },
+    {
+      "end": 63.317,
+      "english": "",
+      "id": "dhp134:4",
+      "pali": "sārambho te na vijjati.",
+      "start": 61.594
+    },
+    {
+      "end": 65.931,
+      "english": "",
+      "id": "dhp135:0",
+      "pali": "Uposathikaitthīnaṁvatthu",
+      "start": 64.106
+    },
+    {
+      "end": 68.173,
+      "english": "Like a cowherd with a stick drives cattle to pasture,",
+      "id": "dhp135:1",
+      "pali": "Yathā daṇḍena gopālo,",
+      "start": 66.603
+    },
+    {
+      "end": 70.017,
+      "english": "",
+      "id": "dhp135:2",
+      "pali": "gāvo pājeti gocaraṁ;",
+      "start": 68.415
+    },
+    {
+      "end": 71.894,
+      "english": "so do old age and death drive life out of beings.",
+      "id": "dhp135:3",
+      "pali": "Evaṁ jarā ca maccu ca,",
+      "start": 70.415
+    },
+    {
+      "end": 73.734,
+      "english": "",
+      "id": "dhp135:4",
+      "pali": "āyuṁ pājenti pāṇinaṁ.",
+      "start": 72.194
+    },
+    {
+      "end": 75.767,
+      "english": "",
+      "id": "dhp136:0",
+      "pali": "Ajagarapetavatthu",
+      "start": 74.49
+    },
+    {
+      "end": 77.84,
+      "english": "The fool does not understand the wicked deeds he is doing,",
+      "id": "dhp136:1",
+      "pali": "Atha pāpāni kammāni,",
+      "start": 76.371
+    },
+    {
+      "end": 79.643,
+      "english": "",
+      "id": "dhp136:2",
+      "pali": "karaṁ bālo na bujjhati;",
+      "start": 78.119
+    },
+    {
+      "end": 81.636,
+      "english": "the stupid one is consumed by his deeds as (by) a burning fire.",
+      "id": "dhp136:3",
+      "pali": "Sehi kammehi dummedho,",
+      "start": 79.984
+    },
+    {
+      "end": 83.381,
+      "english": "",
+      "id": "dhp136:4",
+      "pali": "aggidaḍḍhova tappati.",
+      "start": 81.939
+    },
+    {
+      "end": 86.39,
+      "english": "",
+      "id": "dhp137:0",
+      "pali": "Mahāmoggallānattheravatthu",
+      "start": 84.343
+    },
+    {
+      "end": 88.622,
+      "english": "Whoever offends with a stick those who are inoffensive and harmless",
+      "id": "dhp137:1",
+      "pali": "Yo daṇḍena adaṇḍesu,",
+      "start": 86.962
+    },
+    {
+      "end": 90.393,
+      "english": "",
+      "id": "dhp137:2",
+      "pali": "appaduṭṭhesu dussati;",
+      "start": 88.909
+    },
+    {
+      "end": 92.391,
+      "english": "will quickly fall into one of ten states:",
+      "id": "dhp137:3",
+      "pali": "Dasannamaññataraṁ ṭhānaṁ,",
+      "start": 90.726
+    },
+    {
+      "end": 94.064,
+      "english": "",
+      "id": "dhp137:4",
+      "pali": "khippameva nigacchati.",
+      "start": 92.65
+    },
+    {
+      "end": 96.593,
+      "english": "harsh feelings, loss (of his wealth), and the break up of the body,",
+      "id": "dhp138:1",
+      "pali": "Vedanaṁ pharusaṁ jāniṁ,",
+      "start": 94.951
+    },
+    {
+      "end": 98.244,
+      "english": "",
+      "id": "dhp138:2",
+      "pali": "sarīrassa va bhedanaṁ;",
+      "start": 96.787
+    },
+    {
+      "end": 100.148,
+      "english": "or even heavy affliction, or surely he will lose his mind,",
+      "id": "dhp138:3",
+      "pali": "Garukaṁ vāpi ābādhaṁ,",
+      "start": 98.537
+    },
+    {
+      "end": 102.046,
+      "english": "",
+      "id": "dhp138:4",
+      "pali": "cittakkhepaṁ va pāpuṇe.",
+      "start": 100.432
+    },
+    {
+      "end": 104.572,
+      "english": "(there may be) danger from the King, or slander that is terrible,",
+      "id": "dhp139:1",
+      "pali": "Rājato vā upasaggaṁ,",
+      "start": 102.953
+    },
+    {
+      "end": 106.434,
+      "english": "",
+      "id": "dhp139:2",
+      "pali": "Abbhakkhānaṁ va dāruṇaṁ;",
+      "start": 104.847
+    },
+    {
+      "end": 108.186,
+      "english": "(he may suffer from) loss of kin, or (from) the destruction of wealth,",
+      "id": "dhp139:3",
+      "pali": "Parikkhayaṁ va ñātīnaṁ,",
+      "start": 106.777
+    },
+    {
+      "end": 110.04,
+      "english": "",
+      "id": "dhp139:4",
+      "pali": "Bhogānaṁ va pabhaṅguraṁ.",
+      "start": 108.418
+    },
+    {
+      "end": 112.053,
+      "english": "also his houses may be consumed by flames and fire,",
+      "id": "dhp140:1",
+      "pali": "Atha vāssa agārāni,",
+      "start": 110.451
+    },
+    {
+      "end": 113.889,
+      "english": "",
+      "id": "dhp140:2",
+      "pali": "aggi ḍahati pāvako;",
+      "start": 112.35
+    },
+    {
+      "end": 116.277,
+      "english": "and at the break-up of the body that one lacking in wisdom will arise in the underworld.",
+      "id": "dhp140:3",
+      "pali": "Kāyassa bhedā duppañño,",
+      "start": 114.501
+    },
+    {
+      "end": 118.112,
+      "english": "",
+      "id": "dhp140:4",
+      "pali": "nirayaṁ sopapajjati.",
+      "start": 116.614
+    },
+    {
+      "end": 120.621,
+      "english": "",
+      "id": "dhp141:0",
+      "pali": "Bahubhaṇḍikabhikkhuvatthu",
+      "start": 118.941
+    },
+    {
+      "end": 123.884,
+      "english": "Not going naked, nor matted hair, nor mud,",
+      "id": "dhp141:1",
+      "pali": "Na naggacariyā na jaṭā na paṅkā,",
+      "start": 121.618
+    },
+    {
+      "end": 126.34,
+      "english": "nor fasting or lying on stony ground,",
+      "id": "dhp141:2",
+      "pali": "Nānāsakā thaṇḍilasāyikā vā;",
+      "start": 124.352
+    },
+    {
+      "end": 128.991,
+      "english": "dust and dirt, (or) striving while squatting,",
+      "id": "dhp141:3",
+      "pali": "Rajojallaṁ ukkuṭikappadhānaṁ,",
+      "start": 126.911
+    },
+    {
+      "end": 131.551,
+      "english": "can purify a mortal who has not removed uncertainty.",
+      "id": "dhp141:4",
+      "pali": "Sodhenti maccaṁ avitiṇṇakaṅkhaṁ.",
+      "start": 129.301
+    },
+    {
+      "end": 134.004,
+      "english": "",
+      "id": "dhp142:0",
+      "pali": "Santatimahāmattavatthu",
+      "start": 132.337
+    },
+    {
+      "end": 136.799,
+      "english": "Even if he were to adorn himself,",
+      "id": "dhp142:1",
+      "pali": "Alaṅkato cepi samaṁ careyya,",
+      "start": 134.791
+    },
+    {
+      "end": 139.385,
+      "english": "(but) is peaceful, trained, settled, spiritual,",
+      "id": "dhp142:2",
+      "pali": "Santo danto niyato brahmacārī;",
+      "start": 137.097
+    },
+    {
+      "end": 142.043,
+      "english": "and has put aside the stick towards all beings,",
+      "id": "dhp142:3",
+      "pali": "Sabbesu bhūtesu nidhāya daṇḍaṁ,",
+      "start": 139.854
+    },
+    {
+      "end": 144.749,
+      "english": "he is a brahmin, an ascetic, a monastic.",
+      "id": "dhp142:4",
+      "pali": "So brāhmaṇo so samaṇo sa bhikkhu.",
+      "start": 142.354
+    },
+    {
+      "end": 147.369,
+      "english": "",
+      "id": "dhp143:0",
+      "pali": "Pilotikatissattheravatthu",
+      "start": 145.616
+    },
+    {
+      "end": 149.569,
+      "english": "Whatever person in the world is found restrained by conscience,",
+      "id": "dhp143:1",
+      "pali": "Hirīnisedho puriso,",
+      "start": 148.191
+    },
+    {
+      "end": 151.305,
+      "english": "",
+      "id": "dhp143:2",
+      "pali": "koci lokasmi vijjati;",
+      "start": 149.897
+    },
+    {
+      "end": 153.303,
+      "english": "and is aware of his fault, is like a good horse that is (restrained) by a whip.",
+      "id": "dhp143:3",
+      "pali": "Yo niddaṁ apabodheti,",
+      "start": 151.731
+    },
+    {
+      "end": 155.131,
+      "english": "",
+      "id": "dhp143:4",
+      "pali": "asso bhadro kasāmiva.",
+      "start": 153.617
+    },
+    {
+      "end": 158.137,
+      "english": "Like a good horse restrained by the whip,",
+      "id": "dhp144:1",
+      "pali": "Asso yathā bhadro kasāniviṭṭho,",
+      "start": 155.998
+    },
+    {
+      "end": 160.477,
+      "english": "you should be ardent and spiritually intense.",
+      "id": "dhp144:2",
+      "pali": "Ātāpino saṁvegino bhavātha;",
+      "start": 158.516
+    },
+    {
+      "end": 163.177,
+      "english": "Having faith, virtue and energy,",
+      "id": "dhp144:3",
+      "pali": "Saddhāya sīlena ca vīriyena ca,",
+      "start": 160.959
+    },
+    {
+      "end": 165.534,
+      "english": "concentration and investigation of the Dhamma.",
+      "id": "dhp144:4",
+      "pali": "Samādhinā dhammavinicchayena ca;",
+      "start": 163.48
+    },
+    {
+      "end": 168.146,
+      "english": "One who has understanding and good conduct, mindfulness,",
+      "id": "dhp144:5",
+      "pali": "Sampannavijjācaraṇā patissatā,",
+      "start": 166.005
+    },
+    {
+      "end": 170.509,
+      "english": "will abandon this not insignificant suffering.",
+      "id": "dhp144:6",
+      "pali": "Jahissatha dukkhamidaṁ anappakaṁ.",
+      "start": 168.455
+    },
+    {
+      "end": 172.726,
+      "english": "",
+      "id": "dhp145:0",
+      "pali": "Sukhasāmaṇeravatthu",
+      "start": 171.408
+    },
+    {
+      "end": 175.144,
+      "english": "Course-makers lead water,",
+      "id": "dhp145:1",
+      "pali": "Udakañhi nayanti nettikā,",
+      "start": 173.475
+    },
+    {
+      "end": 177.215,
+      "english": "fletchers straighten arrows,",
+      "id": "dhp145:2",
+      "pali": "Usukārā namayanti tejanaṁ;",
+      "start": 175.477
+    },
+    {
+      "end": 179.19,
+      "english": "carpenters straighten wood,",
+      "id": "dhp145:3",
+      "pali": "Dāruṁ namayanti tacchakā,",
+      "start": 177.592
+    },
+    {
+      "end": 181.309,
+      "english": "the mild master themselves.",
+      "id": "dhp145:4",
+      "pali": "Attānaṁ damayanti subbatā.",
+      "start": 179.508
+    },
+    {
+      "end": 183.195,
+      "english": "The Chapter about the Stick, the Tenth",
+      "id": "dhp145:5",
+      "pali": "Daṇḍavaggo dasamo.",
+      "start": 181.822
+    }
+  ]
+}

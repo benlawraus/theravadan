@@ -1,0 +1,837 @@
+{
+  "audio_duration": 179.642,
+  "screens": [
+    {
+      "end": 4.703,
+      "segments": [
+        "dhp179:0.1",
+        "dhp179:0.2",
+        "dhp179:0.3"
+      ],
+      "start": 0.0
+    },
+    {
+      "end": 16.137,
+      "segments": [
+        "dhp179:0.4",
+        "dhp179:1",
+        "dhp179:2",
+        "dhp179:3",
+        "dhp179:4"
+      ],
+      "start": 4.703
+    },
+    {
+      "end": 25.129,
+      "segments": [
+        "dhp180:1",
+        "dhp180:2",
+        "dhp180:3",
+        "dhp180:4"
+      ],
+      "start": 16.137
+    },
+    {
+      "end": 35.402,
+      "segments": [
+        "dhp181:0",
+        "dhp181:1",
+        "dhp181:2",
+        "dhp181:3",
+        "dhp181:4"
+      ],
+      "start": 25.129
+    },
+    {
+      "end": 46.127,
+      "segments": [
+        "dhp182:0",
+        "dhp182:1",
+        "dhp182:2",
+        "dhp182:3",
+        "dhp182:4"
+      ],
+      "start": 35.402
+    },
+    {
+      "end": 56.069,
+      "segments": [
+        "dhp183:0",
+        "dhp183:1",
+        "dhp183:2",
+        "dhp183:3",
+        "dhp183:4"
+      ],
+      "start": 46.127
+    },
+    {
+      "end": 65.96,
+      "segments": [
+        "dhp184:1",
+        "dhp184:2",
+        "dhp184:3",
+        "dhp184:4"
+      ],
+      "start": 56.069
+    },
+    {
+      "end": 77.522,
+      "segments": [
+        "dhp185:1",
+        "dhp185:2",
+        "dhp185:3",
+        "dhp185:4",
+        "dhp185:5",
+        "dhp185:6"
+      ],
+      "start": 65.96
+    },
+    {
+      "end": 87.041,
+      "segments": [
+        "dhp186:0",
+        "dhp186:1",
+        "dhp186:2",
+        "dhp186:3",
+        "dhp186:4"
+      ],
+      "start": 77.522
+    },
+    {
+      "end": 94.397,
+      "segments": [
+        "dhp187:1",
+        "dhp187:2",
+        "dhp187:3",
+        "dhp187:4"
+      ],
+      "start": 87.041
+    },
+    {
+      "end": 104.067,
+      "segments": [
+        "dhp188:0",
+        "dhp188:1",
+        "dhp188:2",
+        "dhp188:3",
+        "dhp188:4"
+      ],
+      "start": 94.397
+    },
+    {
+      "end": 111.591,
+      "segments": [
+        "dhp189:1",
+        "dhp189:2",
+        "dhp189:3",
+        "dhp189:4"
+      ],
+      "start": 104.067
+    },
+    {
+      "end": 119.235,
+      "segments": [
+        "dhp190:1",
+        "dhp190:2",
+        "dhp190:3",
+        "dhp190:4"
+      ],
+      "start": 111.591
+    },
+    {
+      "end": 128.707,
+      "segments": [
+        "dhp191:1",
+        "dhp191:2",
+        "dhp191:3",
+        "dhp191:4"
+      ],
+      "start": 119.235
+    },
+    {
+      "end": 136.974,
+      "segments": [
+        "dhp192:1",
+        "dhp192:2",
+        "dhp192:3",
+        "dhp192:4"
+      ],
+      "start": 128.707
+    },
+    {
+      "end": 147.609,
+      "segments": [
+        "dhp193:0",
+        "dhp193:1",
+        "dhp193:2",
+        "dhp193:3",
+        "dhp193:4"
+      ],
+      "start": 136.974
+    },
+    {
+      "end": 157.879,
+      "segments": [
+        "dhp194:0",
+        "dhp194:1",
+        "dhp194:2",
+        "dhp194:3",
+        "dhp194:4"
+      ],
+      "start": 147.609
+    },
+    {
+      "end": 168.215,
+      "segments": [
+        "dhp195:0",
+        "dhp195:1",
+        "dhp195:2",
+        "dhp195:3",
+        "dhp195:4"
+      ],
+      "start": 157.879
+    },
+    {
+      "end": 175.929,
+      "segments": [
+        "dhp196:1",
+        "dhp196:2",
+        "dhp196:3",
+        "dhp196:4"
+      ],
+      "start": 168.215
+    },
+    {
+      "end": 177.993,
+      "segments": [
+        "dhp196:5"
+      ],
+      "start": 175.929
+    },
+    {
+      "end": 179.642,
+      "segments": [
+        "dhp196:6"
+      ],
+      "start": 177.993
+    }
+  ],
+  "segments": [
+    {
+      "end": 1.274,
+      "english": "",
+      "id": "dhp179:0.1",
+      "pali": "Khuddakanikāya",
+      "start": 0.0
+    },
+    {
+      "end": 2.793,
+      "english": "",
+      "id": "dhp179:0.2",
+      "pali": "Dhammapada",
+      "start": 1.853
+    },
+    {
+      "end": 4.413,
+      "english": "The Chapter about the Buddha",
+      "id": "dhp179:0.3",
+      "pali": "Buddhavagga",
+      "start": 3.384
+    },
+    {
+      "end": 6.46,
+      "english": "",
+      "id": "dhp179:0.4",
+      "pali": "Māradhītaravatthu",
+      "start": 4.994
+    },
+    {
+      "end": 8.86,
+      "english": "He whose victory cannot be undone,",
+      "id": "dhp179:1",
+      "pali": "Yassa jitaṁ nāvajīyati,",
+      "start": 7.094
+    },
+    {
+      "end": 11.354,
+      "english": "whose victory no one here approaches,",
+      "id": "dhp179:2",
+      "pali": "Jitaṁ yassa noyāti koci loke;",
+      "start": 9.182
+    },
+    {
+      "end": 13.401,
+      "english": "the Buddha, whose range is endless,",
+      "id": "dhp179:3",
+      "pali": "Taṁ buddhamanantagocaraṁ,",
+      "start": 11.801
+    },
+    {
+      "end": 15.683,
+      "english": "by what path can you lead the pathless one?",
+      "id": "dhp179:4",
+      "pali": "Apadaṁ kena padena nessatha.",
+      "start": 13.735
+    },
+    {
+      "end": 18.344,
+      "english": "* For him there is no desire, attachment,",
+      "id": "dhp180:1",
+      "pali": "Yassa jālinī visattikā,",
+      "start": 16.592
+    },
+    {
+      "end": 20.469,
+      "english": "or craving to lead (him) anywhere,",
+      "id": "dhp180:2",
+      "pali": "Taṇhā natthi kuhiñci netave;",
+      "start": 18.679
+    },
+    {
+      "end": 22.488,
+      "english": "the Buddha, whose range is endless,",
+      "id": "dhp180:3",
+      "pali": "Taṁ buddhamanantagocaraṁ,",
+      "start": 20.92
+    },
+    {
+      "end": 24.707,
+      "english": "by what path can you lead the pathless one?",
+      "id": "dhp180:4",
+      "pali": "Apadaṁ kena padena nessatha.",
+      "start": 22.79
+    },
+    {
+      "end": 26.967,
+      "english": "",
+      "id": "dhp181:0",
+      "pali": "Devorohaṇavatthu",
+      "start": 25.55
+    },
+    {
+      "end": 29.167,
+      "english": "Those wise ones intent on meditation, who delight in the peace of renunciation,",
+      "id": "dhp181:1",
+      "pali": "Ye jhānapasutā dhīrā,",
+      "start": 27.577
+    },
+    {
+      "end": 31.0,
+      "english": "",
+      "id": "dhp181:2",
+      "pali": "nekkhammūpasame ratā;",
+      "start": 29.447
+    },
+    {
+      "end": 33.098,
+      "english": "even the gods are envious of them, the Sambuddhas, the ones who are mindful.",
+      "id": "dhp181:3",
+      "pali": "Devāpi tesaṁ pihayanti,",
+      "start": 31.424
+    },
+    {
+      "end": 34.998,
+      "english": "",
+      "id": "dhp181:4",
+      "pali": "sambuddhānaṁ satīmataṁ.",
+      "start": 33.335
+    },
+    {
+      "end": 37.67,
+      "english": "",
+      "id": "dhp182:0",
+      "pali": "Erakapattanāgarājavatthu",
+      "start": 35.806
+    },
+    {
+      "end": 39.937,
+      "english": "It is rare to acquire (birth as a) human, rare is the life of mortals,",
+      "id": "dhp182:1",
+      "pali": "Kiccho manussapaṭilābho,",
+      "start": 38.294
+    },
+    {
+      "end": 41.791,
+      "english": "",
+      "id": "dhp182:2",
+      "pali": "kicchaṁ maccāna jīvitaṁ;",
+      "start": 40.234
+    },
+    {
+      "end": 43.8,
+      "english": "it is rare to hear the True Dhamma, rare the arising of Buddhas.",
+      "id": "dhp182:3",
+      "pali": "Kicchaṁ saddhammassavanaṁ,",
+      "start": 42.2
+    },
+    {
+      "end": 45.74,
+      "english": "",
+      "id": "dhp182:4",
+      "pali": "kiccho buddhānamuppādo.",
+      "start": 44.071
+    },
+    {
+      "end": 48.307,
+      "english": "",
+      "id": "dhp183:0",
+      "pali": "Ānandattherapañhavatthu",
+      "start": 46.514
+    },
+    {
+      "end": 50.49,
+      "english": "The non-doing of anything wicked, undertaking of what is good,",
+      "id": "dhp183:1",
+      "pali": "Sabbapāpassa akaraṇaṁ,",
+      "start": 48.853
+    },
+    {
+      "end": 52.106,
+      "english": "",
+      "id": "dhp183:2",
+      "pali": "kusalassa upasampadā;",
+      "start": 50.766
+    },
+    {
+      "end": 53.896,
+      "english": "the purification of one’s mind - this is the teaching of the Buddhas.",
+      "id": "dhp183:3",
+      "pali": "Sacittapariyodapanaṁ,",
+      "start": 52.53
+    },
+    {
+      "end": 55.748,
+      "english": "",
+      "id": "dhp183:4",
+      "pali": "etaṁ buddhāna sāsanaṁ.",
+      "start": 54.19
+    },
+    {
+      "end": 58.298,
+      "english": "Enduring patience is the supreme austerity,",
+      "id": "dhp184:1",
+      "pali": "Khantī paramaṁ tapo titikkhā,",
+      "start": 56.391
+    },
+    {
+      "end": 60.69,
+      "english": "Nibbāna is supreme say the Buddhas,",
+      "id": "dhp184:2",
+      "pali": "Nibbānaṁ paramaṁ vadanti buddhā;",
+      "start": 58.582
+    },
+    {
+      "end": 63.038,
+      "english": "for one gone forth does not hurt another,",
+      "id": "dhp184:3",
+      "pali": "Na hi pabbajito parūpaghātī,",
+      "start": 61.159
+    },
+    {
+      "end": 65.631,
+      "english": "(nor does) an ascetic harass another.",
+      "id": "dhp184:4",
+      "pali": "Na samaṇo hoti paraṁ viheṭhayanto.",
+      "start": 63.321
+    },
+    {
+      "end": 68.096,
+      "english": "Not finding fault, not hurting, restraint by the regulations,",
+      "id": "dhp185:1",
+      "pali": "Anūpavādo anūpaghāto,",
+      "start": 66.288
+    },
+    {
+      "end": 69.798,
+      "english": "",
+      "id": "dhp185:2",
+      "pali": "Pātimokkhe ca saṁvaro;",
+      "start": 68.374
+    },
+    {
+      "end": 71.924,
+      "english": "knowing the right measure of food, (living in) a remote dwelling,",
+      "id": "dhp185:3",
+      "pali": "Mattaññutā ca bhattasmiṁ,",
+      "start": 70.233
+    },
+    {
+      "end": 73.547,
+      "english": "",
+      "id": "dhp185:4",
+      "pali": "Pantañca sayanāsanaṁ;",
+      "start": 72.199
+    },
+    {
+      "end": 75.401,
+      "english": "devotion to meditation - this is the teaching of the Buddhas.",
+      "id": "dhp185:5",
+      "pali": "Adhicitte ca āyogo,",
+      "start": 73.987
+    },
+    {
+      "end": 77.198,
+      "english": "",
+      "id": "dhp185:6",
+      "pali": "Etaṁ buddhāna sāsanaṁ.",
+      "start": 75.668
+    },
+    {
+      "end": 79.366,
+      "english": "",
+      "id": "dhp186:0",
+      "pali": "Anabhiratabhikkhuvatthu",
+      "start": 77.846
+    },
+    {
+      "end": 81.381,
+      "english": "Not through a rain of coins is satisfaction found for sense desires,",
+      "id": "dhp186:1",
+      "pali": "Na kahāpaṇavassena,",
+      "start": 79.927
+    },
+    {
+      "end": 83.095,
+      "english": "",
+      "id": "dhp186:2",
+      "pali": "titti kāmesu vijjati;",
+      "start": 81.671
+    },
+    {
+      "end": 85.141,
+      "english": "the wise one knowing: “Sense pleasures have little joy, (much) suffering,”",
+      "id": "dhp186:3",
+      "pali": "Appassādā dukhā kāmā,",
+      "start": 83.524
+    },
+    {
+      "end": 86.755,
+      "english": "",
+      "id": "dhp186:4",
+      "pali": "iti viññāya paṇḍito.",
+      "start": 85.408
+    },
+    {
+      "end": 88.787,
+      "english": "does not find delight even in heavenly pleasures.",
+      "id": "dhp187:1",
+      "pali": "Api dibbesu kāmesu,",
+      "start": 87.326
+    },
+    {
+      "end": 90.51,
+      "english": "",
+      "id": "dhp187:2",
+      "pali": "ratiṁ so nādhigacchati;",
+      "start": 89.012
+    },
+    {
+      "end": 92.269,
+      "english": "The disciple of the Perfect Sambuddha delights in craving’s destruction.",
+      "id": "dhp187:3",
+      "pali": "Taṇhakkhayarato hoti,",
+      "start": 90.924
+    },
+    {
+      "end": 94.054,
+      "english": "",
+      "id": "dhp187:4",
+      "pali": "sammāsambuddhasāvako.",
+      "start": 92.471
+    },
+    {
+      "end": 96.464,
+      "english": "",
+      "id": "dhp188:0",
+      "pali": "Aggidattabrāhmaṇavatthu",
+      "start": 94.739
+    },
+    {
+      "end": 98.594,
+      "english": "* Many people shaken by fear go for refuge",
+      "id": "dhp188:1",
+      "pali": "Bahuṁ ve saraṇaṁ yanti,",
+      "start": 97.037
+    },
+    {
+      "end": 100.267,
+      "english": "",
+      "id": "dhp188:2",
+      "pali": "pabbatāni vanāni ca;",
+      "start": 98.878
+    },
+    {
+      "end": 102.144,
+      "english": "to woods and mountains, to tree shrines in pleasure parks.",
+      "id": "dhp188:3",
+      "pali": "Ārāmarukkhacetyāni,",
+      "start": 100.685
+    },
+    {
+      "end": 103.761,
+      "english": "",
+      "id": "dhp188:4",
+      "pali": "manussā bhayatajjitā.",
+      "start": 102.364
+    },
+    {
+      "end": 106.142,
+      "english": "That is not a secure refuge, that is not the refuge supreme,",
+      "id": "dhp189:1",
+      "pali": "Netaṁ kho saraṇaṁ khemaṁ,",
+      "start": 104.374
+    },
+    {
+      "end": 107.742,
+      "english": "",
+      "id": "dhp189:2",
+      "pali": "netaṁ saraṇamuttamaṁ;",
+      "start": 106.348
+    },
+    {
+      "end": 109.622,
+      "english": "that is not the refuge to come to that liberates from all suffering.",
+      "id": "dhp189:3",
+      "pali": "Netaṁ saraṇamāgamma,",
+      "start": 108.118
+    },
+    {
+      "end": 111.319,
+      "english": "",
+      "id": "dhp189:4",
+      "pali": "sabbadukkhā pamuccati.",
+      "start": 109.811
+    },
+    {
+      "end": 113.569,
+      "english": "Whoever has gone for refuge to the Buddha, the Dhamma and the Saṅgha,",
+      "id": "dhp190:1",
+      "pali": "Yo ca buddhañca dhammañca,",
+      "start": 111.864
+    },
+    {
+      "end": 115.158,
+      "english": "",
+      "id": "dhp190:2",
+      "pali": "saṅghañca saraṇaṁ gato;",
+      "start": 113.753
+    },
+    {
+      "end": 117.088,
+      "english": "and who sees with right wisdom the four noble truths:",
+      "id": "dhp190:3",
+      "pali": "Cattāri ariyasaccāni,",
+      "start": 115.544
+    },
+    {
+      "end": 118.866,
+      "english": "",
+      "id": "dhp190:4",
+      "pali": "sammappaññāya passati.",
+      "start": 117.27
+    },
+    {
+      "end": 121.624,
+      "english": "Suffering, arising of suffering, and the overcoming of suffering,",
+      "id": "dhp191:1",
+      "pali": "Dukkhaṁ dukkhasamuppādaṁ,",
+      "start": 119.603
+    },
+    {
+      "end": 124.064,
+      "english": "",
+      "id": "dhp191:2",
+      "pali": "dukkhassa ca atikkamaṁ;",
+      "start": 122.096
+    },
+    {
+      "end": 126.437,
+      "english": "the eightfold noble path leading to the stilling of suffering.",
+      "id": "dhp191:3",
+      "pali": "Ariyaṁ caṭṭhaṅgikaṁ maggaṁ,",
+      "start": 124.561
+    },
+    {
+      "end": 128.297,
+      "english": "",
+      "id": "dhp191:4",
+      "pali": "dukkhūpasamagāminaṁ.",
+      "start": 126.778
+    },
+    {
+      "end": 131.006,
+      "english": "That is a secure refuge, that is the refuge supreme,",
+      "id": "dhp192:1",
+      "pali": "Etaṁ kho saraṇaṁ khemaṁ,",
+      "start": 129.117
+    },
+    {
+      "end": 132.814,
+      "english": "",
+      "id": "dhp192:2",
+      "pali": "etaṁ saraṇamuttamaṁ;",
+      "start": 131.347
+    },
+    {
+      "end": 134.879,
+      "english": "that is the refuge to come to that liberates from all suffering.",
+      "id": "dhp192:3",
+      "pali": "Etaṁ saraṇamāgamma,",
+      "start": 133.362
+    },
+    {
+      "end": 136.671,
+      "english": "",
+      "id": "dhp192:4",
+      "pali": "sabbadukkhā pamuccati.",
+      "start": 135.113
+    },
+    {
+      "end": 139.115,
+      "english": "",
+      "id": "dhp193:0",
+      "pali": "Ānandattherapañhavatthu",
+      "start": 137.277
+    },
+    {
+      "end": 141.385,
+      "english": "A person of good breed is rare, that one is not born everywhere,",
+      "id": "dhp193:1",
+      "pali": "Dullabho purisājañño,",
+      "start": 139.76
+    },
+    {
+      "end": 143.338,
+      "english": "",
+      "id": "dhp193:2",
+      "pali": "na so sabbattha jāyati;",
+      "start": 141.747
+    },
+    {
+      "end": 145.551,
+      "english": "wherever that wise one is born, that family gains happiness.",
+      "id": "dhp193:3",
+      "pali": "Yattha so jāyati dhīro,",
+      "start": 143.879
+    },
+    {
+      "end": 147.34,
+      "english": "",
+      "id": "dhp193:4",
+      "pali": "taṁ kulaṁ sukhamedhati.",
+      "start": 145.91
+    },
+    {
+      "end": 149.374,
+      "english": "",
+      "id": "dhp194:0",
+      "pali": "Sambahulabhikkhuvatthu",
+      "start": 147.877
+    },
+    {
+      "end": 151.638,
+      "english": "The arising of the Buddhas is good, the teaching of the True Dhamma is good,",
+      "id": "dhp194:1",
+      "pali": "Sukho buddhānamuppādo,",
+      "start": 149.959
+    },
+    {
+      "end": 153.446,
+      "english": "",
+      "id": "dhp194:2",
+      "pali": "sukhā saddhammadesanā;",
+      "start": 151.927
+    },
+    {
+      "end": 155.745,
+      "english": "the harmony of the Saṅgha is good, devotion to harmony is good.",
+      "id": "dhp194:3",
+      "pali": "Sukhā saṅghassa sāmaggī,",
+      "start": 153.955
+    },
+    {
+      "end": 157.629,
+      "english": "",
+      "id": "dhp194:4",
+      "pali": "samaggānaṁ tapo sukho.",
+      "start": 156.053
+    },
+    {
+      "end": 160.688,
+      "english": "",
+      "id": "dhp195:0",
+      "pali": "Kassapadasabalassasuvaṇṇacetiyavatthu",
+      "start": 158.129
+    },
+    {
+      "end": 162.659,
+      "english": "For those who worship those worthy of worship, whether Buddhas or disciples,",
+      "id": "dhp195:1",
+      "pali": "Pūjārahe pūjayato,",
+      "start": 161.185
+    },
+    {
+      "end": 164.43,
+      "english": "",
+      "id": "dhp195:2",
+      "pali": "buddhe yadi va sāvake;",
+      "start": 162.978
+    },
+    {
+      "end": 166.284,
+      "english": "who have overcome the impediments, crossed over grief and lamentation;",
+      "id": "dhp195:3",
+      "pali": "Papañcasamatikkante,",
+      "start": 164.864
+    },
+    {
+      "end": 167.973,
+      "english": "",
+      "id": "dhp195:4",
+      "pali": "tiṇṇasokapariddave.",
+      "start": 166.62
+    },
+    {
+      "end": 169.992,
+      "english": "for those who worship such as these, the emancipated, the fearless,",
+      "id": "dhp196:1",
+      "pali": "Te tādise pūjayato,",
+      "start": 168.456
+    },
+    {
+      "end": 171.741,
+      "english": "",
+      "id": "dhp196:2",
+      "pali": "nibbute akutobhaye;",
+      "start": 170.241
+    },
+    {
+      "end": 174.098,
+      "english": "no one is able to measure their (vast) merit, (saying:) it is as much as this.",
+      "id": "dhp196:3",
+      "pali": "Na sakkā puññaṁ saṅkhātuṁ,",
+      "start": 172.217
+    },
+    {
+      "end": 175.711,
+      "english": "",
+      "id": "dhp196:4",
+      "pali": "imettamapi kenaci.",
+      "start": 174.391
+    },
+    {
+      "end": 177.769,
+      "english": "The Chapter about the Buddha, the Fourteenth",
+      "id": "dhp196:5",
+      "pali": "Buddhavaggo cuddasamo.",
+      "start": 176.147
+    },
+    {
+      "end": 179.237,
+      "english": "The First Recital",
+      "id": "dhp196:6",
+      "pali": "Paṭhamabhāṇavāraṁ.",
+      "start": 178.216
+    }
+  ]
+}

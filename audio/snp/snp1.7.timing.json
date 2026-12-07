@@ -1,0 +1,810 @@
+{
+  "audio": "snp1.7_root-pli-ms.mp3",
+  "audio_duration": 320.568,
+  "segments": [
+    {
+      "id": "snp1.7:0.2",
+      "start": 0.0,
+      "end": 1.387,
+      "text": "Vasalasutta"
+    },
+    {
+      "id": "snp1.7:1.1",
+      "start": 2.02,
+      "end": 3.198,
+      "text": "Evaṁ me sutaṁ—"
+    },
+    {
+      "id": "snp1.7:1.2",
+      "start": 3.654,
+      "end": 9.294,
+      "text": "ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme."
+    },
+    {
+      "id": "snp1.7:1.3",
+      "start": 9.724,
+      "end": 16.315,
+      "text": "Atha kho bhagavā pubbaṇhasamayaṁ nivāsetvā pattacīvaramādāya sāvatthiṁ piṇḍāya pāvisi."
+    },
+    {
+      "id": "snp1.7:1.4",
+      "start": 16.724,
+      "end": 24.649,
+      "text": "Tena kho pana samayena aggikabhāradvājassa brāhmaṇassa nivesane aggi pajjalito hoti āhuti paggahitā."
+    },
+    {
+      "id": "snp1.7:1.5",
+      "start": 25.111,
+      "end": 33.48,
+      "text": "Atha kho bhagavā sāvatthiyaṁ sapadānaṁ piṇḍāya caramāno yena aggikabhāradvājassa brāhmaṇassa nivesanaṁ tenupasaṅkami."
+    },
+    {
+      "id": "snp1.7:2.1",
+      "start": 33.897,
+      "end": 39.318,
+      "text": "Addasā kho aggikabhāradvājo brāhmaṇo bhagavantaṁ dūratova āgacchantaṁ."
+    },
+    {
+      "id": "snp1.7:2.2",
+      "start": 39.809,
+      "end": 41.889,
+      "text": "Disvāna bhagavantaṁ etadavoca:"
+    },
+    {
+      "id": "snp1.7:2.3",
+      "start": 42.429,
+      "end": 43.852,
+      "text": "“tatreva, muṇḍaka;"
+    },
+    {
+      "id": "snp1.7:2.4",
+      "start": 44.25,
+      "end": 45.654,
+      "text": "tatreva, samaṇaka;"
+    },
+    {
+      "id": "snp1.7:2.5",
+      "start": 46.103,
+      "end": 48.297,
+      "text": "tatreva, vasalaka, tiṭṭhāhī”ti."
+    },
+    {
+      "id": "snp1.7:3.1",
+      "start": 48.773,
+      "end": 53.17,
+      "text": "Evaṁ vutte, bhagavā aggikabhāradvājaṁ brāhmaṇaṁ etadavoca:"
+    },
+    {
+      "id": "snp1.7:3.2",
+      "start": 53.719,
+      "end": 58.587,
+      "text": "“jānāsi pana tvaṁ, brāhmaṇa, vasalaṁ vā vasalakaraṇe vā dhamme”ti?"
+    },
+    {
+      "id": "snp1.7:3.3",
+      "start": 59.042,
+      "end": 64.013,
+      "text": "“Na khvāhaṁ, bho gotama, jānāmi vasalaṁ vā vasalakaraṇe vā dhamme;"
+    },
+    {
+      "id": "snp1.7:3.4",
+      "start": 64.313,
+      "end": 73.139,
+      "text": "sādhu me bhavaṁ gotamo tathā dhammaṁ desetu, yathāhaṁ jāneyyaṁ vasalaṁ vā vasalakaraṇe vā dhamme”ti."
+    },
+    {
+      "id": "snp1.7:3.5",
+      "start": 73.385,
+      "end": 78.754,
+      "text": "“Tena hi, brāhmaṇa, suṇāhi, sādhukaṁ manasi karohi; bhāsissāmī”ti."
+    },
+    {
+      "id": "snp1.7:3.6",
+      "start": 79.424,
+      "end": 84.59,
+      "text": "“Evaṁ, bho”ti kho aggikabhāradvājo brāhmaṇo bhagavato paccassosi."
+    },
+    {
+      "id": "snp1.7:3.7",
+      "start": 85.159,
+      "end": 86.517,
+      "text": "Bhagavā etadavoca:"
+    },
+    {
+      "id": "snp1.7:4.1",
+      "start": 87.069,
+      "end": 88.469,
+      "text": "“Kodhano upanāhī ca,"
+    },
+    {
+      "id": "snp1.7:4.2",
+      "start": 88.894,
+      "end": 90.342,
+      "text": "pāpamakkhī ca yo naro;"
+    },
+    {
+      "id": "snp1.7:4.3",
+      "start": 90.804,
+      "end": 92.235,
+      "text": "Vipannadiṭṭhi māyāvī,"
+    },
+    {
+      "id": "snp1.7:4.4",
+      "start": 92.516,
+      "end": 93.943,
+      "text": "taṁ jaññā vasalo iti."
+    },
+    {
+      "id": "snp1.7:5.1",
+      "start": 94.48,
+      "end": 96.196,
+      "text": "Ekajaṁ vā dvijaṁ vāpi,"
+    },
+    {
+      "id": "snp1.7:5.2",
+      "start": 96.474,
+      "end": 97.993,
+      "text": "yodha pāṇaṁ vihiṁsati;"
+    },
+    {
+      "id": "snp1.7:5.3",
+      "start": 98.456,
+      "end": 100.011,
+      "text": "Yassa pāṇe dayā natthi,"
+    },
+    {
+      "id": "snp1.7:5.4",
+      "start": 100.33,
+      "end": 101.778,
+      "text": "taṁ jaññā vasalo iti."
+    },
+    {
+      "id": "snp1.7:6.1",
+      "start": 102.294,
+      "end": 103.737,
+      "text": "Yo hanti parirundhati,"
+    },
+    {
+      "id": "snp1.7:6.2",
+      "start": 103.988,
+      "end": 105.498,
+      "text": "gāmāni nigamāni ca;"
+    },
+    {
+      "id": "snp1.7:6.3",
+      "start": 105.926,
+      "end": 107.493,
+      "text": "Niggāhako samaññāto,"
+    },
+    {
+      "id": "snp1.7:6.4",
+      "start": 107.784,
+      "end": 109.216,
+      "text": "taṁ jaññā vasalo iti."
+    },
+    {
+      "id": "snp1.7:7.1",
+      "start": 109.733,
+      "end": 111.369,
+      "text": "Gāme vā yadi vā raññe,"
+    },
+    {
+      "id": "snp1.7:7.2",
+      "start": 111.633,
+      "end": 113.183,
+      "text": "yaṁ paresaṁ mamāyitaṁ;"
+    },
+    {
+      "id": "snp1.7:7.3",
+      "start": 113.629,
+      "end": 115.164,
+      "text": "Theyyā adinnamādeti,"
+    },
+    {
+      "id": "snp1.7:7.4",
+      "start": 115.452,
+      "end": 116.894,
+      "text": "taṁ jaññā vasalo iti."
+    },
+    {
+      "id": "snp1.7:8.1",
+      "start": 117.414,
+      "end": 118.888,
+      "text": "Yo have iṇamādāya,"
+    },
+    {
+      "id": "snp1.7:8.2",
+      "start": 119.188,
+      "end": 120.546,
+      "text": "cujjamāno palāyati;"
+    },
+    {
+      "id": "snp1.7:8.3",
+      "start": 120.933,
+      "end": 122.475,
+      "text": "Na hi te iṇamatthīti,"
+    },
+    {
+      "id": "snp1.7:8.4",
+      "start": 122.762,
+      "end": 124.217,
+      "text": "taṁ jaññā vasalo iti."
+    },
+    {
+      "id": "snp1.7:9.1",
+      "start": 124.692,
+      "end": 126.373,
+      "text": "Yo ve kiñcikkhakamyatā,"
+    },
+    {
+      "id": "snp1.7:9.2",
+      "start": 126.689,
+      "end": 128.301,
+      "text": "panthasmiṁ vajantaṁ janaṁ;"
+    },
+    {
+      "id": "snp1.7:9.3",
+      "start": 128.673,
+      "end": 130.357,
+      "text": "Hantvā kiñcikkhamādeti,"
+    },
+    {
+      "id": "snp1.7:9.4",
+      "start": 130.649,
+      "end": 132.094,
+      "text": "taṁ jaññā vasalo iti."
+    },
+    {
+      "id": "snp1.7:10.1",
+      "start": 132.527,
+      "end": 134.02,
+      "text": "Attahetu parahetu,"
+    },
+    {
+      "id": "snp1.7:10.2",
+      "start": 134.27,
+      "end": 135.614,
+      "text": "dhanahetu ca yo naro;"
+    },
+    {
+      "id": "snp1.7:10.3",
+      "start": 135.973,
+      "end": 137.654,
+      "text": "Sakkhipuṭṭho musā brūti,"
+    },
+    {
+      "id": "snp1.7:10.4",
+      "start": 137.946,
+      "end": 139.377,
+      "text": "taṁ jaññā vasalo iti."
+    },
+    {
+      "id": "snp1.7:11.1",
+      "start": 139.816,
+      "end": 141.564,
+      "text": "Yo ñātīnaṁ sakhīnaṁ vā,"
+    },
+    {
+      "id": "snp1.7:11.2",
+      "start": 141.813,
+      "end": 143.249,
+      "text": "dāresu paṭidissati;"
+    },
+    {
+      "id": "snp1.7:11.3",
+      "start": 143.614,
+      "end": 145.154,
+      "text": "Sāhasā sampiyena vā,"
+    },
+    {
+      "id": "snp1.7:11.4",
+      "start": 145.444,
+      "end": 146.9,
+      "text": "taṁ jaññā vasalo iti."
+    },
+    {
+      "id": "snp1.7:12.1",
+      "start": 147.225,
+      "end": 149.085,
+      "text": "Yo mātaraṁ pitaraṁ vā,"
+    },
+    {
+      "id": "snp1.7:12.2",
+      "start": 149.421,
+      "end": 151.228,
+      "text": "jiṇṇakaṁ gatayobbanaṁ;"
+    },
+    {
+      "id": "snp1.7:12.3",
+      "start": 151.783,
+      "end": 153.273,
+      "text": "Pahu santo na bharati,"
+    },
+    {
+      "id": "snp1.7:12.4",
+      "start": 153.604,
+      "end": 155.129,
+      "text": "taṁ jaññā vasalo iti."
+    },
+    {
+      "id": "snp1.7:13.1",
+      "start": 155.892,
+      "end": 157.599,
+      "text": "Yo mātaraṁ pitaraṁ vā,"
+    },
+    {
+      "id": "snp1.7:13.2",
+      "start": 157.903,
+      "end": 159.547,
+      "text": "Bhātaraṁ bhaginiṁ sasuṁ;"
+    },
+    {
+      "id": "snp1.7:13.3",
+      "start": 160.006,
+      "end": 161.49,
+      "text": "Hanti roseti vācāya,"
+    },
+    {
+      "id": "snp1.7:13.4",
+      "start": 161.815,
+      "end": 163.324,
+      "text": "Taṁ jaññā vasalo iti."
+    },
+    {
+      "id": "snp1.7:14.1",
+      "start": 164.045,
+      "end": 165.961,
+      "text": "Yo atthaṁ pucchito santo,"
+    },
+    {
+      "id": "snp1.7:14.2",
+      "start": 166.28,
+      "end": 167.468,
+      "text": "Anatthamanusāsati;"
+    },
+    {
+      "id": "snp1.7:14.3",
+      "start": 167.977,
+      "end": 169.524,
+      "text": "Paṭicchannena manteti,"
+    },
+    {
+      "id": "snp1.7:14.4",
+      "start": 169.842,
+      "end": 171.325,
+      "text": "Taṁ jaññā vasalo iti."
+    },
+    {
+      "id": "snp1.7:15.1",
+      "start": 172.059,
+      "end": 173.923,
+      "text": "Yo katvā pāpakaṁ kammaṁ,"
+    },
+    {
+      "id": "snp1.7:15.2",
+      "start": 174.217,
+      "end": 175.875,
+      "text": "Mā maṁ jaññāti icchati;"
+    },
+    {
+      "id": "snp1.7:15.3",
+      "start": 176.326,
+      "end": 177.995,
+      "text": "Yo paṭicchannakammanto,"
+    },
+    {
+      "id": "snp1.7:15.4",
+      "start": 178.31,
+      "end": 179.794,
+      "text": "Taṁ jaññā vasalo iti."
+    },
+    {
+      "id": "snp1.7:16.1",
+      "start": 180.532,
+      "end": 182.16,
+      "text": "Yo ve parakulaṁ gantvā,"
+    },
+    {
+      "id": "snp1.7:16.2",
+      "start": 182.401,
+      "end": 183.899,
+      "text": "Bhutvāna sucibhojanaṁ;"
+    },
+    {
+      "id": "snp1.7:16.3",
+      "start": 184.39,
+      "end": 186.089,
+      "text": "Āgataṁ nappaṭipūjeti,"
+    },
+    {
+      "id": "snp1.7:16.4",
+      "start": 186.387,
+      "end": 187.86,
+      "text": "Taṁ jaññā vasalo iti."
+    },
+    {
+      "id": "snp1.7:17.1",
+      "start": 188.533,
+      "end": 190.186,
+      "text": "Yo brāhmaṇaṁ samaṇaṁ vā,"
+    },
+    {
+      "id": "snp1.7:17.2",
+      "start": 190.521,
+      "end": 192.146,
+      "text": "Aññaṁ vāpi vanibbakaṁ;"
+    },
+    {
+      "id": "snp1.7:17.3",
+      "start": 192.612,
+      "end": 194.153,
+      "text": "Musāvādena vañceti,"
+    },
+    {
+      "id": "snp1.7:17.4",
+      "start": 194.459,
+      "end": 195.915,
+      "text": "Taṁ jaññā vasalo iti."
+    },
+    {
+      "id": "snp1.7:18.1",
+      "start": 196.552,
+      "end": 198.208,
+      "text": "Yo brāhmaṇaṁ samaṇaṁ vā,"
+    },
+    {
+      "id": "snp1.7:18.2",
+      "start": 198.478,
+      "end": 200.037,
+      "text": "Bhattakāle upaṭṭhite;"
+    },
+    {
+      "id": "snp1.7:18.3",
+      "start": 200.449,
+      "end": 202.306,
+      "text": "Roseti vācā na ca deti,"
+    },
+    {
+      "id": "snp1.7:18.4",
+      "start": 202.594,
+      "end": 204.017,
+      "text": "Taṁ jaññā vasalo iti."
+    },
+    {
+      "id": "snp1.7:19.1",
+      "start": 204.665,
+      "end": 206.177,
+      "text": "Asataṁ yodha pabrūti,"
+    },
+    {
+      "id": "snp1.7:19.2",
+      "start": 206.459,
+      "end": 207.876,
+      "text": "Mohena paliguṇṭhito;"
+    },
+    {
+      "id": "snp1.7:19.3",
+      "start": 208.315,
+      "end": 209.922,
+      "text": "Kiñcikkhaṁ nijigīsāno,"
+    },
+    {
+      "id": "snp1.7:19.4",
+      "start": 210.207,
+      "end": 211.652,
+      "text": "Taṁ jaññā vasalo iti."
+    },
+    {
+      "id": "snp1.7:20.1",
+      "start": 212.231,
+      "end": 214.033,
+      "text": "Yo cattānaṁ samukkaṁse,"
+    },
+    {
+      "id": "snp1.7:20.2",
+      "start": 214.351,
+      "end": 215.696,
+      "text": "Pare ca mavajānāti;"
+    },
+    {
+      "id": "snp1.7:20.3",
+      "start": 216.102,
+      "end": 217.641,
+      "text": "Nihīno sena mānena,"
+    },
+    {
+      "id": "snp1.7:20.4",
+      "start": 217.946,
+      "end": 219.424,
+      "text": "Taṁ jaññā vasalo iti."
+    },
+    {
+      "id": "snp1.7:21.1",
+      "start": 219.658,
+      "end": 221.277,
+      "text": "Rosako kadariyo ca,"
+    },
+    {
+      "id": "snp1.7:21.2",
+      "start": 221.731,
+      "end": 223.442,
+      "text": "Pāpiccho maccharī saṭho;"
+    },
+    {
+      "id": "snp1.7:21.3",
+      "start": 223.995,
+      "end": 225.495,
+      "text": "Ahiriko anottappī,"
+    },
+    {
+      "id": "snp1.7:21.4",
+      "start": 225.856,
+      "end": 227.307,
+      "text": "Taṁ jaññā vasalo iti."
+    },
+    {
+      "id": "snp1.7:22.1",
+      "start": 227.888,
+      "end": 229.469,
+      "text": "Yo buddhaṁ paribhāsati,"
+    },
+    {
+      "id": "snp1.7:22.2",
+      "start": 229.813,
+      "end": 231.295,
+      "text": "Atha vā tassa sāvakaṁ;"
+    },
+    {
+      "id": "snp1.7:22.3",
+      "start": 231.774,
+      "end": 233.262,
+      "text": "Paribbājaṁ gahaṭṭhaṁ vā,"
+    },
+    {
+      "id": "snp1.7:22.4",
+      "start": 233.605,
+      "end": 235.024,
+      "text": "Taṁ jaññā vasalo iti."
+    },
+    {
+      "id": "snp1.7:23.1",
+      "start": 235.631,
+      "end": 237.203,
+      "text": "Yo ve anarahaṁ santo,"
+    },
+    {
+      "id": "snp1.7:23.2",
+      "start": 237.535,
+      "end": 238.822,
+      "text": "Arahaṁ paṭijānāti;"
+    },
+    {
+      "id": "snp1.7:23.3",
+      "start": 239.357,
+      "end": 240.957,
+      "text": "Coro sabrahmake loke,"
+    },
+    {
+      "id": "snp1.7:23.4",
+      "start": 241.266,
+      "end": 242.703,
+      "text": "Eso kho vasalādhamo;"
+    },
+    {
+      "id": "snp1.7:23.5",
+      "start": 243.268,
+      "end": 244.84,
+      "text": "Ete kho vasalā vuttā,"
+    },
+    {
+      "id": "snp1.7:23.6",
+      "start": 245.107,
+      "end": 246.568,
+      "text": "Mayā yete pakāsitā."
+    },
+    {
+      "id": "snp1.7:24.1",
+      "start": 247.158,
+      "end": 248.617,
+      "text": "Na jaccā vasalo hoti,"
+    },
+    {
+      "id": "snp1.7:24.2",
+      "start": 248.893,
+      "end": 250.437,
+      "text": "Na jaccā hoti brāhmaṇo;"
+    },
+    {
+      "id": "snp1.7:24.3",
+      "start": 250.895,
+      "end": 252.124,
+      "text": "Kammunā vasalo hoti,"
+    },
+    {
+      "id": "snp1.7:24.4",
+      "start": 252.428,
+      "end": 253.677,
+      "text": "Kammunā hoti brāhmaṇo."
+    },
+    {
+      "id": "snp1.7:25.1",
+      "start": 254.33,
+      "end": 255.637,
+      "text": "Tadamināpi jānātha,"
+    },
+    {
+      "id": "snp1.7:25.2",
+      "start": 255.892,
+      "end": 257.384,
+      "text": "Yathāmedaṁ nidassanaṁ;"
+    },
+    {
+      "id": "snp1.7:25.3",
+      "start": 257.878,
+      "end": 259.465,
+      "text": "Caṇḍālaputto sopāko,"
+    },
+    {
+      "id": "snp1.7:25.4",
+      "start": 259.708,
+      "end": 261.28,
+      "text": "Mātaṅgo iti vissuto."
+    },
+    {
+      "id": "snp1.7:26.1",
+      "start": 261.792,
+      "end": 263.368,
+      "text": "So yasaṁ paramaṁ patto,"
+    },
+    {
+      "id": "snp1.7:26.2",
+      "start": 263.579,
+      "end": 265.227,
+      "text": "Mātaṅgo yaṁ sudullabhaṁ;"
+    },
+    {
+      "id": "snp1.7:26.3",
+      "start": 265.736,
+      "end": 267.353,
+      "text": "Āgacchuṁ tassupaṭṭhānaṁ,"
+    },
+    {
+      "id": "snp1.7:26.4",
+      "start": 267.649,
+      "end": 269.091,
+      "text": "Khattiyā brāhmaṇā bahū."
+    },
+    {
+      "id": "snp1.7:27.1",
+      "start": 269.606,
+      "end": 271.115,
+      "text": "Devayānaṁ abhiruyha,"
+    },
+    {
+      "id": "snp1.7:27.2",
+      "start": 271.366,
+      "end": 272.848,
+      "text": "Virajaṁ so mahāpathaṁ;"
+    },
+    {
+      "id": "snp1.7:27.3",
+      "start": 273.309,
+      "end": 274.75,
+      "text": "Kāmarāgaṁ virājetvā,"
+    },
+    {
+      "id": "snp1.7:27.4",
+      "start": 274.988,
+      "end": 276.507,
+      "text": "Brahmalokūpago ahu;"
+    },
+    {
+      "id": "snp1.7:27.5",
+      "start": 276.993,
+      "end": 278.466,
+      "text": "Na naṁ jāti nivāresi,"
+    },
+    {
+      "id": "snp1.7:27.6",
+      "start": 278.684,
+      "end": 280.105,
+      "text": "Brahmalokūpapattiyā."
+    },
+    {
+      "id": "snp1.7:28.1",
+      "start": 280.629,
+      "end": 282.061,
+      "text": "Ajjhāyakakule jātā,"
+    },
+    {
+      "id": "snp1.7:28.2",
+      "start": 282.288,
+      "end": 283.785,
+      "text": "Brāhmaṇā mantabandhavā;"
+    },
+    {
+      "id": "snp1.7:28.3",
+      "start": 284.252,
+      "end": 285.776,
+      "text": "Te ca pāpesu kammesu,"
+    },
+    {
+      "id": "snp1.7:28.4",
+      "start": 286.05,
+      "end": 287.306,
+      "text": "Abhiṇhamupadissare."
+    },
+    {
+      "id": "snp1.7:29.1",
+      "start": 287.648,
+      "end": 289.825,
+      "text": "Diṭṭheva dhamme gārayhā,"
+    },
+    {
+      "id": "snp1.7:29.2",
+      "start": 290.258,
+      "end": 291.894,
+      "text": "Samparāye ca duggati;"
+    },
+    {
+      "id": "snp1.7:29.3",
+      "start": 292.47,
+      "end": 294.102,
+      "text": "Na ne jāti nivāreti,"
+    },
+    {
+      "id": "snp1.7:29.4",
+      "start": 294.373,
+      "end": 295.941,
+      "text": "Duggatyā garahāya vā."
+    },
+    {
+      "id": "snp1.7:30.1",
+      "start": 296.552,
+      "end": 298.161,
+      "text": "Na jaccā vasalo hoti,"
+    },
+    {
+      "id": "snp1.7:30.2",
+      "start": 298.487,
+      "end": 300.143,
+      "text": "Na jaccā hoti brāhmaṇo;"
+    },
+    {
+      "id": "snp1.7:30.3",
+      "start": 300.707,
+      "end": 302.121,
+      "text": "Kammunā vasalo hoti,"
+    },
+    {
+      "id": "snp1.7:30.4",
+      "start": 302.468,
+      "end": 304.153,
+      "text": "Kammunā hoti brāhmaṇo”ti."
+    },
+    {
+      "id": "snp1.7:31.1",
+      "start": 304.884,
+      "end": 309.774,
+      "text": "Evaṁ vutte, aggikabhāradvājo brāhmaṇo bhagavantaṁ etadavoca:"
+    },
+    {
+      "id": "snp1.7:31.2",
+      "start": 310.352,
+      "end": 313.154,
+      "text": "“abhikkantaṁ, bho gotama …pe…"
+    },
+    {
+      "id": "snp1.7:31.3",
+      "start": 313.415,
+      "end": 318.156,
+      "text": "upāsakaṁ maṁ bhavaṁ gotamo dhāretu ajjatagge pāṇupetaṁ saraṇaṁ gatan”ti."
+    },
+    {
+      "id": "snp1.7:31.4",
+      "start": 318.631,
+      "end": 320.133,
+      "text": "Vasalasuttaṁ sattamaṁ."
+    }
+  ]
+}

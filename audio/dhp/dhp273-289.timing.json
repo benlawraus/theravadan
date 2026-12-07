@@ -1,0 +1,809 @@
+{
+  "audio_duration": 181.561,
+  "screens": [
+    {
+      "end": 4.558,
+      "segments": [
+        "dhp273:0.1",
+        "dhp273:0.2",
+        "dhp273:0.3"
+      ],
+      "start": 0.0
+    },
+    {
+      "end": 15.285,
+      "segments": [
+        "dhp273:0.4",
+        "dhp273:1",
+        "dhp273:2",
+        "dhp273:3",
+        "dhp273:4"
+      ],
+      "start": 4.558
+    },
+    {
+      "end": 23.722,
+      "segments": [
+        "dhp274:1",
+        "dhp274:2",
+        "dhp274:3",
+        "dhp274:4"
+      ],
+      "start": 15.285
+    },
+    {
+      "end": 32.085,
+      "segments": [
+        "dhp275:1",
+        "dhp275:2",
+        "dhp275:3",
+        "dhp275:4"
+      ],
+      "start": 23.722
+    },
+    {
+      "end": 39.834,
+      "segments": [
+        "dhp276:1",
+        "dhp276:2",
+        "dhp276:3",
+        "dhp276:4"
+      ],
+      "start": 32.085
+    },
+    {
+      "end": 49.928,
+      "segments": [
+        "dhp277:0",
+        "dhp277:1",
+        "dhp277:2",
+        "dhp277:3",
+        "dhp277:4"
+      ],
+      "start": 39.834
+    },
+    {
+      "end": 59.773,
+      "segments": [
+        "dhp278:0",
+        "dhp278:1",
+        "dhp278:2",
+        "dhp278:3",
+        "dhp278:4"
+      ],
+      "start": 49.928
+    },
+    {
+      "end": 69.409,
+      "segments": [
+        "dhp279:0",
+        "dhp279:1",
+        "dhp279:2",
+        "dhp279:3",
+        "dhp279:4"
+      ],
+      "start": 59.773
+    },
+    {
+      "end": 82.605,
+      "segments": [
+        "dhp280:0",
+        "dhp280:1",
+        "dhp280:2",
+        "dhp280:3",
+        "dhp280:4"
+      ],
+      "start": 69.409
+    },
+    {
+      "end": 94.821,
+      "segments": [
+        "dhp281:0",
+        "dhp281:1",
+        "dhp281:2",
+        "dhp281:3",
+        "dhp281:4"
+      ],
+      "start": 82.605
+    },
+    {
+      "end": 108.191,
+      "segments": [
+        "dhp282:0",
+        "dhp282:1",
+        "dhp282:2",
+        "dhp282:3",
+        "dhp282:4",
+        "dhp282:5",
+        "dhp282:6"
+      ],
+      "start": 94.821
+    },
+    {
+      "end": 118.237,
+      "segments": [
+        "dhp283:0",
+        "dhp283:1",
+        "dhp283:2",
+        "dhp283:3",
+        "dhp283:4"
+      ],
+      "start": 108.191
+    },
+    {
+      "end": 128.648,
+      "segments": [
+        "dhp284:1",
+        "dhp284:2",
+        "dhp284:3",
+        "dhp284:4"
+      ],
+      "start": 118.237
+    },
+    {
+      "end": 140.776,
+      "segments": [
+        "dhp285:0",
+        "dhp285:1",
+        "dhp285:2",
+        "dhp285:3",
+        "dhp285:4"
+      ],
+      "start": 128.648
+    },
+    {
+      "end": 151.149,
+      "segments": [
+        "dhp286:0",
+        "dhp286:1",
+        "dhp286:2",
+        "dhp286:3",
+        "dhp286:4"
+      ],
+      "start": 140.776
+    },
+    {
+      "end": 161.546,
+      "segments": [
+        "dhp287:0",
+        "dhp287:1",
+        "dhp287:2",
+        "dhp287:3",
+        "dhp287:4"
+      ],
+      "start": 151.149
+    },
+    {
+      "end": 171.606,
+      "segments": [
+        "dhp288:0",
+        "dhp288:1",
+        "dhp288:2",
+        "dhp288:3",
+        "dhp288:4"
+      ],
+      "start": 161.546
+    },
+    {
+      "end": 179.323,
+      "segments": [
+        "dhp289:1",
+        "dhp289:2",
+        "dhp289:3",
+        "dhp289:4"
+      ],
+      "start": 171.606
+    },
+    {
+      "end": 181.561,
+      "segments": [
+        "dhp289:5"
+      ],
+      "start": 179.323
+    }
+  ],
+  "segments": [
+    {
+      "end": 1.151,
+      "english": "",
+      "id": "dhp273:0.1",
+      "pali": "Khuddakanikāya",
+      "start": 0.0
+    },
+    {
+      "end": 2.544,
+      "english": "",
+      "id": "dhp273:0.2",
+      "pali": "Dhammapada",
+      "start": 1.762
+    },
+    {
+      "end": 4.21,
+      "english": "The Chapter about the Path",
+      "id": "dhp273:0.3",
+      "pali": "Maggavagga",
+      "start": 3.26
+    },
+    {
+      "end": 6.386,
+      "english": "",
+      "id": "dhp273:0.4",
+      "pali": "Pañcasatabhikkhuvatthu",
+      "start": 4.907
+    },
+    {
+      "end": 8.887,
+      "english": "The eightfold is the best of paths, four principles (the best) of truths,",
+      "id": "dhp273:1",
+      "pali": "Maggānaṭṭhaṅgiko seṭṭho,",
+      "start": 6.995
+    },
+    {
+      "end": 10.728,
+      "english": "",
+      "id": "dhp273:2",
+      "pali": "saccānaṁ caturo padā;",
+      "start": 9.19
+    },
+    {
+      "end": 12.97,
+      "english": "passionlessness the best of states, the Visionary (the best) of men.",
+      "id": "dhp273:3",
+      "pali": "Virāgo seṭṭho dhammānaṁ,",
+      "start": 11.232
+    },
+    {
+      "end": 14.787,
+      "english": "",
+      "id": "dhp273:4",
+      "pali": "dvipadānañca cakkhumā.",
+      "start": 13.251
+    },
+    {
+      "end": 17.446,
+      "english": "This is the path, there is no other, for insight and for purity,",
+      "id": "dhp274:1",
+      "pali": "Eseva maggo natthañño,",
+      "start": 15.783
+    },
+    {
+      "end": 19.145,
+      "english": "",
+      "id": "dhp274:2",
+      "pali": "Dassanassa visuddhiyā;",
+      "start": 17.726
+    },
+    {
+      "end": 21.479,
+      "english": "you should enter upon this path, this is the confounding of Māra.",
+      "id": "dhp274:3",
+      "pali": "Etañhi tumhe paṭipajjatha,",
+      "start": 19.706
+    },
+    {
+      "end": 23.259,
+      "english": "",
+      "id": "dhp274:4",
+      "pali": "Mārassetaṁ pamohanaṁ.",
+      "start": 21.776
+    },
+    {
+      "end": 25.818,
+      "english": "Having entered upon this path you will make an end to suffering,",
+      "id": "dhp275:1",
+      "pali": "Etañhi tumhe paṭipannā,",
+      "start": 24.184
+    },
+    {
+      "end": 27.746,
+      "english": "",
+      "id": "dhp275:2",
+      "pali": "dukkhassantaṁ karissatha;",
+      "start": 26.124
+    },
+    {
+      "end": 29.906,
+      "english": "the path was declared by me, the removal of the dart by knowledge.",
+      "id": "dhp275:3",
+      "pali": "Akkhāto vo mayā maggo,",
+      "start": 28.252
+    },
+    {
+      "end": 31.666,
+      "english": "",
+      "id": "dhp275:4",
+      "pali": "aññāya sallakantanaṁ.",
+      "start": 30.2
+    },
+    {
+      "end": 34.023,
+      "english": "Your duty is to have ardour declare the Realised Ones,",
+      "id": "dhp276:1",
+      "pali": "Tumhehi kiccamātappaṁ,",
+      "start": 32.505
+    },
+    {
+      "end": 35.731,
+      "english": "",
+      "id": "dhp276:2",
+      "pali": "akkhātāro tathāgatā;",
+      "start": 34.339
+    },
+    {
+      "end": 37.698,
+      "english": "entering this path meditators will be released from the bonds of Māra.",
+      "id": "dhp276:3",
+      "pali": "Paṭipannā pamokkhanti,",
+      "start": 36.222
+    },
+    {
+      "end": 39.372,
+      "english": "",
+      "id": "dhp276:4",
+      "pali": "jhāyino mārabandhanā.",
+      "start": 37.939
+    },
+    {
+      "end": 41.488,
+      "english": "",
+      "id": "dhp277:0",
+      "pali": "Aniccalakkhaṇavatthu",
+      "start": 40.295
+    },
+    {
+      "end": 44.285,
+      "english": "All conditions are impermanent, when one sees this with wisdom,",
+      "id": "dhp277:1",
+      "pali": "“Sabbe saṅkhārā aniccā”ti,",
+      "start": 42.326
+    },
+    {
+      "end": 46.013,
+      "english": "",
+      "id": "dhp277:2",
+      "pali": "yadā paññāya passati;",
+      "start": 44.546
+    },
+    {
+      "end": 47.856,
+      "english": "then one grows tired of suffering – this is the path to purity.",
+      "id": "dhp277:3",
+      "pali": "Atha nibbindati dukkhe,",
+      "start": 46.476
+    },
+    {
+      "end": 49.497,
+      "english": "",
+      "id": "dhp277:4",
+      "pali": "esa maggo visuddhiyā.",
+      "start": 48.134
+    },
+    {
+      "end": 51.578,
+      "english": "",
+      "id": "dhp278:0",
+      "pali": "Dukkhalakkhaṇavatthu",
+      "start": 50.359
+    },
+    {
+      "end": 54.14,
+      "english": "All conditions are suffering, when one sees this with wisdom,",
+      "id": "dhp278:1",
+      "pali": "“Sabbe saṅkhārā dukkhā”ti,",
+      "start": 52.317
+    },
+    {
+      "end": 55.844,
+      "english": "",
+      "id": "dhp278:2",
+      "pali": "yadā paññāya passati;",
+      "start": 54.395
+    },
+    {
+      "end": 57.677,
+      "english": "then one grows tired of suffering – this is the path to purity.",
+      "id": "dhp278:3",
+      "pali": "Atha nibbindati dukkhe,",
+      "start": 56.299
+    },
+    {
+      "end": 59.303,
+      "english": "",
+      "id": "dhp278:4",
+      "pali": "esa maggo visuddhiyā.",
+      "start": 57.96
+    },
+    {
+      "end": 61.414,
+      "english": "",
+      "id": "dhp279:0",
+      "pali": "Anattalakkhaṇavatthu",
+      "start": 60.242
+    },
+    {
+      "end": 63.815,
+      "english": "All components (of mind and body) are without self, when one sees this with wisdom,",
+      "id": "dhp279:1",
+      "pali": "“Sabbe dhammā anattā”ti,",
+      "start": 62.072
+    },
+    {
+      "end": 65.534,
+      "english": "",
+      "id": "dhp279:2",
+      "pali": "yadā paññāya passati;",
+      "start": 64.071
+    },
+    {
+      "end": 67.327,
+      "english": "then one grows tired of suffering – this is the path to purity.",
+      "id": "dhp279:3",
+      "pali": "Atha nibbindati dukkhe,",
+      "start": 65.966
+    },
+    {
+      "end": 68.952,
+      "english": "",
+      "id": "dhp279:4",
+      "pali": "esa maggo visuddhiyā.",
+      "start": 67.611
+    },
+    {
+      "end": 71.897,
+      "english": "",
+      "id": "dhp280:0",
+      "pali": "Padhānakammikatissattheravatthu",
+      "start": 69.867
+    },
+    {
+      "end": 74.868,
+      "english": "The one who has not energy at a time for energy,",
+      "id": "dhp280:1",
+      "pali": "Uṭṭhānakālamhi anuṭṭhahāno,",
+      "start": 72.82
+    },
+    {
+      "end": 77.115,
+      "english": "youthful, strong, (but) given to laziness,",
+      "id": "dhp280:2",
+      "pali": "Yuvā balī ālasiyaṁ upeto;",
+      "start": 75.165
+    },
+    {
+      "end": 79.67,
+      "english": "whose mind lacks (right) intention and is indolent –",
+      "id": "dhp280:3",
+      "pali": "Saṁsannasaṅkappamano kusīto,",
+      "start": 77.574
+    },
+    {
+      "end": 82.192,
+      "english": "the lazy one does not find wisdom’s path.",
+      "id": "dhp280:4",
+      "pali": "Paññāya maggaṁ alaso na vindati.",
+      "start": 79.987
+    },
+    {
+      "end": 84.222,
+      "english": "",
+      "id": "dhp281:0",
+      "pali": "Sūkarapetavatthu",
+      "start": 83.018
+    },
+    {
+      "end": 87.19,
+      "english": "Verbally guarded, well-restrained in mind,",
+      "id": "dhp281:1",
+      "pali": "Vācānurakkhī manasā susaṁvuto,",
+      "start": 84.95
+    },
+    {
+      "end": 89.331,
+      "english": "not doing a wrong deed with the body,",
+      "id": "dhp281:2",
+      "pali": "Kāyena ca nākusalaṁ kayirā;",
+      "start": 87.558
+    },
+    {
+      "end": 91.989,
+      "english": "one should purify these three paths of action,",
+      "id": "dhp281:3",
+      "pali": "Ete tayo kammapathe visodhaye,",
+      "start": 89.854
+    },
+    {
+      "end": 94.391,
+      "english": "one should undertake the path shown by seers.",
+      "id": "dhp281:4",
+      "pali": "Ārādhaye maggamisippaveditaṁ.",
+      "start": 92.319
+    },
+    {
+      "end": 96.459,
+      "english": "",
+      "id": "dhp282:0",
+      "pali": "Poṭṭhilattheravatthu",
+      "start": 95.251
+    },
+    {
+      "end": 98.791,
+      "english": "From effort arises wisdom, without effort wisdom is destroyed,",
+      "id": "dhp282:1",
+      "pali": "Yogā ve jāyatī bhūri,",
+      "start": 97.121
+    },
+    {
+      "end": 100.468,
+      "english": "",
+      "id": "dhp282:2",
+      "pali": "ayogā bhūrisaṅkhayo;",
+      "start": 99.09
+    },
+    {
+      "end": 102.627,
+      "english": "having understood these two paths of development and decline,",
+      "id": "dhp282:3",
+      "pali": "Etaṁ dvedhāpathaṁ ñatvā,",
+      "start": 100.926
+    },
+    {
+      "end": 104.194,
+      "english": "",
+      "id": "dhp282:4",
+      "pali": "bhavāya vibhavāya ca;",
+      "start": 102.86
+    },
+    {
+      "end": 106.135,
+      "english": "one should establish oneself so that one’s wisdom increases.",
+      "id": "dhp282:5",
+      "pali": "Tathāttānaṁ niveseyya,",
+      "start": 104.638
+    },
+    {
+      "end": 107.797,
+      "english": "",
+      "id": "dhp282:6",
+      "pali": "yathā bhūri pavaḍḍhati.",
+      "start": 106.375
+    },
+    {
+      "end": 110.137,
+      "english": "",
+      "id": "dhp283:0",
+      "pali": "Pañcamahallakabhikkhuvatthu",
+      "start": 108.586
+    },
+    {
+      "end": 112.479,
+      "english": "Cut down the forest (of defilements) not just a tree, from the forest arises a danger,",
+      "id": "dhp283:1",
+      "pali": "Vanaṁ chindatha mā rukkhaṁ,",
+      "start": 110.86
+    },
+    {
+      "end": 114.189,
+      "english": "",
+      "id": "dhp283:2",
+      "pali": "vanato jāyate bhayaṁ;",
+      "start": 112.74
+    },
+    {
+      "end": 116.294,
+      "english": "having cut down the forest and thicket, you should be without forests, monastics.",
+      "id": "dhp283:3",
+      "pali": "Chetvā vanañca vanathañca,",
+      "start": 114.611
+    },
+    {
+      "end": 118.018,
+      "english": "",
+      "id": "dhp283:4",
+      "pali": "nibbanā hotha bhikkhavo.",
+      "start": 116.533
+    },
+    {
+      "end": 120.651,
+      "english": "* For as long as an atom of desire",
+      "id": "dhp284:1",
+      "pali": "Yāva hi vanatho na chijjati,",
+      "start": 118.456
+    },
+    {
+      "end": 123.269,
+      "english": "of a man for a woman is not cut down,",
+      "id": "dhp284:2",
+      "pali": "Aṇumattopi narassa nārisu;",
+      "start": 121.207
+    },
+    {
+      "end": 125.729,
+      "english": "for just so long is the mind in bondage,",
+      "id": "dhp284:3",
+      "pali": "Paṭibaddhamanova tāva so,",
+      "start": 123.883
+    },
+    {
+      "end": 128.175,
+      "english": "like a calf (in bondage) to mother’s milk.",
+      "id": "dhp284:4",
+      "pali": "Vaccho khīrapakova mātari.",
+      "start": 126.122
+    },
+    {
+      "end": 130.892,
+      "english": "",
+      "id": "dhp285:0",
+      "pali": "Suvaṇṇakārattheravatthu",
+      "start": 129.122
+    },
+    {
+      "end": 133.55,
+      "english": "Cut off (any) affection for one’s self,",
+      "id": "dhp285:1",
+      "pali": "Ucchinda sinehamattano,",
+      "start": 131.905
+    },
+    {
+      "end": 135.983,
+      "english": "like an autumn lotus (plucked) with the hand,",
+      "id": "dhp285:2",
+      "pali": "Kumudaṁ sāradikaṁva pāṇinā;",
+      "start": 134.016
+    },
+    {
+      "end": 138.114,
+      "english": "develop fully the path to peace and",
+      "id": "dhp285:3",
+      "pali": "Santimaggameva brūhaya,",
+      "start": 136.454
+    },
+    {
+      "end": 140.337,
+      "english": "Nibbāna taught by the Happy One.",
+      "id": "dhp285:4",
+      "pali": "Nibbānaṁ sugatena desitaṁ.",
+      "start": 138.442
+    },
+    {
+      "end": 142.804,
+      "english": "",
+      "id": "dhp286:0",
+      "pali": "Mahādhanavāṇijavatthu",
+      "start": 141.216
+    },
+    {
+      "end": 145.116,
+      "english": "“Here I will dwell during the rains, here during winter and summer”,",
+      "id": "dhp286:1",
+      "pali": "Idha vassaṁ vasissāmi,",
+      "start": 143.571
+    },
+    {
+      "end": 146.889,
+      "english": "",
+      "id": "dhp286:2",
+      "pali": "idha hemantagimhisu;",
+      "start": 145.522
+    },
+    {
+      "end": 148.921,
+      "english": "in just such a way a fool thinks, not understanding the danger.",
+      "id": "dhp286:3",
+      "pali": "Iti bālo vicinteti,",
+      "start": 147.347
+    },
+    {
+      "end": 150.777,
+      "english": "",
+      "id": "dhp286:4",
+      "pali": "antarāyaṁ na bujjhati.",
+      "start": 149.264
+    },
+    {
+      "end": 152.903,
+      "english": "",
+      "id": "dhp287:0",
+      "pali": "Kisāgotamīvatthu",
+      "start": 151.521
+    },
+    {
+      "end": 155.24,
+      "english": "That person whose mind is attached and besotted by cattle and children,",
+      "id": "dhp287:1",
+      "pali": "Taṁ puttapasusammattaṁ,",
+      "start": 153.597
+    },
+    {
+      "end": 157.073,
+      "english": "",
+      "id": "dhp287:2",
+      "pali": "byāsattamanasaṁ naraṁ;",
+      "start": 155.54
+    },
+    {
+      "end": 159.275,
+      "english": "is snatched away by death just as a sleeping village (by) a great flood.",
+      "id": "dhp287:3",
+      "pali": "Suttaṁ gāmaṁ mahoghova,",
+      "start": 157.55
+    },
+    {
+      "end": 161.193,
+      "english": "",
+      "id": "dhp287:4",
+      "pali": "maccu ādāya gacchati.",
+      "start": 159.585
+    },
+    {
+      "end": 163.061,
+      "english": "",
+      "id": "dhp288:0",
+      "pali": "Paṭācārāvatthu",
+      "start": 161.899
+    },
+    {
+      "end": 165.438,
+      "english": "Children are not a refuge, nor fathers, not even kin,",
+      "id": "dhp288:1",
+      "pali": "Na santi puttā tāṇāya,",
+      "start": 163.767
+    },
+    {
+      "end": 167.251,
+      "english": "",
+      "id": "dhp288:2",
+      "pali": "na pitā nāpi bandhavā;",
+      "start": 165.745
+    },
+    {
+      "end": 169.386,
+      "english": "for one overcome by the End-Maker there is no refuge in relatives.",
+      "id": "dhp288:3",
+      "pali": "Antakenādhipannassa,",
+      "start": 167.706
+    },
+    {
+      "end": 171.248,
+      "english": "",
+      "id": "dhp288:4",
+      "pali": "natthi ñātīsu tāṇatā.",
+      "start": 169.663
+    },
+    {
+      "end": 173.498,
+      "english": "Understanding the truth of this the wise one, endowed with virtue,",
+      "id": "dhp289:1",
+      "pali": "Etamatthavasaṁ ñatvā,",
+      "start": 171.963
+    },
+    {
+      "end": 175.284,
+      "english": "",
+      "id": "dhp289:2",
+      "pali": "paṇḍito sīlasaṁvuto;",
+      "start": 173.841
+    },
+    {
+      "end": 177.36,
+      "english": "should quickly purify the path that is leading to Nibbāna.",
+      "id": "dhp289:3",
+      "pali": "Nibbānagamanaṁ maggaṁ,",
+      "start": 175.825
+    },
+    {
+      "end": 179.094,
+      "english": "",
+      "id": "dhp289:4",
+      "pali": "khippameva visodhaye.",
+      "start": 177.679
+    },
+    {
+      "end": 181.127,
+      "english": "The Chapter about the Path, the Twentieth",
+      "id": "dhp289:5",
+      "pali": "Maggavaggo vīsatimo.",
+      "start": 179.552
+    }
+  ]
+}

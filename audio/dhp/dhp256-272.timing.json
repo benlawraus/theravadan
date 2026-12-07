@@ -1,0 +1,793 @@
+{
+  "audio_duration": 166.269,
+  "screens": [
+    {
+      "end": 4.99,
+      "segments": [
+        "dhp256:0.1",
+        "dhp256:0.2",
+        "dhp256:0.3"
+      ],
+      "start": 0.0
+    },
+    {
+      "end": 16.165,
+      "segments": [
+        "dhp256:0.4",
+        "dhp256:1",
+        "dhp256:2",
+        "dhp256:3",
+        "dhp256:4"
+      ],
+      "start": 4.99
+    },
+    {
+      "end": 23.947,
+      "segments": [
+        "dhp257:1",
+        "dhp257:2",
+        "dhp257:3",
+        "dhp257:4"
+      ],
+      "start": 16.165
+    },
+    {
+      "end": 33.444,
+      "segments": [
+        "dhp258:0",
+        "dhp258:1",
+        "dhp258:2",
+        "dhp258:3",
+        "dhp258:4"
+      ],
+      "start": 23.947
+    },
+    {
+      "end": 47.237,
+      "segments": [
+        "dhp259:0",
+        "dhp259:1",
+        "dhp259:2",
+        "dhp259:3",
+        "dhp259:4",
+        "dhp259:5",
+        "dhp259:6"
+      ],
+      "start": 33.444
+    },
+    {
+      "end": 57.377,
+      "segments": [
+        "dhp260:0",
+        "dhp260:1",
+        "dhp260:2",
+        "dhp260:3",
+        "dhp260:4"
+      ],
+      "start": 47.237
+    },
+    {
+      "end": 65.048,
+      "segments": [
+        "dhp261:1",
+        "dhp261:2",
+        "dhp261:3",
+        "dhp261:4"
+      ],
+      "start": 57.377
+    },
+    {
+      "end": 74.317,
+      "segments": [
+        "dhp262:0",
+        "dhp262:1",
+        "dhp262:2",
+        "dhp262:3",
+        "dhp262:4"
+      ],
+      "start": 65.048
+    },
+    {
+      "end": 82.121,
+      "segments": [
+        "dhp263:1",
+        "dhp263:2",
+        "dhp263:3",
+        "dhp263:4"
+      ],
+      "start": 74.317
+    },
+    {
+      "end": 90.613,
+      "segments": [
+        "dhp264:0",
+        "dhp264:1",
+        "dhp264:2",
+        "dhp264:3",
+        "dhp264:4"
+      ],
+      "start": 82.121
+    },
+    {
+      "end": 97.718,
+      "segments": [
+        "dhp265:1",
+        "dhp265:2",
+        "dhp265:3",
+        "dhp265:4"
+      ],
+      "start": 90.613
+    },
+    {
+      "end": 107.256,
+      "segments": [
+        "dhp266:0",
+        "dhp266:1",
+        "dhp266:2",
+        "dhp266:3",
+        "dhp266:4"
+      ],
+      "start": 97.718
+    },
+    {
+      "end": 116.758,
+      "segments": [
+        "dhp267:1",
+        "dhp267:2",
+        "dhp267:3",
+        "dhp267:4"
+      ],
+      "start": 107.256
+    },
+    {
+      "end": 126.797,
+      "segments": [
+        "dhp268:0",
+        "dhp268:1",
+        "dhp268:2",
+        "dhp268:3",
+        "dhp268:4"
+      ],
+      "start": 116.758
+    },
+    {
+      "end": 134.807,
+      "segments": [
+        "dhp269:1",
+        "dhp269:2",
+        "dhp269:3",
+        "dhp269:4"
+      ],
+      "start": 126.797
+    },
+    {
+      "end": 144.408,
+      "segments": [
+        "dhp270:0",
+        "dhp270:1",
+        "dhp270:2",
+        "dhp270:3",
+        "dhp270:4"
+      ],
+      "start": 134.807
+    },
+    {
+      "end": 155.555,
+      "segments": [
+        "dhp271:0",
+        "dhp271:1",
+        "dhp271:2",
+        "dhp271:3",
+        "dhp271:4"
+      ],
+      "start": 144.408
+    },
+    {
+      "end": 163.377,
+      "segments": [
+        "dhp272:1",
+        "dhp272:2",
+        "dhp272:3",
+        "dhp272:4"
+      ],
+      "start": 155.555
+    },
+    {
+      "end": 166.269,
+      "segments": [
+        "dhp272:5"
+      ],
+      "start": 163.377
+    }
+  ],
+  "segments": [
+    {
+      "end": 1.286,
+      "english": "",
+      "id": "dhp256:0.1",
+      "pali": "Khuddakanikāya",
+      "start": 0.0
+    },
+    {
+      "end": 2.728,
+      "english": "",
+      "id": "dhp256:0.2",
+      "pali": "Dhammapada",
+      "start": 1.914
+    },
+    {
+      "end": 4.597,
+      "english": "The Chapter about One who stands by Dhamma",
+      "id": "dhp256:0.3",
+      "pali": "Dhammaṭṭhavagga",
+      "start": 3.461
+    },
+    {
+      "end": 7.208,
+      "english": "",
+      "id": "dhp256:0.4",
+      "pali": "Vinicchayamahāmattavatthu",
+      "start": 5.384
+    },
+    {
+      "end": 9.708,
+      "english": "One who would hastily settle a case because of that is not one who stands by Dhamma,",
+      "id": "dhp256:1",
+      "pali": "Na tena hoti dhammaṭṭho,",
+      "start": 8.03
+    },
+    {
+      "end": 11.7,
+      "english": "",
+      "id": "dhp256:2",
+      "pali": "yenatthaṁ sāhasā naye;",
+      "start": 10.039
+    },
+    {
+      "end": 13.933,
+      "english": "the wise one should discriminate the two: what is the case and what is not the case.",
+      "id": "dhp256:3",
+      "pali": "Yo ca atthaṁ anatthañca,",
+      "start": 12.164
+    },
+    {
+      "end": 15.676,
+      "english": "",
+      "id": "dhp256:4",
+      "pali": "ubho niccheyya paṇḍito.",
+      "start": 14.289
+    },
+    {
+      "end": 18.124,
+      "english": "The one who settles for other people without haste, justly and impartially,",
+      "id": "dhp257:1",
+      "pali": "Asāhasena dhammena,",
+      "start": 16.654
+    },
+    {
+      "end": 19.632,
+      "english": "",
+      "id": "dhp257:2",
+      "pali": "samena nayatī pare;",
+      "start": 18.361
+    },
+    {
+      "end": 21.698,
+      "english": "the sagacious one, protecting Dhamma, is said to be one who stands by Dhamma.",
+      "id": "dhp257:3",
+      "pali": "Dhammassa gutto medhāvī,",
+      "start": 20.087
+    },
+    {
+      "end": 23.536,
+      "english": "",
+      "id": "dhp257:4",
+      "pali": "“dhammaṭṭho”ti pavuccati.",
+      "start": 21.992
+    },
+    {
+      "end": 25.62,
+      "english": "",
+      "id": "dhp258:0",
+      "pali": "Chabbaggiyavatthu",
+      "start": 24.358
+    },
+    {
+      "end": 27.738,
+      "english": "One is not a wise person merely because of speaking much;",
+      "id": "dhp258:1",
+      "pali": "Na tena paṇḍito hoti,",
+      "start": 26.238
+    },
+    {
+      "end": 29.413,
+      "english": "",
+      "id": "dhp258:2",
+      "pali": "yāvatā bahu bhāsati;",
+      "start": 27.98
+    },
+    {
+      "end": 31.33,
+      "english": "being safe, hatred-free, fearless, one is called a wise person.",
+      "id": "dhp258:3",
+      "pali": "Khemī averī abhayo,",
+      "start": 29.896
+    },
+    {
+      "end": 33.022,
+      "english": "",
+      "id": "dhp258:4",
+      "pali": "“paṇḍito”ti pavuccati.",
+      "start": 31.663
+    },
+    {
+      "end": 35.62,
+      "english": "",
+      "id": "dhp259:0",
+      "pali": "Ekudānakhīṇāsavavatthu",
+      "start": 33.866
+    },
+    {
+      "end": 37.605,
+      "english": "One is not a Dhamma-bearer merely through speaking much,",
+      "id": "dhp259:1",
+      "pali": "Na tāvatā dhammadharo,",
+      "start": 36.153
+    },
+    {
+      "end": 39.212,
+      "english": "",
+      "id": "dhp259:2",
+      "pali": "yāvatā bahu bhāsati;",
+      "start": 37.812
+    },
+    {
+      "end": 41.299,
+      "english": "but the one who, having heard a little, sees Dhamma for himself,",
+      "id": "dhp259:3",
+      "pali": "Yo ca appampi sutvāna,",
+      "start": 39.649
+    },
+    {
+      "end": 43.101,
+      "english": "",
+      "id": "dhp259:4",
+      "pali": "dhammaṁ kāyena passati;",
+      "start": 41.557
+    },
+    {
+      "end": 45.05,
+      "english": "is one who bears Dhamma, the one who is not heedless regarding Dhamma.",
+      "id": "dhp259:5",
+      "pali": "Sa ve dhammadharo hoti,",
+      "start": 43.511
+    },
+    {
+      "end": 46.926,
+      "english": "",
+      "id": "dhp259:6",
+      "pali": "yo dhammaṁ nappamajjati.",
+      "start": 45.335
+    },
+    {
+      "end": 49.623,
+      "english": "",
+      "id": "dhp260:0",
+      "pali": "Lakuṇḍakabhaddiyattheravatthu",
+      "start": 47.547
+    },
+    {
+      "end": 51.806,
+      "english": "One is not an elder because one’s head has grey hair,",
+      "id": "dhp260:1",
+      "pali": "Na tena thero so hoti,",
+      "start": 50.103
+    },
+    {
+      "end": 53.436,
+      "english": "",
+      "id": "dhp260:2",
+      "pali": "yenassa palitaṁ siro;",
+      "start": 52.05
+    },
+    {
+      "end": 55.288,
+      "english": "for the one who is (only) well-matured, aged, is said to be old in vain.",
+      "id": "dhp260:3",
+      "pali": "Paripakko vayo tassa,",
+      "start": 53.91
+    },
+    {
+      "end": 57.075,
+      "english": "",
+      "id": "dhp260:4",
+      "pali": "“moghajiṇṇo”ti vuccati.",
+      "start": 55.556
+    },
+    {
+      "end": 59.455,
+      "english": "In whom is truth, Dhamma, non-violence, restraint and (good) training,",
+      "id": "dhp261:1",
+      "pali": "Yamhi saccañca dhammo ca,",
+      "start": 57.68
+    },
+    {
+      "end": 61.16,
+      "english": "",
+      "id": "dhp261:2",
+      "pali": "ahiṁsā saṁyamo damo;",
+      "start": 59.773
+    },
+    {
+      "end": 63.111,
+      "english": "the wise one who throws out the stain is (truly) called an elder.",
+      "id": "dhp261:3",
+      "pali": "Sa ve vantamalo dhīro,",
+      "start": 61.516
+    },
+    {
+      "end": 64.765,
+      "english": "",
+      "id": "dhp261:4",
+      "pali": "“thero” iti pavuccati.",
+      "start": 63.397
+    },
+    {
+      "end": 66.895,
+      "english": "",
+      "id": "dhp262:0",
+      "pali": "Sambahulabhikkhuvatthu",
+      "start": 65.33
+    },
+    {
+      "end": 68.914,
+      "english": "Not by eloquence only, or by a beautiful complexion,",
+      "id": "dhp262:1",
+      "pali": "Na vākkaraṇamattena,",
+      "start": 67.43
+    },
+    {
+      "end": 70.524,
+      "english": "",
+      "id": "dhp262:2",
+      "pali": "vaṇṇapokkharatāya vā;",
+      "start": 69.144
+    },
+    {
+      "end": 72.393,
+      "english": "is a person honourable, (if still) jealous, selfish and deceitful;",
+      "id": "dhp262:3",
+      "pali": "Sādhurūpo naro hoti,",
+      "start": 70.913
+    },
+    {
+      "end": 74.074,
+      "english": "",
+      "id": "dhp262:4",
+      "pali": "issukī maccharī saṭho.",
+      "start": 72.672
+    },
+    {
+      "end": 76.332,
+      "english": "for the one in whom this is cut off, destroyed at the root, dug up,",
+      "id": "dhp263:1",
+      "pali": "Yassa cetaṁ samucchinnaṁ,",
+      "start": 74.561
+    },
+    {
+      "end": 78.087,
+      "english": "",
+      "id": "dhp263:2",
+      "pali": "mūlaghaccaṁ samūhataṁ;",
+      "start": 76.557
+    },
+    {
+      "end": 80.075,
+      "english": "that sage who has thrown out hatred is said to be honourable.",
+      "id": "dhp263:3",
+      "pali": "Sa vantadoso medhāvī,",
+      "start": 78.467
+    },
+    {
+      "end": 81.823,
+      "english": "",
+      "id": "dhp263:4",
+      "pali": "“sādhurūpo”ti vuccati.",
+      "start": 80.309
+    },
+    {
+      "end": 83.38,
+      "english": "",
+      "id": "dhp264:0",
+      "pali": "Hatthakavatthu",
+      "start": 82.419
+    },
+    {
+      "end": 85.207,
+      "english": "Not through a shaven head is one an ascetic, (if) one lacks vows, speaks lies,",
+      "id": "dhp264:1",
+      "pali": "Na muṇḍakena samaṇo,",
+      "start": 83.834
+    },
+    {
+      "end": 86.844,
+      "english": "",
+      "id": "dhp264:2",
+      "pali": "abbato alikaṁ bhaṇaṁ;",
+      "start": 85.488
+    },
+    {
+      "end": 88.736,
+      "english": "and is endowed with greed and desire, how will one be an ascetic?",
+      "id": "dhp264:3",
+      "pali": "Icchālobhasamāpanno,",
+      "start": 87.272
+    },
+    {
+      "end": 90.354,
+      "english": "",
+      "id": "dhp264:4",
+      "pali": "samaṇo kiṁ bhavissati.",
+      "start": 88.955
+    },
+    {
+      "end": 92.389,
+      "english": "The one who pacifies wicked deeds, small and great, in every way –",
+      "id": "dhp265:1",
+      "pali": "Yo ca sameti pāpāni,",
+      "start": 90.872
+    },
+    {
+      "end": 94.05,
+      "english": "",
+      "id": "dhp265:2",
+      "pali": "aṇuṁthūlāni sabbaso;",
+      "start": 92.672
+    },
+    {
+      "end": 95.866,
+      "english": "through the pacifying of wicked deeds he is said to be an ascetic.",
+      "id": "dhp265:3",
+      "pali": "Samitattā hi pāpānaṁ,",
+      "start": 94.391
+    },
+    {
+      "end": 97.423,
+      "english": "",
+      "id": "dhp265:4",
+      "pali": "“samaṇo”ti pavuccati.",
+      "start": 96.07
+    },
+    {
+      "end": 99.541,
+      "english": "",
+      "id": "dhp266:0",
+      "pali": "Aññatarabrāhmaṇavatthu",
+      "start": 98.013
+    },
+    {
+      "end": 101.726,
+      "english": "One is not a monastic merely through eating others’ almsfood,",
+      "id": "dhp266:1",
+      "pali": "Na tena bhikkhu so hoti,",
+      "start": 100.027
+    },
+    {
+      "end": 103.275,
+      "english": "",
+      "id": "dhp266:2",
+      "pali": "yāvatā bhikkhate pare;",
+      "start": 101.91
+    },
+    {
+      "end": 105.241,
+      "english": "the one who undertakes a false Dhamma to that extent is not a monastic.",
+      "id": "dhp266:3",
+      "pali": "Vissaṁ dhammaṁ samādāya,",
+      "start": 103.663
+    },
+    {
+      "end": 107.014,
+      "english": "",
+      "id": "dhp266:4",
+      "pali": "bhikkhu hoti na tāvatā.",
+      "start": 105.462
+    },
+    {
+      "end": 109.606,
+      "english": "* If he is one who lives the holy life here, warding off both merit and demerit,",
+      "id": "dhp267:1",
+      "pali": "Yodha puññañca pāpañca,",
+      "start": 107.499
+    },
+    {
+      "end": 111.983,
+      "english": "",
+      "id": "dhp267:2",
+      "pali": "bāhetvā brahmacariyavā;",
+      "start": 110.015
+    },
+    {
+      "end": 114.216,
+      "english": "and wanders with discrimination in the world, that one is said to be a monastic.",
+      "id": "dhp267:3",
+      "pali": "Saṅkhāya loke carati,",
+      "start": 112.529
+    },
+    {
+      "end": 116.294,
+      "english": "",
+      "id": "dhp267:4",
+      "pali": "sa ve “bhikkhū”ti vuccati.",
+      "start": 114.524
+    },
+    {
+      "end": 118.087,
+      "english": "",
+      "id": "dhp268:0",
+      "pali": "Titthiyavatthu",
+      "start": 117.222
+    },
+    {
+      "end": 120.582,
+      "english": "Not through silence is a deluded fool (considered to be) a seer,",
+      "id": "dhp268:1",
+      "pali": "Na monena munī hoti,",
+      "start": 119.104
+    },
+    {
+      "end": 122.434,
+      "english": "",
+      "id": "dhp268:2",
+      "pali": "mūḷharūpo aviddasu;",
+      "start": 120.926
+    },
+    {
+      "end": 124.693,
+      "english": "the wise one, like one holding the balance, takes up what is noble.",
+      "id": "dhp268:3",
+      "pali": "Yo ca tulaṁva paggayha,",
+      "start": 122.991
+    },
+    {
+      "end": 126.319,
+      "english": "",
+      "id": "dhp268:4",
+      "pali": "varamādāya paṇḍito.",
+      "start": 124.981
+    },
+    {
+      "end": 128.738,
+      "english": "The seer who rejects wicked deeds through that is (considered) a seer,",
+      "id": "dhp269:1",
+      "pali": "Pāpāni parivajjeti,",
+      "start": 127.276
+    },
+    {
+      "end": 130.517,
+      "english": "",
+      "id": "dhp269:2",
+      "pali": "sa munī tena so muni;",
+      "start": 129.004
+    },
+    {
+      "end": 132.618,
+      "english": "whoever understands both worlds because of that is said to be a seer.",
+      "id": "dhp269:3",
+      "pali": "Yo munāti ubho loke,",
+      "start": 131.042
+    },
+    {
+      "end": 134.373,
+      "english": "",
+      "id": "dhp269:4",
+      "pali": "“muni” tena pavuccati.",
+      "start": 132.945
+    },
+    {
+      "end": 136.244,
+      "english": "",
+      "id": "dhp270:0",
+      "pali": "Bālisikavatthu",
+      "start": 135.24
+    },
+    {
+      "end": 138.522,
+      "english": "Not through hurting breathing beings one is noble,",
+      "id": "dhp270:1",
+      "pali": "Na tena ariyo hoti,",
+      "start": 137.139
+    },
+    {
+      "end": 140.338,
+      "english": "",
+      "id": "dhp270:2",
+      "pali": "yena pāṇāni hiṁsati;",
+      "start": 138.793
+    },
+    {
+      "end": 142.444,
+      "english": "the one who does not hurt any breathing beings is said to be noble.",
+      "id": "dhp270:3",
+      "pali": "Ahiṁsā sabbapāṇānaṁ,",
+      "start": 140.866
+    },
+    {
+      "end": 143.997,
+      "english": "",
+      "id": "dhp270:4",
+      "pali": "“ariyo”ti pavuccati.",
+      "start": 142.764
+    },
+    {
+      "end": 147.566,
+      "english": "",
+      "id": "dhp271:0",
+      "pali": "Sambahulasīlādisampannabhikkhuvatthu",
+      "start": 144.819
+    },
+    {
+      "end": 149.84,
+      "english": "Not merely through virtue or vows, or through great learning,",
+      "id": "dhp271:1",
+      "pali": "Na sīlabbatamattena,",
+      "start": 148.29
+    },
+    {
+      "end": 151.654,
+      "english": "",
+      "id": "dhp271:2",
+      "pali": "bāhusaccena vā pana;",
+      "start": 150.086
+    },
+    {
+      "end": 153.716,
+      "english": "or through the attainment of concentration, or through a secluded dwelling,",
+      "id": "dhp271:3",
+      "pali": "Atha vā samādhilābhena,",
+      "start": 152.141
+    },
+    {
+      "end": 155.198,
+      "english": "",
+      "id": "dhp271:4",
+      "pali": "vivittasayanena vā.",
+      "start": 154.002
+    },
+    {
+      "end": 157.518,
+      "english": "do I attain the happiness of renunciation, not practised by worldly people;",
+      "id": "dhp272:1",
+      "pali": "Phusāmi nekkhammasukhaṁ,",
+      "start": 155.911
+    },
+    {
+      "end": 159.12,
+      "english": "",
+      "id": "dhp272:2",
+      "pali": "aputhujjanasevitaṁ;",
+      "start": 157.83
+    },
+    {
+      "end": 161.244,
+      "english": "let a monastic not be confident (as long as) the destruction of the pollutants is unattained.",
+      "id": "dhp272:3",
+      "pali": "Bhikkhu vissāsamāpādi,",
+      "start": 159.581
+    },
+    {
+      "end": 163.106,
+      "english": "",
+      "id": "dhp272:4",
+      "pali": "appatto āsavakkhayaṁ.",
+      "start": 161.566
+    },
+    {
+      "end": 165.919,
+      "english": "The Chapter about the one who stands by Dhamma, the Nineteenth",
+      "id": "dhp272:5",
+      "pali": "Dhammaṭṭhavaggo ekūnavīsatimo.",
+      "start": 163.647
+    }
+  ]
+}

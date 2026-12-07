@@ -1,0 +1,426 @@
+{
+  "audio": "snp1.1_root-pli-ms.mp3",
+  "audio_duration": 182.036,
+  "segments": [
+    {
+      "id": "snp1.1:0.2",
+      "start": 0.0,
+      "end": 1.665,
+      "text": "Uragasutta"
+    },
+    {
+      "id": "snp1.1:1.1",
+      "start": 2.532,
+      "end": 4.821,
+      "text": "Yo uppatitaṁ vineti kodhaṁ,"
+    },
+    {
+      "id": "snp1.1:1.2",
+      "start": 5.211,
+      "end": 7.704,
+      "text": "Visaṭaṁ sappavisaṁva osadhehi;"
+    },
+    {
+      "id": "snp1.1:1.3",
+      "start": 8.265,
+      "end": 10.402,
+      "text": "So bhikkhu jahāti orapāraṁ,"
+    },
+    {
+      "id": "snp1.1:1.4",
+      "start": 10.815,
+      "end": 13.009,
+      "text": "Urago jiṇṇamivattacaṁ purāṇaṁ."
+    },
+    {
+      "id": "snp1.1:2.1",
+      "start": 13.419,
+      "end": 15.532,
+      "text": "Yo rāgamudacchidā asesaṁ,"
+    },
+    {
+      "id": "snp1.1:2.2",
+      "start": 15.845,
+      "end": 18.148,
+      "text": "Bhisapupphaṁva saroruhaṁ vigayha;"
+    },
+    {
+      "id": "snp1.1:2.3",
+      "start": 18.682,
+      "end": 20.725,
+      "text": "So bhikkhu jahāti orapāraṁ,"
+    },
+    {
+      "id": "snp1.1:2.4",
+      "start": 21.086,
+      "end": 23.209,
+      "text": "Urago jiṇṇamivattacaṁ purāṇaṁ."
+    },
+    {
+      "id": "snp1.1:3.1",
+      "start": 23.636,
+      "end": 25.641,
+      "text": "Yo taṇhamudacchidā asesaṁ,"
+    },
+    {
+      "id": "snp1.1:3.2",
+      "start": 25.954,
+      "end": 28.214,
+      "text": "Saritaṁ sīghasaraṁ visosayitvā;"
+    },
+    {
+      "id": "snp1.1:3.3",
+      "start": 28.718,
+      "end": 30.722,
+      "text": "So bhikkhu jahāti orapāraṁ,"
+    },
+    {
+      "id": "snp1.1:3.4",
+      "start": 31.074,
+      "end": 33.155,
+      "text": "Urago jiṇṇamivattacaṁ purāṇaṁ."
+    },
+    {
+      "id": "snp1.1:4.1",
+      "start": 33.554,
+      "end": 35.584,
+      "text": "Yo mānamudabbadhī asesaṁ,"
+    },
+    {
+      "id": "snp1.1:4.2",
+      "start": 35.918,
+      "end": 38.075,
+      "text": "Naḷasetuṁva sudubbalaṁ mahogho;"
+    },
+    {
+      "id": "snp1.1:4.3",
+      "start": 38.526,
+      "end": 40.517,
+      "text": "So bhikkhu jahāti orapāraṁ,"
+    },
+    {
+      "id": "snp1.1:4.4",
+      "start": 40.869,
+      "end": 42.958,
+      "text": "Urago jiṇṇamivattacaṁ purāṇaṁ."
+    },
+    {
+      "id": "snp1.1:5.1",
+      "start": 43.366,
+      "end": 45.443,
+      "text": "Yo nājjhagamā bhavesu sāraṁ,"
+    },
+    {
+      "id": "snp1.1:5.2",
+      "start": 45.754,
+      "end": 47.938,
+      "text": "Vicinaṁ pupphamivā udumbaresu;"
+    },
+    {
+      "id": "snp1.1:5.3",
+      "start": 48.396,
+      "end": 50.361,
+      "text": "So bhikkhu jahāti orapāraṁ,"
+    },
+    {
+      "id": "snp1.1:5.4",
+      "start": 50.708,
+      "end": 52.766,
+      "text": "Urago jiṇṇamivattacaṁ purāṇaṁ."
+    },
+    {
+      "id": "snp1.1:6.1",
+      "start": 53.155,
+      "end": 55.237,
+      "text": "Yassantarato na santi kopā,"
+    },
+    {
+      "id": "snp1.1:6.2",
+      "start": 55.611,
+      "end": 57.596,
+      "text": "Itibhavābhavatañca vītivatto;"
+    },
+    {
+      "id": "snp1.1:6.3",
+      "start": 58.073,
+      "end": 60.038,
+      "text": "So bhikkhu jahāti orapāraṁ,"
+    },
+    {
+      "id": "snp1.1:6.4",
+      "start": 60.393,
+      "end": 62.451,
+      "text": "Urago jiṇṇamivattacaṁ purāṇaṁ."
+    },
+    {
+      "id": "snp1.1:7.1",
+      "start": 62.832,
+      "end": 64.631,
+      "text": "Yassa vitakkā vidhūpitā,"
+    },
+    {
+      "id": "snp1.1:7.2",
+      "start": 64.994,
+      "end": 67.135,
+      "text": "Ajjhattaṁ suvikappitā asesā;"
+    },
+    {
+      "id": "snp1.1:7.3",
+      "start": 67.614,
+      "end": 69.573,
+      "text": "So bhikkhu jahāti orapāraṁ,"
+    },
+    {
+      "id": "snp1.1:7.4",
+      "start": 69.914,
+      "end": 71.975,
+      "text": "Urago jiṇṇamivattacaṁ purāṇaṁ."
+    },
+    {
+      "id": "snp1.1:8.1",
+      "start": 72.303,
+      "end": 74.866,
+      "text": "Yo nāccasārī na paccasārī,"
+    },
+    {
+      "id": "snp1.1:8.2",
+      "start": 75.196,
+      "end": 77.744,
+      "text": "Sabbaṁ accagamā imaṁ papañcaṁ;"
+    },
+    {
+      "id": "snp1.1:8.3",
+      "start": 78.156,
+      "end": 80.295,
+      "text": "So bhikkhu jahāti orapāraṁ,"
+    },
+    {
+      "id": "snp1.1:8.4",
+      "start": 80.646,
+      "end": 83.111,
+      "text": "Urago jiṇṇamivattacaṁ purāṇaṁ."
+    },
+    {
+      "id": "snp1.1:9.1",
+      "start": 83.874,
+      "end": 86.192,
+      "text": "Yo nāccasārī na paccasārī,"
+    },
+    {
+      "id": "snp1.1:9.2",
+      "start": 86.501,
+      "end": 88.817,
+      "text": "Sabbaṁ vitathamidanti ñatva loke;"
+    },
+    {
+      "id": "snp1.1:9.3",
+      "start": 89.28,
+      "end": 91.305,
+      "text": "So bhikkhu jahāti orapāraṁ,"
+    },
+    {
+      "id": "snp1.1:9.4",
+      "start": 91.63,
+      "end": 93.982,
+      "text": "Urago jiṇṇamivattacaṁ purāṇaṁ."
+    },
+    {
+      "id": "snp1.1:10.1",
+      "start": 94.755,
+      "end": 97.073,
+      "text": "Yo nāccasārī na paccasārī,"
+    },
+    {
+      "id": "snp1.1:10.2",
+      "start": 97.38,
+      "end": 99.663,
+      "text": "Sabbaṁ vitathamidanti vītalobho;"
+    },
+    {
+      "id": "snp1.1:10.3",
+      "start": 100.135,
+      "end": 102.176,
+      "text": "So bhikkhu jahāti orapāraṁ,"
+    },
+    {
+      "id": "snp1.1:10.4",
+      "start": 102.502,
+      "end": 104.866,
+      "text": "Urago jiṇṇamivattacaṁ purāṇaṁ."
+    },
+    {
+      "id": "snp1.1:11.1",
+      "start": 105.628,
+      "end": 107.95,
+      "text": "Yo nāccasārī na paccasārī,"
+    },
+    {
+      "id": "snp1.1:11.2",
+      "start": 108.262,
+      "end": 110.524,
+      "text": "Sabbaṁ vitathamidanti vītarāgo;"
+    },
+    {
+      "id": "snp1.1:11.3",
+      "start": 111.0,
+      "end": 113.021,
+      "text": "So bhikkhu jahāti orapāraṁ,"
+    },
+    {
+      "id": "snp1.1:11.4",
+      "start": 113.343,
+      "end": 115.697,
+      "text": "Urago jiṇṇamivattacaṁ purāṇaṁ."
+    },
+    {
+      "id": "snp1.1:12.1",
+      "start": 116.453,
+      "end": 118.766,
+      "text": "Yo nāccasārī na paccasārī,"
+    },
+    {
+      "id": "snp1.1:12.2",
+      "start": 119.082,
+      "end": 121.379,
+      "text": "Sabbaṁ vitathamidanti vītadoso;"
+    },
+    {
+      "id": "snp1.1:12.3",
+      "start": 121.84,
+      "end": 123.859,
+      "text": "So bhikkhu jahāti orapāraṁ,"
+    },
+    {
+      "id": "snp1.1:12.4",
+      "start": 124.192,
+      "end": 126.541,
+      "text": "Urago jiṇṇamivattacaṁ purāṇaṁ."
+    },
+    {
+      "id": "snp1.1:13.1",
+      "start": 127.312,
+      "end": 129.63,
+      "text": "Yo nāccasārī na paccasārī,"
+    },
+    {
+      "id": "snp1.1:13.2",
+      "start": 129.942,
+      "end": 132.202,
+      "text": "Sabbaṁ vitathamidanti vītamoho;"
+    },
+    {
+      "id": "snp1.1:13.3",
+      "start": 132.681,
+      "end": 134.701,
+      "text": "So bhikkhu jahāti orapāraṁ,"
+    },
+    {
+      "id": "snp1.1:13.4",
+      "start": 135.026,
+      "end": 137.38,
+      "text": "Urago jiṇṇamivattacaṁ purāṇaṁ."
+    },
+    {
+      "id": "snp1.1:14.1",
+      "start": 138.108,
+      "end": 140.251,
+      "text": "Yassānusayā na santi keci,"
+    },
+    {
+      "id": "snp1.1:14.2",
+      "start": 140.593,
+      "end": 142.819,
+      "text": "Mūlā ca akusalā samūhatāse;"
+    },
+    {
+      "id": "snp1.1:14.3",
+      "start": 143.253,
+      "end": 145.289,
+      "text": "So bhikkhu jahāti orapāraṁ,"
+    },
+    {
+      "id": "snp1.1:14.4",
+      "start": 145.622,
+      "end": 147.993,
+      "text": "Urago jiṇṇamivattacaṁ purāṇaṁ."
+    },
+    {
+      "id": "snp1.1:15.1",
+      "start": 148.354,
+      "end": 150.868,
+      "text": "Yassa darathajā na santi keci,"
+    },
+    {
+      "id": "snp1.1:15.2",
+      "start": 151.327,
+      "end": 153.572,
+      "text": "Oraṁ āgamanāya paccayāse;"
+    },
+    {
+      "id": "snp1.1:15.3",
+      "start": 154.074,
+      "end": 156.266,
+      "text": "So bhikkhu jahāti orapāraṁ,"
+    },
+    {
+      "id": "snp1.1:15.4",
+      "start": 156.677,
+      "end": 158.907,
+      "text": "Urago jiṇṇamivattacaṁ purāṇaṁ."
+    },
+    {
+      "id": "snp1.1:16.1",
+      "start": 159.496,
+      "end": 161.811,
+      "text": "Yassa vanathajā na santi keci,"
+    },
+    {
+      "id": "snp1.1:16.2",
+      "start": 162.295,
+      "end": 164.543,
+      "text": "Vinibandhāya bhavāya hetukappā;"
+    },
+    {
+      "id": "snp1.1:16.3",
+      "start": 165.067,
+      "end": 167.126,
+      "text": "So bhikkhu jahāti orapāraṁ,"
+    },
+    {
+      "id": "snp1.1:16.4",
+      "start": 167.49,
+      "end": 169.595,
+      "text": "Urago jiṇṇamivattacaṁ purāṇaṁ."
+    },
+    {
+      "id": "snp1.1:17.1",
+      "start": 170.077,
+      "end": 172.055,
+      "text": "Yo nīvaraṇe pahāya pañca,"
+    },
+    {
+      "id": "snp1.1:17.2",
+      "start": 172.515,
+      "end": 174.754,
+      "text": "Anigho tiṇṇakathaṅkatho visallo;"
+    },
+    {
+      "id": "snp1.1:17.3",
+      "start": 175.204,
+      "end": 177.289,
+      "text": "So bhikkhu jahāti orapāraṁ,"
+    },
+    {
+      "id": "snp1.1:17.4",
+      "start": 177.63,
+      "end": 179.885,
+      "text": "Urago jiṇṇamivattacaṁ purāṇanti."
+    },
+    {
+      "id": "snp1.1:17.5",
+      "start": 180.412,
+      "end": 181.711,
+      "text": "Uragasuttaṁ paṭhamaṁ."
+    }
+  ]
+}

@@ -1,0 +1,595 @@
+{
+  "audio_duration": 120.08,
+  "screens": [
+    {
+      "end": 4.653,
+      "segments": [
+        "dhp21:0.1",
+        "dhp21:0.2",
+        "dhp21:0.3"
+      ],
+      "start": 0.0
+    },
+    {
+      "end": 14.975,
+      "segments": [
+        "dhp21:0.4",
+        "dhp21:1",
+        "dhp21:2",
+        "dhp21:3",
+        "dhp21:4"
+      ],
+      "start": 4.653
+    },
+    {
+      "end": 22.86,
+      "segments": [
+        "dhp22:1",
+        "dhp22:2",
+        "dhp22:3",
+        "dhp22:4"
+      ],
+      "start": 14.975
+    },
+    {
+      "end": 30.713,
+      "segments": [
+        "dhp23:1",
+        "dhp23:2",
+        "dhp23:3",
+        "dhp23:4"
+      ],
+      "start": 22.86
+    },
+    {
+      "end": 41.523,
+      "segments": [
+        "dhp24:0",
+        "dhp24:1",
+        "dhp24:2",
+        "dhp24:3",
+        "dhp24:4"
+      ],
+      "start": 30.713
+    },
+    {
+      "end": 50.844,
+      "segments": [
+        "dhp25:0",
+        "dhp25:1",
+        "dhp25:2",
+        "dhp25:3",
+        "dhp25:4"
+      ],
+      "start": 41.523
+    },
+    {
+      "end": 60.454,
+      "segments": [
+        "dhp26:0",
+        "dhp26:1",
+        "dhp26:2",
+        "dhp26:3",
+        "dhp26:4"
+      ],
+      "start": 50.844
+    },
+    {
+      "end": 68.059,
+      "segments": [
+        "dhp27:1",
+        "dhp27:2",
+        "dhp27:3",
+        "dhp27:4"
+      ],
+      "start": 60.454
+    },
+    {
+      "end": 81.055,
+      "segments": [
+        "dhp28:0",
+        "dhp28:1",
+        "dhp28:2",
+        "dhp28:3",
+        "dhp28:4",
+        "dhp28:5",
+        "dhp28:6"
+      ],
+      "start": 68.059
+    },
+    {
+      "end": 91.575,
+      "segments": [
+        "dhp29:0",
+        "dhp29:1",
+        "dhp29:2",
+        "dhp29:3",
+        "dhp29:4"
+      ],
+      "start": 81.055
+    },
+    {
+      "end": 99.992,
+      "segments": [
+        "dhp30:0",
+        "dhp30:1",
+        "dhp30:2",
+        "dhp30:3",
+        "dhp30:4"
+      ],
+      "start": 91.575
+    },
+    {
+      "end": 108.629,
+      "segments": [
+        "dhp31:0",
+        "dhp31:1",
+        "dhp31:2",
+        "dhp31:3",
+        "dhp31:4"
+      ],
+      "start": 99.992
+    },
+    {
+      "end": 117.791,
+      "segments": [
+        "dhp32:0",
+        "dhp32:1",
+        "dhp32:2",
+        "dhp32:3",
+        "dhp32:4"
+      ],
+      "start": 108.629
+    },
+    {
+      "end": 120.08,
+      "segments": [
+        "dhp32:5"
+      ],
+      "start": 117.791
+    }
+  ],
+  "segments": [
+    {
+      "end": 1.303,
+      "english": "",
+      "id": "dhp21:0.1",
+      "pali": "Khuddakanikāya",
+      "start": 0.0
+    },
+    {
+      "end": 2.63,
+      "english": "",
+      "id": "dhp21:0.2",
+      "pali": "Dhammapada",
+      "start": 1.827
+    },
+    {
+      "end": 4.404,
+      "english": "The Chapter about Heedfulness",
+      "id": "dhp21:0.3",
+      "pali": "Appamādavagga",
+      "start": 3.272
+    },
+    {
+      "end": 6.213,
+      "english": "",
+      "id": "dhp21:0.4",
+      "pali": "Sāmāvatīvatthu",
+      "start": 4.901
+    },
+    {
+      "end": 8.521,
+      "english": "Heedfulness is the deathless state, heedlessness the state of the dead,",
+      "id": "dhp21:1",
+      "pali": "Appamādo amatapadaṁ,",
+      "start": 6.869
+    },
+    {
+      "end": 10.503,
+      "english": "",
+      "id": "dhp21:2",
+      "pali": "pamādo maccuno padaṁ;",
+      "start": 8.974
+    },
+    {
+      "end": 12.686,
+      "english": "the heedful do not die, (but) those who are heedless are as if dead.",
+      "id": "dhp21:3",
+      "pali": "Appamattā na mīyanti,",
+      "start": 11.08
+    },
+    {
+      "end": 14.744,
+      "english": "",
+      "id": "dhp21:4",
+      "pali": "ye pamattā yathā matā.",
+      "start": 13.004
+    },
+    {
+      "end": 16.832,
+      "english": "The wise, understanding this difference in regard to heedfulness,",
+      "id": "dhp22:1",
+      "pali": "Evaṁ visesato ñatvā,",
+      "start": 15.206
+    },
+    {
+      "end": 18.754,
+      "english": "",
+      "id": "dhp22:2",
+      "pali": "appamādamhi paṇḍitā;",
+      "start": 17.196
+    },
+    {
+      "end": 20.777,
+      "english": "rejoice in heedfulness, delight in the domain of the Noble Ones.",
+      "id": "dhp22:3",
+      "pali": "Appamāde pamodanti,",
+      "start": 19.231
+    },
+    {
+      "end": 22.651,
+      "english": "",
+      "id": "dhp22:4",
+      "pali": "ariyānaṁ gocare ratā.",
+      "start": 21.083
+    },
+    {
+      "end": 24.662,
+      "english": "Those who meditate all the time, constant and firm in their effort,",
+      "id": "dhp23:1",
+      "pali": "Te jhāyino sātatikā,",
+      "start": 23.068
+    },
+    {
+      "end": 26.426,
+      "english": "",
+      "id": "dhp23:2",
+      "pali": "niccaṁ daḷhaparakkamā;",
+      "start": 24.921
+    },
+    {
+      "end": 28.585,
+      "english": "those wise ones reach Nibbāna, the unsurpassed release from (all) bonds.",
+      "id": "dhp23:3",
+      "pali": "Phusanti dhīrā nibbānaṁ,",
+      "start": 26.959
+    },
+    {
+      "end": 30.511,
+      "english": "",
+      "id": "dhp23:4",
+      "pali": "yogakkhemaṁ anuttaraṁ.",
+      "start": 28.858
+    },
+    {
+      "end": 32.599,
+      "english": "",
+      "id": "dhp24:0",
+      "pali": "Kumbaghosakaseṭṭhivatthu",
+      "start": 30.915
+    },
+    {
+      "end": 34.693,
+      "english": "For he who is active, mindful,",
+      "id": "dhp24:1",
+      "pali": "Uṭṭhānavato satīmato,",
+      "start": 33.041
+    },
+    {
+      "end": 36.856,
+      "english": "pure in deeds, considerate,",
+      "id": "dhp24:2",
+      "pali": "Sucikammassa nisammakārino;",
+      "start": 34.94
+    },
+    {
+      "end": 38.936,
+      "english": "self-controlled, living by Dhamma,",
+      "id": "dhp24:3",
+      "pali": "Saññatassa dhammajīvino,",
+      "start": 37.304
+    },
+    {
+      "end": 41.317,
+      "english": "heedful, fame greatly increases.",
+      "id": "dhp24:4",
+      "pali": "Appamattassa yasobhivaḍḍhati.",
+      "start": 39.282
+    },
+    {
+      "end": 43.011,
+      "english": "",
+      "id": "dhp25:0",
+      "pali": "Cūḷapanthakavatthu",
+      "start": 41.729
+    },
+    {
+      "end": 44.943,
+      "english": "Through activity, heedfulness, through self-control and through restraint,",
+      "id": "dhp25:1",
+      "pali": "Uṭṭhānenappamādena,",
+      "start": 43.385
+    },
+    {
+      "end": 46.607,
+      "english": "",
+      "id": "dhp25:2",
+      "pali": "saṁyamena damena ca;",
+      "start": 45.098
+    },
+    {
+      "end": 48.696,
+      "english": "the sage should make an island that no flood waters can overcome.",
+      "id": "dhp25:3",
+      "pali": "Dīpaṁ kayirātha medhāvī,",
+      "start": 46.993
+    },
+    {
+      "end": 50.672,
+      "english": "",
+      "id": "dhp25:4",
+      "pali": "yaṁ ogho nābhikīrati.",
+      "start": 48.956
+    },
+    {
+      "end": 53.091,
+      "english": "",
+      "id": "dhp26:0",
+      "pali": "Bālanakkhattasaṅghuṭṭhavatthu",
+      "start": 51.017
+    },
+    {
+      "end": 54.973,
+      "english": "The foolish and stupid people cultivate heedlessness,",
+      "id": "dhp26:1",
+      "pali": "Pamādamanuyuñjanti,",
+      "start": 53.47
+    },
+    {
+      "end": 56.618,
+      "english": "",
+      "id": "dhp26:2",
+      "pali": "bālā dummedhino janā;",
+      "start": 54.973
+    },
+    {
+      "end": 58.504,
+      "english": "but the sagacious one guards heedfulness just as his greatest wealth.",
+      "id": "dhp26:3",
+      "pali": "Appamādañca medhāvī,",
+      "start": 57.068
+    },
+    {
+      "end": 60.298,
+      "english": "",
+      "id": "dhp26:4",
+      "pali": "dhanaṁ seṭṭhaṁva rakkhati.",
+      "start": 58.724
+    },
+    {
+      "end": 62.36,
+      "english": "Do not cultivate heedlessness, do not be acquainted with delight in sensual pleasure,",
+      "id": "dhp27:1",
+      "pali": "Mā pamādamanuyuñjetha,",
+      "start": 60.61
+    },
+    {
+      "end": 64.095,
+      "english": "",
+      "id": "dhp27:2",
+      "pali": "mā kāmaratisanthavaṁ;",
+      "start": 62.569
+    },
+    {
+      "end": 66.038,
+      "english": "for the heedful one, meditating, (surely) attains great happiness.",
+      "id": "dhp27:3",
+      "pali": "Appamatto hi jhāyanto,",
+      "start": 64.507
+    },
+    {
+      "end": 67.879,
+      "english": "",
+      "id": "dhp27:4",
+      "pali": "pappoti vipulaṁ sukhaṁ.",
+      "start": 66.344
+    },
+    {
+      "end": 69.993,
+      "english": "",
+      "id": "dhp28:0",
+      "pali": "Mahākassapattheravatthu",
+      "start": 68.24
+    },
+    {
+      "end": 71.829,
+      "english": "When the wise one eliminates heedlessness with his heedfulness,",
+      "id": "dhp28:1",
+      "pali": "Pamādaṁ appamādena,",
+      "start": 70.343
+    },
+    {
+      "end": 73.352,
+      "english": "",
+      "id": "dhp28:2",
+      "pali": "yadā nudati paṇḍito;",
+      "start": 72.016
+    },
+    {
+      "end": 75.261,
+      "english": "and mounts the palace of wisdom, griefless, (he looks) on grieving people;",
+      "id": "dhp28:3",
+      "pali": "Paññāpāsādamāruyha,",
+      "start": 73.768
+    },
+    {
+      "end": 77.056,
+      "english": "",
+      "id": "dhp28:4",
+      "pali": "asoko sokiniṁ pajaṁ;",
+      "start": 75.549
+    },
+    {
+      "end": 79.028,
+      "english": "the wise one, like one standing on a mountain, looks down on the fools, who are standing on the plains.",
+      "id": "dhp28:5",
+      "pali": "Pabbataṭṭhova bhūmaṭṭhe,",
+      "start": 77.341
+    },
+    {
+      "end": 80.895,
+      "english": "",
+      "id": "dhp28:6",
+      "pali": "dhīro bāle avekkhati.",
+      "start": 79.252
+    },
+    {
+      "end": 83.986,
+      "english": "",
+      "id": "dhp29:0",
+      "pali": "Pamattāpamattadvesahāyakabhikkhuvatthu",
+      "start": 81.215
+    },
+    {
+      "end": 85.957,
+      "english": "Heedful amongst the heedless ones, wakeful amongst the ones who sleep,",
+      "id": "dhp29:1",
+      "pali": "Appamatto pamattesu,",
+      "start": 84.343
+    },
+    {
+      "end": 87.672,
+      "english": "",
+      "id": "dhp29:2",
+      "pali": "suttesu bahujāgaro;",
+      "start": 86.148
+    },
+    {
+      "end": 89.495,
+      "english": "like a swift horse who abandons a weak horse, the true sage moves on.",
+      "id": "dhp29:3",
+      "pali": "Abalassaṁva sīghasso,",
+      "start": 88.044
+    },
+    {
+      "end": 91.404,
+      "english": "",
+      "id": "dhp29:4",
+      "pali": "hitvā yāti sumedhaso.",
+      "start": 89.734
+    },
+    {
+      "end": 92.595,
+      "english": "",
+      "id": "dhp30:0",
+      "pali": "Maghavatthu",
+      "start": 91.745
+    },
+    {
+      "end": 94.335,
+      "english": "Through heedfulness Maghavā attained leadership of the gods,",
+      "id": "dhp30:1",
+      "pali": "Appamādena maghavā,",
+      "start": 92.944
+    },
+    {
+      "end": 96.172,
+      "english": "",
+      "id": "dhp30:2",
+      "pali": "devānaṁ seṭṭhataṁ gato;",
+      "start": 94.505
+    },
+    {
+      "end": 98.094,
+      "english": "(the good) praise heedfulness, (but) heedlessness is always blamed.",
+      "id": "dhp30:3",
+      "pali": "Appamādaṁ pasaṁsanti,",
+      "start": 96.612
+    },
+    {
+      "end": 99.846,
+      "english": "",
+      "id": "dhp30:4",
+      "pali": "pamādo garahito sadā.",
+      "start": 98.366
+    },
+    {
+      "end": 101.531,
+      "english": "",
+      "id": "dhp31:0",
+      "pali": "Aññatarabhikkhuvatthu",
+      "start": 100.139
+    },
+    {
+      "end": 103.367,
+      "english": "A monastic who delights in heedfulness, seeing danger in heedlessness,",
+      "id": "dhp31:1",
+      "pali": "Appamādarato bhikkhu,",
+      "start": 101.859
+    },
+    {
+      "end": 104.908,
+      "english": "",
+      "id": "dhp31:2",
+      "pali": "pamāde bhayadassi vā;",
+      "start": 103.548
+    },
+    {
+      "end": 106.747,
+      "english": "advances like burning fire against the fetter, small or large.",
+      "id": "dhp31:3",
+      "pali": "Saṁyojanaṁ aṇuṁ thūlaṁ,",
+      "start": 105.197
+    },
+    {
+      "end": 108.497,
+      "english": "",
+      "id": "dhp31:4",
+      "pali": "ḍahaṁ aggīva gacchati.",
+      "start": 106.963
+    },
+    {
+      "end": 110.807,
+      "english": "",
+      "id": "dhp32:0",
+      "pali": "Nigamavāsitissattheravatthu",
+      "start": 108.762
+    },
+    {
+      "end": 112.59,
+      "english": "A monastic who delights in heedfulness, seeing danger in heedlessness,",
+      "id": "dhp32:1",
+      "pali": "Appamādarato bhikkhu,",
+      "start": 111.112
+    },
+    {
+      "end": 114.05,
+      "english": "",
+      "id": "dhp32:2",
+      "pali": "pamāde bhayadassi vā;",
+      "start": 112.735
+    },
+    {
+      "end": 115.755,
+      "english": "is unable to fall away: he is well-nigh to Nibbāna.",
+      "id": "dhp32:3",
+      "pali": "Abhabbo parihānāya,",
+      "start": 114.443
+    },
+    {
+      "end": 117.593,
+      "english": "",
+      "id": "dhp32:4",
+      "pali": "nibbānasseva santike.",
+      "start": 116.006
+    },
+    {
+      "end": 119.601,
+      "english": "The Chapter about Heedfulness, the Second",
+      "id": "dhp32:5",
+      "pali": "Appamādavaggo dutiyo.",
+      "start": 117.989
+    }
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "audio_duration": 142.847,
+  "screens": [
+    {
+      "end": 4.249,
+      "segments": [
+        "dhp221:0.1",
+        "dhp221:0.2",
+        "dhp221:0.3"
+      ],
+      "start": 0.0
+    },
+    {
+      "end": 17.068,
+      "segments": [
+        "dhp221:0.4",
+        "dhp221:1",
+        "dhp221:2",
+        "dhp221:3",
+        "dhp221:4"
+      ],
+      "start": 4.249
+    },
+    {
+      "end": 27.052,
+      "segments": [
+        "dhp222:0",
+        "dhp222:1",
+        "dhp222:2",
+        "dhp222:3",
+        "dhp222:4"
+      ],
+      "start": 17.068
+    },
+    {
+      "end": 36.665,
+      "segments": [
+        "dhp223:0",
+        "dhp223:1",
+        "dhp223:2",
+        "dhp223:3",
+        "dhp223:4"
+      ],
+      "start": 27.052
+    },
+    {
+      "end": 47.215,
+      "segments": [
+        "dhp224:0",
+        "dhp224:1",
+        "dhp224:2",
+        "dhp224:3",
+        "dhp224:4"
+      ],
+      "start": 36.665
+    },
+    {
+      "end": 56.98,
+      "segments": [
+        "dhp225:0",
+        "dhp225:1",
+        "dhp225:2",
+        "dhp225:3",
+        "dhp225:4"
+      ],
+      "start": 47.215
+    },
+    {
+      "end": 66.097,
+      "segments": [
+        "dhp226:0",
+        "dhp226:1",
+        "dhp226:2",
+        "dhp226:3",
+        "dhp226:4"
+      ],
+      "start": 56.98
+    },
+    {
+      "end": 78.894,
+      "segments": [
+        "dhp227:0",
+        "dhp227:1",
+        "dhp227:2",
+        "dhp227:3",
+        "dhp227:4",
+        "dhp227:5",
+        "dhp227:6"
+      ],
+      "start": 66.097
+    },
+    {
+      "end": 86.588,
+      "segments": [
+        "dhp228:1",
+        "dhp228:2",
+        "dhp228:3",
+        "dhp228:4"
+      ],
+      "start": 78.894
+    },
+    {
+      "end": 94.186,
+      "segments": [
+        "dhp229:1",
+        "dhp229:2",
+        "dhp229:3",
+        "dhp229:4"
+      ],
+      "start": 86.588
+    },
+    {
+      "end": 103.26,
+      "segments": [
+        "dhp230:1",
+        "dhp230:2",
+        "dhp230:3",
+        "dhp230:4"
+      ],
+      "start": 94.186
+    },
+    {
+      "end": 114.176,
+      "segments": [
+        "dhp231:0",
+        "dhp231:1",
+        "dhp231:2",
+        "dhp231:3",
+        "dhp231:4"
+      ],
+      "start": 103.26
+    },
+    {
+      "end": 122.376,
+      "segments": [
+        "dhp232:1",
+        "dhp232:2",
+        "dhp232:3",
+        "dhp232:4"
+      ],
+      "start": 114.176
+    },
+    {
+      "end": 131.307,
+      "segments": [
+        "dhp233:1",
+        "dhp233:2",
+        "dhp233:3",
+        "dhp233:4"
+      ],
+      "start": 122.376
+    },
+    {
+      "end": 140.042,
+      "segments": [
+        "dhp234:1",
+        "dhp234:2",
+        "dhp234:3",
+        "dhp234:4"
+      ],
+      "start": 131.307
+    },
+    {
+      "end": 142.847,
+      "segments": [
+        "dhp234:5"
+      ],
+      "start": 140.042
+    }
+  ],
+  "segments": [
+    {
+      "end": 1.241,
+      "english": "",
+      "id": "dhp221:0.1",
+      "pali": "Khuddakanikāya",
+      "start": 0.0
+    },
+    {
+      "end": 2.523,
+      "english": "",
+      "id": "dhp221:0.2",
+      "pali": "Dhammapada",
+      "start": 1.781
+    },
+    {
+      "end": 3.946,
+      "english": "The Chapter about Anger",
+      "id": "dhp221:0.3",
+      "pali": "Kodhavagga",
+      "start": 3.135
+    },
+    {
+      "end": 6.624,
+      "english": "",
+      "id": "dhp221:0.4",
+      "pali": "Rohinīkhattiyakaññāvatthu",
+      "start": 4.551
+    },
+    {
+      "end": 9.364,
+      "english": "One should abandon anger, one should abandon conceit,",
+      "id": "dhp221:1",
+      "pali": "Kodhaṁ jahe vippajaheyya mānaṁ,",
+      "start": 7.208
+    },
+    {
+      "end": 11.783,
+      "english": "one should overcome every fetter,",
+      "id": "dhp221:2",
+      "pali": "Saṁyojanaṁ sabbamatikkameyya;",
+      "start": 9.641
+    },
+    {
+      "end": 14.353,
+      "english": "without clinging to mind and bodily form,",
+      "id": "dhp221:3",
+      "pali": "Taṁ nāmarūpasmimasajjamānaṁ,",
+      "start": 12.28
+    },
+    {
+      "end": 16.784,
+      "english": "sufferings never do befall the one having no possessions.",
+      "id": "dhp221:4",
+      "pali": "Akiñcanaṁ nānupatanti dukkhā.",
+      "start": 14.69
+    },
+    {
+      "end": 18.788,
+      "english": "",
+      "id": "dhp222:0",
+      "pali": "Aññatarabhikkhuvatthu",
+      "start": 17.351
+    },
+    {
+      "end": 21.052,
+      "english": "Whoever should hold back arisen anger just like a swerving chariot,",
+      "id": "dhp222:1",
+      "pali": "Yo ve uppatitaṁ kodhaṁ,",
+      "start": 19.199
+    },
+    {
+      "end": 22.885,
+      "english": "",
+      "id": "dhp222:2",
+      "pali": "rathaṁ bhantaṁva vāraye;",
+      "start": 21.314
+    },
+    {
+      "end": 24.838,
+      "english": "that one I say is a charioteer, other people are just rein-holders.",
+      "id": "dhp222:3",
+      "pali": "Tamahaṁ sārathiṁ brūmi,",
+      "start": 23.32
+    },
+    {
+      "end": 26.807,
+      "english": "",
+      "id": "dhp222:4",
+      "pali": "rasmiggāho itaro jano.",
+      "start": 25.127
+    },
+    {
+      "end": 28.889,
+      "english": "",
+      "id": "dhp223:0",
+      "pali": "Uttarāupāsikavatthu",
+      "start": 27.298
+    },
+    {
+      "end": 30.895,
+      "english": "Through kindness one should overcome anger, through goodness one should overcome a lack of goodness,",
+      "id": "dhp223:1",
+      "pali": "Akkodhena jine kodhaṁ,",
+      "start": 29.293
+    },
+    {
+      "end": 32.706,
+      "english": "",
+      "id": "dhp223:2",
+      "pali": "asādhuṁ sādhunā jine;",
+      "start": 31.209
+    },
+    {
+      "end": 34.776,
+      "english": "through gifts one should overcome stinginess, through truth (one should overcome) lying speech.",
+      "id": "dhp223:3",
+      "pali": "Jine kadariyaṁ dānena,",
+      "start": 33.137
+    },
+    {
+      "end": 36.464,
+      "english": "",
+      "id": "dhp223:4",
+      "pali": "saccenālikavādinaṁ.",
+      "start": 35.01
+    },
+    {
+      "end": 38.931,
+      "english": "",
+      "id": "dhp224:0",
+      "pali": "Mahāmoggallānapañhavatthu",
+      "start": 36.867
+    },
+    {
+      "end": 41.141,
+      "english": "One should speak out the truth, one should not get angry, when requested give, if only a little,",
+      "id": "dhp224:1",
+      "pali": "Saccaṁ bhaṇe na kujjheyya,",
+      "start": 39.333
+    },
+    {
+      "end": 43.087,
+      "english": "",
+      "id": "dhp224:2",
+      "pali": "dajjā appampi yācito;",
+      "start": 41.396
+    },
+    {
+      "end": 45.17,
+      "english": "through these three conditions one can go to the presence of the gods.",
+      "id": "dhp224:3",
+      "pali": "Etehi tīhi ṭhānehi,",
+      "start": 43.48
+    },
+    {
+      "end": 47.02,
+      "english": "",
+      "id": "dhp224:4",
+      "pali": "gacche devāna santike.",
+      "start": 45.397
+    },
+    {
+      "end": 49.111,
+      "english": "",
+      "id": "dhp225:0",
+      "pali": "Buddhapitubrāhmaṇavatthu",
+      "start": 47.409
+    },
+    {
+      "end": 50.869,
+      "english": "Those sages without violence, constantly restrained in body,",
+      "id": "dhp225:1",
+      "pali": "Ahiṁsakā ye munayo,",
+      "start": 49.484
+    },
+    {
+      "end": 52.796,
+      "english": "",
+      "id": "dhp225:2",
+      "pali": "niccaṁ kāyena saṁvutā;",
+      "start": 51.14
+    },
+    {
+      "end": 54.914,
+      "english": "go to the deathless (Nibbāna), having gone there they do not grieve.",
+      "id": "dhp225:3",
+      "pali": "Te yanti accutaṁ ṭhānaṁ,",
+      "start": 53.191
+    },
+    {
+      "end": 56.773,
+      "english": "",
+      "id": "dhp225:4",
+      "pali": "yattha gantvā na socare.",
+      "start": 55.165
+    },
+    {
+      "end": 58.306,
+      "english": "",
+      "id": "dhp226:0",
+      "pali": "Puṇṇadāsīvatthu",
+      "start": 57.187
+    },
+    {
+      "end": 60.176,
+      "english": "For those who are always wakeful, who train both by day and by night,",
+      "id": "dhp226:1",
+      "pali": "Sadā jāgaramānānaṁ,",
+      "start": 58.696
+    },
+    {
+      "end": 61.902,
+      "english": "",
+      "id": "dhp226:2",
+      "pali": "ahorattānusikkhinaṁ;",
+      "start": 60.482
+    },
+    {
+      "end": 63.972,
+      "english": "who are intent on Nibbāna, the pollutants are laid to rest.",
+      "id": "dhp226:3",
+      "pali": "Nibbānaṁ adhimuttānaṁ,",
+      "start": 62.312
+    },
+    {
+      "end": 65.905,
+      "english": "",
+      "id": "dhp226:4",
+      "pali": "atthaṁ gacchanti āsavā.",
+      "start": 64.281
+    },
+    {
+      "end": 67.7,
+      "english": "",
+      "id": "dhp227:0",
+      "pali": "Atulaupāsakavatthu",
+      "start": 66.288
+    },
+    {
+      "end": 69.513,
+      "english": "This is something of old, Atula, this is not something of today:",
+      "id": "dhp227:1",
+      "pali": "Porāṇametaṁ atula,",
+      "start": 68.088
+    },
+    {
+      "end": 71.224,
+      "english": "",
+      "id": "dhp227:2",
+      "pali": "netaṁ ajjatanāmiva;",
+      "start": 69.757
+    },
+    {
+      "end": 73.294,
+      "english": "they blame the one who sits silently, they blame the one who talks a lot,",
+      "id": "dhp227:3",
+      "pali": "Nindanti tuṇhimāsīnaṁ,",
+      "start": 71.635
+    },
+    {
+      "end": 74.999,
+      "english": "",
+      "id": "dhp227:4",
+      "pali": "nindanti bahubhāṇinaṁ;",
+      "start": 73.532
+    },
+    {
+      "end": 76.889,
+      "english": "they blame the one who talks in moderation, there is no one in the world not blamed.",
+      "id": "dhp227:5",
+      "pali": "Mitabhāṇimpi nindanti,",
+      "start": 75.363
+    },
+    {
+      "end": 78.686,
+      "english": "",
+      "id": "dhp227:6",
+      "pali": "natthi loke anindito.",
+      "start": 77.141
+    },
+    {
+      "end": 80.865,
+      "english": "There was not and there will not be, and at present there is not found",
+      "id": "dhp228:1",
+      "pali": "Na cāhu na ca bhavissati,",
+      "start": 79.101
+    },
+    {
+      "end": 82.49,
+      "english": "",
+      "id": "dhp228:2",
+      "pali": "na cetarahi vijjati;",
+      "start": 81.139
+    },
+    {
+      "end": 84.575,
+      "english": "a person totally blameworthy, or one totally praiseworthy.",
+      "id": "dhp228:3",
+      "pali": "Ekantaṁ nindito poso,",
+      "start": 82.889
+    },
+    {
+      "end": 86.389,
+      "english": "",
+      "id": "dhp228:4",
+      "pali": "ekantaṁ vā pasaṁsito.",
+      "start": 84.852
+    },
+    {
+      "end": 88.608,
+      "english": "The one who, after being examined day by day, is praised by the wise,",
+      "id": "dhp229:1",
+      "pali": "Yañce viññū pasaṁsanti,",
+      "start": 86.787
+    },
+    {
+      "end": 90.202,
+      "english": "",
+      "id": "dhp229:2",
+      "pali": "anuvicca suve suve;",
+      "start": 88.902
+    },
+    {
+      "end": 92.298,
+      "english": "faultless in conduct, sagacious, attending to virtue and wisdom,",
+      "id": "dhp229:3",
+      "pali": "Acchiddavuttiṁ medhāviṁ,",
+      "start": 90.613
+    },
+    {
+      "end": 93.996,
+      "english": "",
+      "id": "dhp229:4",
+      "pali": "paññāsīlasamāhitaṁ.",
+      "start": 92.582
+    },
+    {
+      "end": 96.102,
+      "english": "one who is like a golden coin, who is there worthy to blame him?",
+      "id": "dhp230:1",
+      "pali": "Nikkhaṁ jambonadasseva,",
+      "start": 94.376
+    },
+    {
+      "end": 97.796,
+      "english": "",
+      "id": "dhp230:2",
+      "pali": "ko taṁ ninditumarahati;",
+      "start": 96.388
+    },
+    {
+      "end": 99.775,
+      "english": "That one is praised by the gods, and has been praised by the Brahmās too.",
+      "id": "dhp230:3",
+      "pali": "Devāpi naṁ pasaṁsanti,",
+      "start": 98.166
+    },
+    {
+      "end": 103.053,
+      "english": "",
+      "id": "dhp230:4",
+      "pali": "brahmunāpi pasaṁsito.",
+      "start": 100.006
+    },
+    {
+      "end": 105.087,
+      "english": "",
+      "id": "dhp231:0",
+      "pali": "Chabbaggiyavatthu",
+      "start": 103.466
+    },
+    {
+      "end": 108.599,
+      "english": "One should guard against bodily anger, one should be restrained bodily,",
+      "id": "dhp231:1",
+      "pali": "Kāyappakopaṁ rakkheyya,",
+      "start": 105.368
+    },
+    {
+      "end": 110.292,
+      "english": "",
+      "id": "dhp231:2",
+      "pali": "kāyena saṁvuto siyā;",
+      "start": 108.879
+    },
+    {
+      "end": 112.282,
+      "english": "abandoning wrong bodily conduct, one should have good bodily conduct.",
+      "id": "dhp231:3",
+      "pali": "Kāyaduccaritaṁ hitvā,",
+      "start": 110.705
+    },
+    {
+      "end": 113.982,
+      "english": "",
+      "id": "dhp231:4",
+      "pali": "kāyena sucaritaṁ care.",
+      "start": 112.498
+    },
+    {
+      "end": 115.898,
+      "english": "One should guard against verbal anger, one should be restrained verbally,",
+      "id": "dhp232:1",
+      "pali": "Vacīpakopaṁ rakkheyya,",
+      "start": 114.37
+    },
+    {
+      "end": 117.674,
+      "english": "",
+      "id": "dhp232:2",
+      "pali": "vācāya saṁvuto siyā;",
+      "start": 116.133
+    },
+    {
+      "end": 120.023,
+      "english": "abandoning wrong verbal conduct, one should have good verbal conduct.",
+      "id": "dhp232:3",
+      "pali": "Vacīduccaritaṁ hitvā,",
+      "start": 118.16
+    },
+    {
+      "end": 122.083,
+      "english": "",
+      "id": "dhp232:4",
+      "pali": "vācāya sucaritaṁ care.",
+      "start": 120.378
+    },
+    {
+      "end": 124.396,
+      "english": "One should guard against mental anger, one should be restrained mentally,",
+      "id": "dhp233:1",
+      "pali": "Manopakopaṁ rakkheyya,",
+      "start": 122.669
+    },
+    {
+      "end": 126.459,
+      "english": "",
+      "id": "dhp233:2",
+      "pali": "manasā saṁvuto siyā;",
+      "start": 124.799
+    },
+    {
+      "end": 128.753,
+      "english": "abandoning wrong mental conduct, one should have good mental conduct.",
+      "id": "dhp233:3",
+      "pali": "Manoduccaritaṁ hitvā,",
+      "start": 127.129
+    },
+    {
+      "end": 130.834,
+      "english": "",
+      "id": "dhp233:4",
+      "pali": "manasā sucaritaṁ care.",
+      "start": 129.141
+    },
+    {
+      "end": 133.381,
+      "english": "The wise are restrained bodily, then they are restrained verbally,",
+      "id": "dhp234:1",
+      "pali": "Kāyena saṁvutā dhīrā,",
+      "start": 131.78
+    },
+    {
+      "end": 135.425,
+      "english": "",
+      "id": "dhp234:2",
+      "pali": "atho vācāya saṁvutā;",
+      "start": 133.828
+    },
+    {
+      "end": 137.716,
+      "english": "the wise are restrained mentally, they are indeed very well-restrained.",
+      "id": "dhp234:3",
+      "pali": "Manasā saṁvutā dhīrā,",
+      "start": 136.092
+    },
+    {
+      "end": 139.673,
+      "english": "",
+      "id": "dhp234:4",
+      "pali": "te ve suparisaṁvutā.",
+      "start": 138.169
+    },
+    {
+      "end": 141.907,
+      "english": "The Chapter about Anger, the Seventeenth",
+      "id": "dhp234:5",
+      "pali": "Kodhavaggo sattarasamo.",
+      "start": 140.412
+    }
+  ]
+}

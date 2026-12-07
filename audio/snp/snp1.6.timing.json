@@ -1,0 +1,642 @@
+{
+  "audio": "snp1.6_root-pli-ms.mp3",
+  "audio_duration": 226.998,
+  "segments": [
+    {
+      "id": "snp1.6:0.2",
+      "start": 0.0,
+      "end": 1.45,
+      "text": "Parābhavasutta"
+    },
+    {
+      "id": "snp1.6:1.1",
+      "start": 2.388,
+      "end": 3.551,
+      "text": "Evaṁ me sutaṁ—"
+    },
+    {
+      "id": "snp1.6:1.2",
+      "start": 4.023,
+      "end": 9.716,
+      "text": "ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme."
+    },
+    {
+      "id": "snp1.6:1.3",
+      "start": 10.162,
+      "end": 24.711,
+      "text": "Atha kho aññatarā devatā abhikkantāya rattiyā abhikkantavaṇṇā kevalakappaṁ jetavanaṁ obhāsetvā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ aṭṭhāsi."
+    },
+    {
+      "id": "snp1.6:1.4",
+      "start": 25.218,
+      "end": 30.055,
+      "text": "Ekamantaṁ ṭhitā kho sā devatā bhagavantaṁ gāthāya ajjhabhāsi:"
+    },
+    {
+      "id": "snp1.6:2.1",
+      "start": 30.456,
+      "end": 32.08,
+      "text": "“Parābhavantaṁ purisaṁ,"
+    },
+    {
+      "id": "snp1.6:2.2",
+      "start": 32.309,
+      "end": 33.859,
+      "text": "mayaṁ pucchāma gotama;"
+    },
+    {
+      "id": "snp1.6:2.3",
+      "start": 34.297,
+      "end": 35.89,
+      "text": "Bhavantaṁ puṭṭhumāgamma,"
+    },
+    {
+      "id": "snp1.6:2.4",
+      "start": 36.152,
+      "end": 37.567,
+      "text": "kiṁ parābhavato mukhaṁ”."
+    },
+    {
+      "id": "snp1.6:3.1",
+      "start": 38.425,
+      "end": 39.982,
+      "text": "“Suvijāno bhavaṁ hoti,"
+    },
+    {
+      "id": "snp1.6:3.2",
+      "start": 40.201,
+      "end": 41.516,
+      "text": "suvijāno parābhavo;"
+    },
+    {
+      "id": "snp1.6:3.3",
+      "start": 41.953,
+      "end": 43.555,
+      "text": "Dhammakāmo bhavaṁ hoti,"
+    },
+    {
+      "id": "snp1.6:3.4",
+      "start": 43.761,
+      "end": 45.213,
+      "text": "dhammadessī parābhavo”."
+    },
+    {
+      "id": "snp1.6:4.1",
+      "start": 45.617,
+      "end": 47.265,
+      "text": "“Iti hetaṁ vijānāma,"
+    },
+    {
+      "id": "snp1.6:4.2",
+      "start": 47.558,
+      "end": 48.872,
+      "text": "paṭhamo so parābhavo;"
+    },
+    {
+      "id": "snp1.6:4.3",
+      "start": 49.291,
+      "end": 50.64,
+      "text": "Dutiyaṁ bhagavā brūhi,"
+    },
+    {
+      "id": "snp1.6:4.4",
+      "start": 50.89,
+      "end": 52.306,
+      "text": "kiṁ parābhavato mukhaṁ”."
+    },
+    {
+      "id": "snp1.6:5.1",
+      "start": 52.778,
+      "end": 54.507,
+      "text": "“Asantassa piyā honti,"
+    },
+    {
+      "id": "snp1.6:5.2",
+      "start": 54.719,
+      "end": 56.342,
+      "text": "sante na kurute piyaṁ;"
+    },
+    {
+      "id": "snp1.6:5.3",
+      "start": 56.735,
+      "end": 58.406,
+      "text": "Asataṁ dhammaṁ roceti,"
+    },
+    {
+      "id": "snp1.6:5.4",
+      "start": 58.672,
+      "end": 60.055,
+      "text": "taṁ parābhavato mukhaṁ”."
+    },
+    {
+      "id": "snp1.6:6.1",
+      "start": 60.457,
+      "end": 62.12,
+      "text": "“Iti hetaṁ vijānāma,"
+    },
+    {
+      "id": "snp1.6:6.2",
+      "start": 62.349,
+      "end": 63.764,
+      "text": "dutiyo so parābhavo;"
+    },
+    {
+      "id": "snp1.6:6.3",
+      "start": 64.226,
+      "end": 65.486,
+      "text": "Tatiyaṁ bhagavā brūhi,"
+    },
+    {
+      "id": "snp1.6:6.4",
+      "start": 65.752,
+      "end": 67.151,
+      "text": "kiṁ parābhavato mukhaṁ”."
+    },
+    {
+      "id": "snp1.6:7.1",
+      "start": 67.562,
+      "end": 69.467,
+      "text": "“Niddāsīlī sabhāsīlī,"
+    },
+    {
+      "id": "snp1.6:7.2",
+      "start": 69.73,
+      "end": 71.13,
+      "text": "anuṭṭhātā ca yo naro;"
+    },
+    {
+      "id": "snp1.6:7.3",
+      "start": 71.476,
+      "end": 73.017,
+      "text": "Alaso kodhapaññāṇo,"
+    },
+    {
+      "id": "snp1.6:7.4",
+      "start": 73.278,
+      "end": 74.699,
+      "text": "taṁ parābhavato mukhaṁ”."
+    },
+    {
+      "id": "snp1.6:8.1",
+      "start": 75.061,
+      "end": 76.769,
+      "text": "“Iti hetaṁ vijānāma,"
+    },
+    {
+      "id": "snp1.6:8.2",
+      "start": 77.156,
+      "end": 78.655,
+      "text": "tatiyo so parābhavo;"
+    },
+    {
+      "id": "snp1.6:8.3",
+      "start": 79.187,
+      "end": 80.806,
+      "text": "Catutthaṁ bhagavā brūhi,"
+    },
+    {
+      "id": "snp1.6:8.4",
+      "start": 81.15,
+      "end": 82.636,
+      "text": "kiṁ parābhavato mukhaṁ”."
+    },
+    {
+      "id": "snp1.6:9.1",
+      "start": 83.289,
+      "end": 84.941,
+      "text": "“Yo mātaraṁ pitaraṁ vā,"
+    },
+    {
+      "id": "snp1.6:9.2",
+      "start": 85.24,
+      "end": 86.81,
+      "text": "jiṇṇakaṁ gatayobbanaṁ;"
+    },
+    {
+      "id": "snp1.6:9.3",
+      "start": 87.339,
+      "end": 88.803,
+      "text": "Pahu santo na bharati,"
+    },
+    {
+      "id": "snp1.6:9.4",
+      "start": 89.139,
+      "end": 90.59,
+      "text": "taṁ parābhavato mukhaṁ”."
+    },
+    {
+      "id": "snp1.6:10.1",
+      "start": 91.189,
+      "end": 92.747,
+      "text": "“Iti hetaṁ vijānāma,"
+    },
+    {
+      "id": "snp1.6:10.2",
+      "start": 93.074,
+      "end": 94.691,
+      "text": "catuttho so parābhavo;"
+    },
+    {
+      "id": "snp1.6:10.3",
+      "start": 95.19,
+      "end": 96.642,
+      "text": "Pañcamaṁ bhagavā brūhi,"
+    },
+    {
+      "id": "snp1.6:10.4",
+      "start": 96.958,
+      "end": 98.395,
+      "text": "kiṁ parābhavato mukhaṁ”."
+    },
+    {
+      "id": "snp1.6:11.1",
+      "start": 98.925,
+      "end": 100.605,
+      "text": "“Yo brāhmaṇaṁ samaṇaṁ vā,"
+    },
+    {
+      "id": "snp1.6:11.2",
+      "start": 100.957,
+      "end": 102.572,
+      "text": "Aññaṁ vāpi vanibbakaṁ;"
+    },
+    {
+      "id": "snp1.6:11.3",
+      "start": 103.046,
+      "end": 104.551,
+      "text": "Musāvādena vañceti,"
+    },
+    {
+      "id": "snp1.6:11.4",
+      "start": 104.833,
+      "end": 106.273,
+      "text": "Taṁ parābhavato mukhaṁ”."
+    },
+    {
+      "id": "snp1.6:12.1",
+      "start": 106.788,
+      "end": 108.321,
+      "text": "“Iti hetaṁ vijānāma,"
+    },
+    {
+      "id": "snp1.6:12.2",
+      "start": 108.661,
+      "end": 110.168,
+      "text": "Pañcamo so parābhavo;"
+    },
+    {
+      "id": "snp1.6:12.3",
+      "start": 110.604,
+      "end": 112.076,
+      "text": "Chaṭṭhamaṁ bhagavā brūhi,"
+    },
+    {
+      "id": "snp1.6:12.4",
+      "start": 112.398,
+      "end": 113.832,
+      "text": "Kiṁ parābhavato mukhaṁ”."
+    },
+    {
+      "id": "snp1.6:13.1",
+      "start": 114.318,
+      "end": 115.758,
+      "text": "“Pahūtavitto puriso,"
+    },
+    {
+      "id": "snp1.6:13.2",
+      "start": 115.999,
+      "end": 117.437,
+      "text": "Sahirañño sabhojano;"
+    },
+    {
+      "id": "snp1.6:13.3",
+      "start": 117.917,
+      "end": 119.484,
+      "text": "Eko bhuñjati sādūni,"
+    },
+    {
+      "id": "snp1.6:13.4",
+      "start": 119.781,
+      "end": 121.213,
+      "text": "Taṁ parābhavato mukhaṁ”."
+    },
+    {
+      "id": "snp1.6:14.1",
+      "start": 121.662,
+      "end": 123.185,
+      "text": "“Iti hetaṁ vijānāma,"
+    },
+    {
+      "id": "snp1.6:14.2",
+      "start": 123.483,
+      "end": 125.011,
+      "text": "Chaṭṭhamo so parābhavo;"
+    },
+    {
+      "id": "snp1.6:14.3",
+      "start": 125.42,
+      "end": 126.929,
+      "text": "Sattamaṁ bhagavā brūhi,"
+    },
+    {
+      "id": "snp1.6:14.4",
+      "start": 127.226,
+      "end": 128.648,
+      "text": "Kiṁ parābhavato mukhaṁ”."
+    },
+    {
+      "id": "snp1.6:15.1",
+      "start": 129.126,
+      "end": 131.062,
+      "text": "“Jātitthaddho dhanatthaddho,"
+    },
+    {
+      "id": "snp1.6:15.2",
+      "start": 131.357,
+      "end": 133.101,
+      "text": "Gottatthaddho ca yo naro;"
+    },
+    {
+      "id": "snp1.6:15.3",
+      "start": 133.52,
+      "end": 135.135,
+      "text": "Saññātiṁ atimaññeti,"
+    },
+    {
+      "id": "snp1.6:15.4",
+      "start": 135.437,
+      "end": 136.828,
+      "text": "Taṁ parābhavato mukhaṁ”."
+    },
+    {
+      "id": "snp1.6:16.1",
+      "start": 137.269,
+      "end": 138.78,
+      "text": "“Iti hetaṁ vijānāma,"
+    },
+    {
+      "id": "snp1.6:16.2",
+      "start": 139.039,
+      "end": 140.643,
+      "text": "Sattamo so parābhavo;"
+    },
+    {
+      "id": "snp1.6:16.3",
+      "start": 141.106,
+      "end": 142.525,
+      "text": "Aṭṭhamaṁ bhagavā brūhi,"
+    },
+    {
+      "id": "snp1.6:16.4",
+      "start": 142.829,
+      "end": 144.227,
+      "text": "Kiṁ parābhavato mukhaṁ”."
+    },
+    {
+      "id": "snp1.6:17.1",
+      "start": 144.568,
+      "end": 146.551,
+      "text": "“Itthidhutto surādhutto,"
+    },
+    {
+      "id": "snp1.6:17.2",
+      "start": 146.988,
+      "end": 148.701,
+      "text": "Akkhadhutto ca yo naro;"
+    },
+    {
+      "id": "snp1.6:17.3",
+      "start": 149.207,
+      "end": 151.109,
+      "text": "Laddhaṁ laddhaṁ vināseti,"
+    },
+    {
+      "id": "snp1.6:17.4",
+      "start": 151.444,
+      "end": 152.931,
+      "text": "Taṁ parābhavato mukhaṁ”."
+    },
+    {
+      "id": "snp1.6:18.1",
+      "start": 153.718,
+      "end": 155.218,
+      "text": "“Iti hetaṁ vijānāma,"
+    },
+    {
+      "id": "snp1.6:18.2",
+      "start": 155.559,
+      "end": 157.066,
+      "text": "Aṭṭhamo so parābhavo;"
+    },
+    {
+      "id": "snp1.6:18.3",
+      "start": 157.513,
+      "end": 158.963,
+      "text": "Navamaṁ bhagavā brūhi,"
+    },
+    {
+      "id": "snp1.6:18.4",
+      "start": 159.276,
+      "end": 160.673,
+      "text": "Kiṁ parābhavato mukhaṁ”."
+    },
+    {
+      "id": "snp1.6:19.1",
+      "start": 161.436,
+      "end": 163.299,
+      "text": "“Sehi dārehi asantuṭṭho,"
+    },
+    {
+      "id": "snp1.6:19.2",
+      "start": 163.648,
+      "end": 165.097,
+      "text": "Vesiyāsu padussati;"
+    },
+    {
+      "id": "snp1.6:19.3",
+      "start": 165.581,
+      "end": 167.111,
+      "text": "Dussati paradāresu,"
+    },
+    {
+      "id": "snp1.6:19.4",
+      "start": 167.431,
+      "end": 168.829,
+      "text": "Taṁ parābhavato mukhaṁ”."
+    },
+    {
+      "id": "snp1.6:20.1",
+      "start": 169.614,
+      "end": 171.065,
+      "text": "“Iti hetaṁ vijānāma,"
+    },
+    {
+      "id": "snp1.6:20.2",
+      "start": 171.354,
+      "end": 172.831,
+      "text": "Navamo so parābhavo;"
+    },
+    {
+      "id": "snp1.6:20.3",
+      "start": 173.244,
+      "end": 174.705,
+      "text": "Dasamaṁ bhagavā brūhi,"
+    },
+    {
+      "id": "snp1.6:20.4",
+      "start": 175.019,
+      "end": 176.408,
+      "text": "Kiṁ parābhavato mukhaṁ”."
+    },
+    {
+      "id": "snp1.6:21.1",
+      "start": 177.228,
+      "end": 178.736,
+      "text": "“Atītayobbano poso,"
+    },
+    {
+      "id": "snp1.6:21.2",
+      "start": 179.04,
+      "end": 180.516,
+      "text": "Āneti timbarutthaniṁ;"
+    },
+    {
+      "id": "snp1.6:21.3",
+      "start": 180.989,
+      "end": 182.63,
+      "text": "Tassā issā na supati,"
+    },
+    {
+      "id": "snp1.6:21.4",
+      "start": 182.936,
+      "end": 184.335,
+      "text": "Taṁ parābhavato mukhaṁ”."
+    },
+    {
+      "id": "snp1.6:22.1",
+      "start": 185.096,
+      "end": 186.526,
+      "text": "“Iti hetaṁ vijānāma,"
+    },
+    {
+      "id": "snp1.6:22.2",
+      "start": 186.773,
+      "end": 188.227,
+      "text": "Dasamo so parābhavo;"
+    },
+    {
+      "id": "snp1.6:22.3",
+      "start": 188.652,
+      "end": 190.322,
+      "text": "Ekādasamaṁ bhagavā brūhi,"
+    },
+    {
+      "id": "snp1.6:22.4",
+      "start": 190.622,
+      "end": 192.0,
+      "text": "Kiṁ parābhavato mukhaṁ”."
+    },
+    {
+      "id": "snp1.6:23.1",
+      "start": 192.803,
+      "end": 194.462,
+      "text": "“Itthiṁ soṇḍiṁ vikiraṇiṁ,"
+    },
+    {
+      "id": "snp1.6:23.2",
+      "start": 194.752,
+      "end": 196.189,
+      "text": "Purisaṁ vāpi tādisaṁ;"
+    },
+    {
+      "id": "snp1.6:23.3",
+      "start": 196.675,
+      "end": 198.175,
+      "text": "Issariyasmiṁ ṭhapeti,"
+    },
+    {
+      "id": "snp1.6:23.4",
+      "start": 198.469,
+      "end": 199.841,
+      "text": "Taṁ parābhavato mukhaṁ”."
+    },
+    {
+      "id": "snp1.6:24.1",
+      "start": 200.616,
+      "end": 202.047,
+      "text": "“Iti hetaṁ vijānāma,"
+    },
+    {
+      "id": "snp1.6:24.2",
+      "start": 202.345,
+      "end": 204.064,
+      "text": "Ekādasamo so parābhavo;"
+    },
+    {
+      "id": "snp1.6:24.3",
+      "start": 204.438,
+      "end": 206.054,
+      "text": "Dvādasamaṁ bhagavā brūhi,"
+    },
+    {
+      "id": "snp1.6:24.4",
+      "start": 206.352,
+      "end": 207.707,
+      "text": "Kiṁ parābhavato mukhaṁ”."
+    },
+    {
+      "id": "snp1.6:25.1",
+      "start": 208.51,
+      "end": 210.093,
+      "text": "“Appabhogo mahātaṇho,"
+    },
+    {
+      "id": "snp1.6:25.2",
+      "start": 210.402,
+      "end": 211.86,
+      "text": "Khattiye jāyate kule;"
+    },
+    {
+      "id": "snp1.6:25.3",
+      "start": 212.26,
+      "end": 213.894,
+      "text": "So ca rajjaṁ patthayati,"
+    },
+    {
+      "id": "snp1.6:25.4",
+      "start": 214.189,
+      "end": 215.6,
+      "text": "Taṁ parābhavato mukhaṁ."
+    },
+    {
+      "id": "snp1.6:26.1",
+      "start": 215.896,
+      "end": 217.748,
+      "text": "Ete parābhave loke,"
+    },
+    {
+      "id": "snp1.6:26.2",
+      "start": 217.981,
+      "end": 219.763,
+      "text": "Paṇḍito samavekkhiya;"
+    },
+    {
+      "id": "snp1.6:26.3",
+      "start": 220.399,
+      "end": 222.104,
+      "text": "Ariyo dassanasampanno,"
+    },
+    {
+      "id": "snp1.6:26.4",
+      "start": 222.437,
+      "end": 224.33,
+      "text": "Sa lokaṁ bhajate sivan”ti."
+    },
+    {
+      "id": "snp1.6:26.5",
+      "start": 225.004,
+      "end": 226.702,
+      "text": "Parābhavasuttaṁ chaṭṭhaṁ."
+    }
+  ]
+}

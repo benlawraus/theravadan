@@ -1,0 +1,396 @@
+{
+  "audio": "snp1.4_root-pli-ms.mp3",
+  "audio_duration": 320.456,
+  "segments": [
+    {
+      "id": "snp1.4:0.2",
+      "start": 0.0,
+      "end": 1.955,
+      "text": "Kasibhāradvājasutta"
+    },
+    {
+      "id": "snp1.4:1.1",
+      "start": 2.854,
+      "end": 3.963,
+      "text": "Evaṁ me sutaṁ—"
+    },
+    {
+      "id": "snp1.4:1.2",
+      "start": 4.426,
+      "end": 10.504,
+      "text": "ekaṁ samayaṁ bhagavā magadhesu viharati dakkhiṇāgirismiṁ ekanāḷāyaṁ brāhmaṇagāme."
+    },
+    {
+      "id": "snp1.4:1.3",
+      "start": 10.9,
+      "end": 19.197,
+      "text": "Tena kho pana samayena kasibhāradvājassa brāhmaṇassa pañcamattāni naṅgalasatāni payuttāni honti vappakāle."
+    },
+    {
+      "id": "snp1.4:1.4",
+      "start": 19.661,
+      "end": 28.615,
+      "text": "Atha kho bhagavā pubbaṇhasamayaṁ nivāsetvā pattacīvaramādāya yena kasibhāradvājassa brāhmaṇassa kammanto tenupasaṅkami."
+    },
+    {
+      "id": "snp1.4:1.5",
+      "start": 29.179,
+      "end": 34.228,
+      "text": "Tena kho pana samayena kasibhāradvājassa brāhmaṇassa parivesanā vattati."
+    },
+    {
+      "id": "snp1.4:1.6",
+      "start": 34.619,
+      "end": 40.839,
+      "text": "Atha kho bhagavā yena parivesanā tenupasaṅkami; upasaṅkamitvā ekamantaṁ aṭṭhāsi."
+    },
+    {
+      "id": "snp1.4:2.1",
+      "start": 41.509,
+      "end": 45.949,
+      "text": "Addasā kho kasibhāradvājo brāhmaṇo bhagavantaṁ piṇḍāya ṭhitaṁ."
+    },
+    {
+      "id": "snp1.4:2.2",
+      "start": 46.339,
+      "end": 48.558,
+      "text": "Disvāna bhagavantaṁ etadavoca:"
+    },
+    {
+      "id": "snp1.4:2.3",
+      "start": 49.292,
+      "end": 54.916,
+      "text": "“ahaṁ kho, samaṇa, kasāmi ca vapāmi ca; kasitvā ca vapitvā ca bhuñjāmi."
+    },
+    {
+      "id": "snp1.4:2.4",
+      "start": 55.349,
+      "end": 60.942,
+      "text": "Tvampi, samaṇa, kasassu ca vapassu ca; kasitvā ca vapitvā ca bhuñjassū”ti."
+    },
+    {
+      "id": "snp1.4:3.1",
+      "start": 61.36,
+      "end": 67.287,
+      "text": "“Ahampi kho, brāhmaṇa, kasāmi ca vapāmi ca; kasitvā ca vapitvā ca bhuñjāmī”ti."
+    },
+    {
+      "id": "snp1.4:3.2",
+      "start": 67.668,
+      "end": 76.122,
+      "text": "“Na kho pana mayaṁ passāma bhoto gotamassa yugaṁ vā naṅgalaṁ vā phālaṁ vā pācanaṁ vā balībadde vā."
+    },
+    {
+      "id": "snp1.4:3.3",
+      "start": 76.594,
+      "end": 79.17,
+      "text": "Atha ca pana bhavaṁ gotamo evamāha:"
+    },
+    {
+      "id": "snp1.4:3.4",
+      "start": 79.673,
+      "end": 85.815,
+      "text": "‘ahampi kho, brāhmaṇa, kasāmi ca vapāmi ca; kasitvā ca vapitvā ca bhuñjāmī’”ti."
+    },
+    {
+      "id": "snp1.4:4.1",
+      "start": 86.381,
+      "end": 90.847,
+      "text": "Atha kho kasibhāradvājo brāhmaṇo bhagavantaṁ gāthāya ajjhabhāsi:"
+    },
+    {
+      "id": "snp1.4:5.1",
+      "start": 91.447,
+      "end": 92.841,
+      "text": "“Kassako paṭijānāsi,"
+    },
+    {
+      "id": "snp1.4:5.2",
+      "start": 93.134,
+      "end": 94.663,
+      "text": "na ca passāma te kasiṁ;"
+    },
+    {
+      "id": "snp1.4:5.3",
+      "start": 95.163,
+      "end": 96.76,
+      "text": "Kasiṁ no pucchito brūhi,"
+    },
+    {
+      "id": "snp1.4:5.4",
+      "start": 97.012,
+      "end": 98.565,
+      "text": "yathā jānemu te kasiṁ”."
+    },
+    {
+      "id": "snp1.4:6.1",
+      "start": 99.146,
+      "end": 101.066,
+      "text": "“Saddhā bījaṁ tapo vuṭṭhi,"
+    },
+    {
+      "id": "snp1.4:6.2",
+      "start": 101.37,
+      "end": 102.791,
+      "text": "paññā me yuganaṅgalaṁ;"
+    },
+    {
+      "id": "snp1.4:6.3",
+      "start": 103.264,
+      "end": 104.868,
+      "text": "Hirī īsā mano yottaṁ,"
+    },
+    {
+      "id": "snp1.4:6.4",
+      "start": 105.076,
+      "end": 106.576,
+      "text": "sati me phālapācanaṁ."
+    },
+    {
+      "id": "snp1.4:7.1",
+      "start": 107.162,
+      "end": 108.714,
+      "text": "Kāyagutto vacīgutto,"
+    },
+    {
+      "id": "snp1.4:7.2",
+      "start": 108.996,
+      "end": 110.395,
+      "text": "āhāre udare yato;"
+    },
+    {
+      "id": "snp1.4:7.3",
+      "start": 110.789,
+      "end": 112.378,
+      "text": "Saccaṁ karomi niddānaṁ,"
+    },
+    {
+      "id": "snp1.4:7.4",
+      "start": 112.607,
+      "end": 114.185,
+      "text": "soraccaṁ me pamocanaṁ."
+    },
+    {
+      "id": "snp1.4:8.1",
+      "start": 114.714,
+      "end": 116.504,
+      "text": "Vīriyaṁ me dhuradhorayhaṁ,"
+    },
+    {
+      "id": "snp1.4:8.2",
+      "start": 116.756,
+      "end": 118.264,
+      "text": "yogakkhemādhivāhanaṁ;"
+    },
+    {
+      "id": "snp1.4:8.3",
+      "start": 118.706,
+      "end": 120.237,
+      "text": "Gacchati anivattantaṁ,"
+    },
+    {
+      "id": "snp1.4:8.4",
+      "start": 120.482,
+      "end": 122.096,
+      "text": "yattha gantvā na socati."
+    },
+    {
+      "id": "snp1.4:9.1",
+      "start": 122.65,
+      "end": 124.206,
+      "text": "Evamesā kasī kaṭṭhā,"
+    },
+    {
+      "id": "snp1.4:9.2",
+      "start": 124.454,
+      "end": 126.008,
+      "text": "Sā hoti amatapphalā;"
+    },
+    {
+      "id": "snp1.4:9.3",
+      "start": 126.483,
+      "end": 128.055,
+      "text": "Etaṁ kasiṁ kasitvāna,"
+    },
+    {
+      "id": "snp1.4:9.4",
+      "start": 128.305,
+      "end": 129.855,
+      "text": "Sabbadukkhā pamuccatī”ti."
+    },
+    {
+      "id": "snp1.4:10.1",
+      "start": 130.325,
+      "end": 137.216,
+      "text": "Atha kho kasibhāradvājo brāhmaṇo mahatiyā kaṁsapātiyā pāyasaṁ vaḍḍhetvā bhagavato upanāmesi:"
+    },
+    {
+      "id": "snp1.4:10.2",
+      "start": 137.787,
+      "end": 139.972,
+      "text": "“bhuñjatu bhavaṁ gotamo pāyasaṁ."
+    },
+    {
+      "id": "snp1.4:10.3",
+      "start": 140.187,
+      "end": 141.375,
+      "text": "Kassako bhavaṁ;"
+    },
+    {
+      "id": "snp1.4:10.4",
+      "start": 141.874,
+      "end": 145.761,
+      "text": "yañhi bhavaṁ gotamo amatapphalaṁ kasiṁ kasatī”ti."
+    },
+    {
+      "id": "snp1.4:11.1",
+      "start": 146.328,
+      "end": 148.666,
+      "text": "“Gāthābhigītaṁ me abhojaneyyaṁ,"
+    },
+    {
+      "id": "snp1.4:11.2",
+      "start": 148.984,
+      "end": 151.316,
+      "text": "Sampassataṁ brāhmaṇa nesa dhammo;"
+    },
+    {
+      "id": "snp1.4:11.3",
+      "start": 151.827,
+      "end": 153.999,
+      "text": "Gāthābhigītaṁ panudanti buddhā,"
+    },
+    {
+      "id": "snp1.4:11.4",
+      "start": 154.346,
+      "end": 156.51,
+      "text": "Dhamme satī brāhmaṇa vuttiresā."
+    },
+    {
+      "id": "snp1.4:12.1",
+      "start": 156.971,
+      "end": 158.942,
+      "text": "Aññena ca kevalinaṁ mahesiṁ,"
+    },
+    {
+      "id": "snp1.4:12.2",
+      "start": 159.276,
+      "end": 161.483,
+      "text": "Khīṇāsavaṁ kukkuccavūpasantaṁ;"
+    },
+    {
+      "id": "snp1.4:12.3",
+      "start": 161.897,
+      "end": 164.101,
+      "text": "Annena pānena upaṭṭhahassu,"
+    },
+    {
+      "id": "snp1.4:12.4",
+      "start": 164.474,
+      "end": 167.021,
+      "text": "Khettaṁ hi taṁ puññapekkhassa hotī”ti."
+    },
+    {
+      "id": "snp1.4:13.1",
+      "start": 167.458,
+      "end": 171.297,
+      "text": "“Atha kassa cāhaṁ, bho gotama, imaṁ pāyasaṁ dammī”ti?"
+    },
+    {
+      "id": "snp1.4:13.2",
+      "start": 171.755,
+      "end": 187.943,
+      "text": "“Na khvāhaṁ taṁ, brāhmaṇa, passāmi sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya, yassa so pāyaso bhutto sammā pariṇāmaṁ gaccheyya, aññatra tathāgatassa vā tathāgatasāvakassa vā."
+    },
+    {
+      "id": "snp1.4:13.3",
+      "start": 188.483,
+      "end": 195.519,
+      "text": "Tena hi tvaṁ, brāhmaṇa, taṁ pāyasaṁ appaharite vā chaḍḍehi appāṇake vā udake opilāpehī”ti."
+    },
+    {
+      "id": "snp1.4:14.1",
+      "start": 195.927,
+      "end": 201.444,
+      "text": "Atha kho kasibhāradvājo brāhmaṇo taṁ pāyasaṁ appāṇake udake opilāpesi."
+    },
+    {
+      "id": "snp1.4:14.2",
+      "start": 201.767,
+      "end": 208.878,
+      "text": "Atha kho so pāyaso udake pakkhitto cicciṭāyati ciṭiciṭāyati sandhūpāyati sampadhūpāyati."
+    },
+    {
+      "id": "snp1.4:14.3",
+      "start": 209.115,
+      "end": 218.598,
+      "text": "Seyyathāpi nāma phālo divasaṁ santatto udake pakkhitto cicciṭāyati ciṭiciṭāyati sandhūpāyati sampadhūpāyati;"
+    },
+    {
+      "id": "snp1.4:14.4",
+      "start": 219.059,
+      "end": 226.629,
+      "text": "evamevaṁ so pāyaso udake pakkhitto cicciṭāyati ciṭiciṭāyati sandhūpāyati sampadhūpāyati."
+    },
+    {
+      "id": "snp1.4:15.1",
+      "start": 227.048,
+      "end": 239.496,
+      "text": "Atha kho kasibhāradvājo brāhmaṇo saṁviggo lomahaṭṭhajāto yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavato pādesu sirasā nipatitvā bhagavantaṁ etadavoca:"
+    },
+    {
+      "id": "snp1.4:15.2",
+      "start": 240.049,
+      "end": 243.915,
+      "text": "“abhikkantaṁ, bho gotama, abhikkantaṁ, bho gotama."
+    },
+    {
+      "id": "snp1.4:15.3",
+      "start": 244.275,
+      "end": 263.499,
+      "text": "Seyyathāpi, bho gotama, nikkujjitaṁ vā ukkujjeyya, paṭicchannaṁ vā vivareyya, mūḷhassa vā maggaṁ ācikkheyya, andhakāre vā telapajjotaṁ dhāreyya, ‘cakkhumanto rūpāni dakkhantī’ti; evamevaṁ bhotā gotamena anekapariyāyena dhammo pakāsito."
+    },
+    {
+      "id": "snp1.4:15.4",
+      "start": 263.834,
+      "end": 268.793,
+      "text": "Esāhaṁ bhavantaṁ gotamaṁ saraṇaṁ gacchāmi dhammañca bhikkhusaṅghañca,"
+    },
+    {
+      "id": "snp1.4:15.5",
+      "start": 269.133,
+      "end": 274.451,
+      "text": "labheyyāhaṁ bhoto gotamassa santike pabbajjaṁ, labheyyaṁ upasampadan”ti."
+    },
+    {
+      "id": "snp1.4:16.1",
+      "start": 274.931,
+      "end": 281.267,
+      "text": "Alattha kho kasibhāradvājo brāhmaṇo bhagavato santike pabbajjaṁ, alattha upasampadaṁ."
+    },
+    {
+      "id": "snp1.4:16.2",
+      "start": 281.587,
+      "end": 305.271,
+      "text": "Acirūpasampanno kho panāyasmā bhāradvājo eko vūpakaṭṭho appamatto ātāpī pahitatto viharanto nacirasseva—yassatthāya kulaputtā sammadeva agārasmā anagāriyaṁ pabbajanti, tadanuttaraṁ—brahmacariyapariyosānaṁ diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja vihāsi."
+    },
+    {
+      "id": "snp1.4:16.3",
+      "start": 305.754,
+      "end": 312.51,
+      "text": "“Khīṇā jāti, vusitaṁ brahmacariyaṁ, kataṁ karaṇīyaṁ, nāparaṁ itthattāyā”ti abbhaññāsi."
+    },
+    {
+      "id": "snp1.4:16.4",
+      "start": 312.938,
+      "end": 317.034,
+      "text": "Aññataro ca panāyasmā bhāradvājo arahataṁ ahosīti."
+    },
+    {
+      "id": "snp1.4:16.5",
+      "start": 317.546,
+      "end": 319.625,
+      "text": "Kasibhāradvājasuttaṁ catutthaṁ."
+    }
+  ]
+}

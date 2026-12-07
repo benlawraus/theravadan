@@ -1,0 +1,510 @@
+{
+  "audio": "snp1.2_root-pli-ms.mp3",
+  "audio_duration": 185.593,
+  "segments": [
+    {
+      "id": "snp1.2:0.2",
+      "start": 0.346,
+      "end": 1.34,
+      "text": "Dhaniyasutta"
+    },
+    {
+      "id": "snp1.2:1.1",
+      "start": 2.214,
+      "end": 4.525,
+      "text": "“Pakkodano duddhakhīrohamasmi,"
+    },
+    {
+      "id": "snp1.2:1.2",
+      "start": 4.853,
+      "end": 6.048,
+      "text": "(iti dhaniyo gopo)"
+    },
+    {
+      "id": "snp1.2:1.3",
+      "start": 6.425,
+      "end": 8.448,
+      "text": "Anutīre mahiyā samānavāso;"
+    },
+    {
+      "id": "snp1.2:1.4",
+      "start": 8.813,
+      "end": 10.503,
+      "text": "Channā kuṭi āhito gini,"
+    },
+    {
+      "id": "snp1.2:1.5",
+      "start": 10.831,
+      "end": 12.984,
+      "text": "Atha ce patthayasī pavassa deva”."
+    },
+    {
+      "id": "snp1.2:2.1",
+      "start": 13.516,
+      "end": 15.498,
+      "text": "“Akkodhano vigatakhilohamasmi,"
+    },
+    {
+      "id": "snp1.2:2.2",
+      "start": 15.86,
+      "end": 16.552,
+      "text": "(iti bhagavā)"
+    },
+    {
+      "id": "snp1.2:2.3",
+      "start": 16.878,
+      "end": 18.79,
+      "text": "Anutīre mahiyekarattivāso;"
+    },
+    {
+      "id": "snp1.2:2.4",
+      "start": 19.208,
+      "end": 20.982,
+      "text": "Vivaṭā kuṭi nibbuto gini,"
+    },
+    {
+      "id": "snp1.2:2.5",
+      "start": 21.31,
+      "end": 23.467,
+      "text": "Atha ce patthayasī pavassa deva”."
+    },
+    {
+      "id": "snp1.2:3.1",
+      "start": 23.942,
+      "end": 25.683,
+      "text": "“Andhakamakasā na vijjare,"
+    },
+    {
+      "id": "snp1.2:3.2",
+      "start": 26.022,
+      "end": 27.079,
+      "text": "(iti dhaniyo gopo)"
+    },
+    {
+      "id": "snp1.2:3.3",
+      "start": 27.442,
+      "end": 29.529,
+      "text": "Kacche rūḷhatiṇe caranti gāvo;"
+    },
+    {
+      "id": "snp1.2:3.4",
+      "start": 29.961,
+      "end": 31.625,
+      "text": "Vuṭṭhimpi saheyyumāgataṁ,"
+    },
+    {
+      "id": "snp1.2:3.5",
+      "start": 31.925,
+      "end": 34.02,
+      "text": "Atha ce patthayasī pavassa deva”."
+    },
+    {
+      "id": "snp1.2:4.1",
+      "start": 34.476,
+      "end": 36.325,
+      "text": "“Baddhāsi bhisī susaṅkhatā,"
+    },
+    {
+      "id": "snp1.2:4.2",
+      "start": 36.662,
+      "end": 37.343,
+      "text": "(iti bhagavā)"
+    },
+    {
+      "id": "snp1.2:4.3",
+      "start": 37.729,
+      "end": 39.794,
+      "text": "Tiṇṇo pāragato vineyya oghaṁ;"
+    },
+    {
+      "id": "snp1.2:4.4",
+      "start": 40.178,
+      "end": 41.905,
+      "text": "Attho bhisiyā na vijjati,"
+    },
+    {
+      "id": "snp1.2:4.5",
+      "start": 42.211,
+      "end": 44.289,
+      "text": "Atha ce patthayasī pavassa deva”."
+    },
+    {
+      "id": "snp1.2:5.1",
+      "start": 44.702,
+      "end": 46.659,
+      "text": "“Gopī mama assavā alolā,"
+    },
+    {
+      "id": "snp1.2:5.2",
+      "start": 46.987,
+      "end": 48.036,
+      "text": "(iti dhaniyo gopo)"
+    },
+    {
+      "id": "snp1.2:5.3",
+      "start": 48.382,
+      "end": 50.582,
+      "text": "Dīgharattaṁ saṁvāsiyā manāpā;"
+    },
+    {
+      "id": "snp1.2:5.4",
+      "start": 50.999,
+      "end": 52.925,
+      "text": "Tassā na suṇāmi kiñci pāpaṁ,"
+    },
+    {
+      "id": "snp1.2:5.5",
+      "start": 53.208,
+      "end": 55.271,
+      "text": "Atha ce patthayasī pavassa deva”."
+    },
+    {
+      "id": "snp1.2:6.1",
+      "start": 55.706,
+      "end": 57.694,
+      "text": "“Cittaṁ mama assavaṁ vimuttaṁ,"
+    },
+    {
+      "id": "snp1.2:6.2",
+      "start": 58.003,
+      "end": 58.665,
+      "text": "(iti bhagavā)"
+    },
+    {
+      "id": "snp1.2:6.3",
+      "start": 59.003,
+      "end": 61.281,
+      "text": "Dīgharattaṁ paribhāvitaṁ sudantaṁ;"
+    },
+    {
+      "id": "snp1.2:6.4",
+      "start": 61.678,
+      "end": 63.433,
+      "text": "Pāpaṁ pana me na vijjati,"
+    },
+    {
+      "id": "snp1.2:6.5",
+      "start": 63.731,
+      "end": 65.814,
+      "text": "Atha ce patthayasī pavassa deva”."
+    },
+    {
+      "id": "snp1.2:7.1",
+      "start": 66.21,
+      "end": 68.182,
+      "text": "“Attavetanabhatohamasmi,"
+    },
+    {
+      "id": "snp1.2:7.2",
+      "start": 68.604,
+      "end": 69.845,
+      "text": "(iti dhaniyo gopo)"
+    },
+    {
+      "id": "snp1.2:7.3",
+      "start": 70.278,
+      "end": 72.454,
+      "text": "Puttā ca me samāniyā arogā;"
+    },
+    {
+      "id": "snp1.2:7.4",
+      "start": 72.976,
+      "end": 74.987,
+      "text": "Tesaṁ na suṇāmi kiñci pāpaṁ,"
+    },
+    {
+      "id": "snp1.2:7.5",
+      "start": 75.344,
+      "end": 77.585,
+      "text": "Atha ce patthayasī pavassa deva”."
+    },
+    {
+      "id": "snp1.2:8.1",
+      "start": 78.138,
+      "end": 79.994,
+      "text": "“Nāhaṁ bhatakosmi kassaci,"
+    },
+    {
+      "id": "snp1.2:8.2",
+      "start": 80.338,
+      "end": 80.987,
+      "text": "(iti bhagavā)"
+    },
+    {
+      "id": "snp1.2:8.3",
+      "start": 81.408,
+      "end": 83.444,
+      "text": "Nibbiṭṭhena carāmi sabbaloke;"
+    },
+    {
+      "id": "snp1.2:8.4",
+      "start": 83.893,
+      "end": 85.575,
+      "text": "Attho bhatiyā na vijjati,"
+    },
+    {
+      "id": "snp1.2:8.5",
+      "start": 85.898,
+      "end": 88.005,
+      "text": "Atha ce patthayasī pavassa deva”."
+    },
+    {
+      "id": "snp1.2:9.1",
+      "start": 88.526,
+      "end": 90.28,
+      "text": "“Atthi vasā atthi dhenupā,"
+    },
+    {
+      "id": "snp1.2:9.2",
+      "start": 90.622,
+      "end": 91.629,
+      "text": "(iti dhaniyo gopo)"
+    },
+    {
+      "id": "snp1.2:9.3",
+      "start": 92.03,
+      "end": 94.075,
+      "text": "Godharaṇiyo paveṇiyopi atthi;"
+    },
+    {
+      "id": "snp1.2:9.4",
+      "start": 94.519,
+      "end": 96.474,
+      "text": "Usabhopi gavampatīdha atthi,"
+    },
+    {
+      "id": "snp1.2:9.5",
+      "start": 96.798,
+      "end": 98.89,
+      "text": "Atha ce patthayasī pavassa deva”."
+    },
+    {
+      "id": "snp1.2:10.1",
+      "start": 99.359,
+      "end": 101.167,
+      "text": "“Natthi vasā natthi dhenupā,"
+    },
+    {
+      "id": "snp1.2:10.2",
+      "start": 101.5,
+      "end": 102.132,
+      "text": "(iti bhagavā)"
+    },
+    {
+      "id": "snp1.2:10.3",
+      "start": 102.517,
+      "end": 104.52,
+      "text": "Godharaṇiyo paveṇiyopi natthi;"
+    },
+    {
+      "id": "snp1.2:10.4",
+      "start": 104.924,
+      "end": 106.81,
+      "text": "Usabhopi gavampatīdha natthi,"
+    },
+    {
+      "id": "snp1.2:10.5",
+      "start": 107.116,
+      "end": 109.197,
+      "text": "Atha ce patthayasī pavassa deva”."
+    },
+    {
+      "id": "snp1.2:11.1",
+      "start": 109.62,
+      "end": 111.617,
+      "text": "“Khilā nikhātā asampavedhī,"
+    },
+    {
+      "id": "snp1.2:11.2",
+      "start": 111.975,
+      "end": 112.985,
+      "text": "(iti dhaniyo gopo)"
+    },
+    {
+      "id": "snp1.2:11.3",
+      "start": 113.405,
+      "end": 115.766,
+      "text": "Dāmā muñjamayā navā susaṇṭhānā;"
+    },
+    {
+      "id": "snp1.2:11.4",
+      "start": 116.186,
+      "end": 118.406,
+      "text": "Na hi sakkhinti dhenupāpi chettuṁ,"
+    },
+    {
+      "id": "snp1.2:11.5",
+      "start": 118.731,
+      "end": 120.806,
+      "text": "Atha ce patthayasī pavassa deva”."
+    },
+    {
+      "id": "snp1.2:12.1",
+      "start": 121.238,
+      "end": 123.127,
+      "text": "“Usabhoriva chetva bandhanāni,"
+    },
+    {
+      "id": "snp1.2:12.2",
+      "start": 123.499,
+      "end": 124.132,
+      "text": "(iti bhagavā)"
+    },
+    {
+      "id": "snp1.2:12.3",
+      "start": 124.525,
+      "end": 126.775,
+      "text": "Nāgo pūtilataṁva dālayitvā;"
+    },
+    {
+      "id": "snp1.2:12.4",
+      "start": 127.178,
+      "end": 129.295,
+      "text": "Nāhaṁ punupessaṁ gabbhaseyyaṁ,"
+    },
+    {
+      "id": "snp1.2:12.5",
+      "start": 129.611,
+      "end": 131.714,
+      "text": "Atha ce patthayasī pavassa deva”."
+    },
+    {
+      "id": "snp1.2:13.1",
+      "start": 132.128,
+      "end": 134.554,
+      "text": "Ninnañca thalañca pūrayanto,"
+    },
+    {
+      "id": "snp1.2:13.2",
+      "start": 134.941,
+      "end": 137.325,
+      "text": "Mahāmegho pavassi tāvadeva;"
+    },
+    {
+      "id": "snp1.2:13.3",
+      "start": 137.908,
+      "end": 139.761,
+      "text": "Sutvā devassa vassato,"
+    },
+    {
+      "id": "snp1.2:13.4",
+      "start": 140.19,
+      "end": 142.348,
+      "text": "Imamatthaṁ dhaniyo abhāsatha."
+    },
+    {
+      "id": "snp1.2:14.1",
+      "start": 142.803,
+      "end": 144.751,
+      "text": "“Lābhā vata no anappakā,"
+    },
+    {
+      "id": "snp1.2:14.2",
+      "start": 145.091,
+      "end": 147.355,
+      "text": "Ye mayaṁ bhagavantaṁ addasāma;"
+    },
+    {
+      "id": "snp1.2:14.3",
+      "start": 147.932,
+      "end": 149.911,
+      "text": "Saraṇaṁ taṁ upema cakkhuma,"
+    },
+    {
+      "id": "snp1.2:14.4",
+      "start": 150.177,
+      "end": 152.445,
+      "text": "Satthā no hohi tuvaṁ mahāmuni."
+    },
+    {
+      "id": "snp1.2:15.1",
+      "start": 152.981,
+      "end": 154.824,
+      "text": "Gopī ca ahañca assavā,"
+    },
+    {
+      "id": "snp1.2:15.2",
+      "start": 155.132,
+      "end": 157.366,
+      "text": "Brahmacariyaṁ sugate carāmase;"
+    },
+    {
+      "id": "snp1.2:15.3",
+      "start": 157.9,
+      "end": 159.52,
+      "text": "Jātimaraṇassa pāragū,"
+    },
+    {
+      "id": "snp1.2:15.4",
+      "start": 159.799,
+      "end": 161.756,
+      "text": "Dukkhassantakarā bhavāmase”."
+    },
+    {
+      "id": "snp1.2:16.1",
+      "start": 162.246,
+      "end": 164.175,
+      "text": "“Nandati puttehi puttimā,"
+    },
+    {
+      "id": "snp1.2:16.2",
+      "start": 164.584,
+      "end": 165.738,
+      "text": "(iti māro pāpimā)"
+    },
+    {
+      "id": "snp1.2:16.3",
+      "start": 166.097,
+      "end": 168.204,
+      "text": "Gomā gohi tatheva nandati;"
+    },
+    {
+      "id": "snp1.2:16.4",
+      "start": 168.75,
+      "end": 170.443,
+      "text": "Upadhī hi narassa nandanā,"
+    },
+    {
+      "id": "snp1.2:16.5",
+      "start": 170.766,
+      "end": 172.897,
+      "text": "Na hi so nandati yo nirūpadhi”."
+    },
+    {
+      "id": "snp1.2:17.1",
+      "start": 173.379,
+      "end": 175.248,
+      "text": "“Socati puttehi puttimā,"
+    },
+    {
+      "id": "snp1.2:17.2",
+      "start": 175.588,
+      "end": 176.284,
+      "text": "(iti bhagavā)"
+    },
+    {
+      "id": "snp1.2:17.3",
+      "start": 176.658,
+      "end": 178.669,
+      "text": "Gomā gohi tatheva socati;"
+    },
+    {
+      "id": "snp1.2:17.4",
+      "start": 179.15,
+      "end": 180.836,
+      "text": "Upadhī hi narassa socanā,"
+    },
+    {
+      "id": "snp1.2:17.5",
+      "start": 181.162,
+      "end": 183.453,
+      "text": "Na hi so socati yo nirūpadhī”ti."
+    },
+    {
+      "id": "snp1.2:17.6",
+      "start": 183.77,
+      "end": 185.353,
+      "text": "Dhaniyasuttaṁ dutiyaṁ."
+    }
+  ]
+}

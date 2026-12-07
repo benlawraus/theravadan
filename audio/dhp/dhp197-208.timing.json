@@ -1,0 +1,595 @@
+{
+  "audio_duration": 120.32,
+  "screens": [
+    {
+      "end": 4.508,
+      "segments": [
+        "dhp197:0.1",
+        "dhp197:0.2",
+        "dhp197:0.3"
+      ],
+      "start": 0.0
+    },
+    {
+      "end": 15.037,
+      "segments": [
+        "dhp197:0.4",
+        "dhp197:1",
+        "dhp197:2",
+        "dhp197:3",
+        "dhp197:4"
+      ],
+      "start": 4.508
+    },
+    {
+      "end": 22.726,
+      "segments": [
+        "dhp198:1",
+        "dhp198:2",
+        "dhp198:3",
+        "dhp198:4"
+      ],
+      "start": 15.037
+    },
+    {
+      "end": 30.392,
+      "segments": [
+        "dhp199:1",
+        "dhp199:2",
+        "dhp199:3",
+        "dhp199:4"
+      ],
+      "start": 22.726
+    },
+    {
+      "end": 39.901,
+      "segments": [
+        "dhp200:0",
+        "dhp200:1",
+        "dhp200:2",
+        "dhp200:3",
+        "dhp200:4"
+      ],
+      "start": 30.392
+    },
+    {
+      "end": 49.721,
+      "segments": [
+        "dhp201:0",
+        "dhp201:1",
+        "dhp201:2",
+        "dhp201:3",
+        "dhp201:4"
+      ],
+      "start": 39.901
+    },
+    {
+      "end": 59.635,
+      "segments": [
+        "dhp202:0",
+        "dhp202:1",
+        "dhp202:2",
+        "dhp202:3",
+        "dhp202:4"
+      ],
+      "start": 49.721
+    },
+    {
+      "end": 69.163,
+      "segments": [
+        "dhp203:0",
+        "dhp203:1",
+        "dhp203:2",
+        "dhp203:3",
+        "dhp203:4"
+      ],
+      "start": 59.635
+    },
+    {
+      "end": 78.451,
+      "segments": [
+        "dhp204:0",
+        "dhp204:1",
+        "dhp204:2",
+        "dhp204:3",
+        "dhp204:4"
+      ],
+      "start": 69.163
+    },
+    {
+      "end": 87.366,
+      "segments": [
+        "dhp205:0",
+        "dhp205:1",
+        "dhp205:2",
+        "dhp205:3",
+        "dhp205:4"
+      ],
+      "start": 78.451
+    },
+    {
+      "end": 95.996,
+      "segments": [
+        "dhp206:0",
+        "dhp206:1",
+        "dhp206:2",
+        "dhp206:3",
+        "dhp206:4"
+      ],
+      "start": 87.366
+    },
+    {
+      "end": 107.219,
+      "segments": [
+        "dhp207:1",
+        "dhp207:2",
+        "dhp207:3",
+        "dhp207:4",
+        "dhp207:5",
+        "dhp207:6"
+      ],
+      "start": 95.996
+    },
+    {
+      "end": 118.142,
+      "segments": [
+        "dhp208:1",
+        "dhp208:2",
+        "dhp208:3",
+        "dhp208:4",
+        "dhp208:5"
+      ],
+      "start": 107.219
+    },
+    {
+      "end": 120.32,
+      "segments": [
+        "dhp208:6"
+      ],
+      "start": 118.142
+    }
+  ],
+  "segments": [
+    {
+      "end": 1.286,
+      "english": "",
+      "id": "dhp197:0.1",
+      "pali": "Khuddakanikāya",
+      "start": 0.131
+    },
+    {
+      "end": 2.779,
+      "english": "",
+      "id": "dhp197:0.2",
+      "pali": "Dhammapada",
+      "start": 1.932
+    },
+    {
+      "end": 4.217,
+      "english": "The Chapter about Happiness",
+      "id": "dhp197:0.3",
+      "pali": "Sukhavagga",
+      "start": 3.347
+    },
+    {
+      "end": 6.826,
+      "english": "",
+      "id": "dhp197:0.4",
+      "pali": "Ñātikalahavūpasamanavatthu",
+      "start": 4.798
+    },
+    {
+      "end": 8.993,
+      "english": "Let us live truly happily, without hatred, amongst those who have hatred,",
+      "id": "dhp197:1",
+      "pali": "Susukhaṁ vata jīvāma,",
+      "start": 7.435
+    },
+    {
+      "end": 10.92,
+      "english": "",
+      "id": "dhp197:2",
+      "pali": "verinesu averino;",
+      "start": 9.422
+    },
+    {
+      "end": 13.001,
+      "english": "amongst humans who have hatred let us live without hatred.",
+      "id": "dhp197:3",
+      "pali": "Verinesu manussesu,",
+      "start": 11.441
+    },
+    {
+      "end": 14.732,
+      "english": "",
+      "id": "dhp197:4",
+      "pali": "viharāma averino.",
+      "start": 13.361
+    },
+    {
+      "end": 16.883,
+      "english": "Let us live truly happily, without sickness, amongst those who are sick,",
+      "id": "dhp198:1",
+      "pali": "Susukhaṁ vata jīvāma,",
+      "start": 15.342
+    },
+    {
+      "end": 18.766,
+      "english": "",
+      "id": "dhp198:2",
+      "pali": "āturesu anāturā;",
+      "start": 17.33
+    },
+    {
+      "end": 20.804,
+      "english": "amongst humans who have sickness let us live without sickness.",
+      "id": "dhp198:3",
+      "pali": "Āturesu manussesu,",
+      "start": 19.303
+    },
+    {
+      "end": 22.49,
+      "english": "",
+      "id": "dhp198:4",
+      "pali": "viharāma anāturā.",
+      "start": 21.133
+    },
+    {
+      "end": 24.488,
+      "english": "Let us live truly happily, without longing, amongst those who are longing,",
+      "id": "dhp199:1",
+      "pali": "Susukhaṁ vata jīvāma,",
+      "start": 22.961
+    },
+    {
+      "end": 26.445,
+      "english": "",
+      "id": "dhp199:2",
+      "pali": "ussukesu anussukā;",
+      "start": 24.943
+    },
+    {
+      "end": 28.431,
+      "english": "amongst humans who are longing let us live without longing.",
+      "id": "dhp199:3",
+      "pali": "Ussukesu manussesu,",
+      "start": 26.896
+    },
+    {
+      "end": 30.121,
+      "english": "",
+      "id": "dhp199:4",
+      "pali": "viharāma anussukā.",
+      "start": 28.75
+    },
+    {
+      "end": 31.492,
+      "english": "",
+      "id": "dhp200:0",
+      "pali": "Māravatthu",
+      "start": 30.663
+    },
+    {
+      "end": 33.568,
+      "english": "We live truly happily enough having no possessions ourselves,",
+      "id": "dhp200:1",
+      "pali": "Susukhaṁ vata jīvāma,",
+      "start": 32.038
+    },
+    {
+      "end": 35.808,
+      "english": "",
+      "id": "dhp200:2",
+      "pali": "yesaṁ no natthi kiñcanaṁ;",
+      "start": 34.008
+    },
+    {
+      "end": 37.74,
+      "english": "we will feed on joy like the gods of Streaming Light.",
+      "id": "dhp200:3",
+      "pali": "Pītibhakkhā bhavissāma,",
+      "start": 36.197
+    },
+    {
+      "end": 39.667,
+      "english": "",
+      "id": "dhp200:4",
+      "pali": "devā ābhassarā yathā.",
+      "start": 38.049
+    },
+    {
+      "end": 42.042,
+      "english": "",
+      "id": "dhp201:0",
+      "pali": "Kosalaraññoparājayavatthu",
+      "start": 40.136
+    },
+    {
+      "end": 44.006,
+      "english": "The victor generates hatred, the defeated one finds suffering,",
+      "id": "dhp201:1",
+      "pali": "Jayaṁ veraṁ pasavati,",
+      "start": 42.482
+    },
+    {
+      "end": 45.87,
+      "english": "",
+      "id": "dhp201:2",
+      "pali": "dukkhaṁ seti parājito;",
+      "start": 44.311
+    },
+    {
+      "end": 47.809,
+      "english": "the one at peace lives happily, having abandoned victory and defeat.",
+      "id": "dhp201:3",
+      "pali": "Upasanto sukhaṁ seti,",
+      "start": 46.255
+    },
+    {
+      "end": 49.513,
+      "english": "",
+      "id": "dhp201:4",
+      "pali": "hitvā jayaparājayaṁ.",
+      "start": 48.121
+    },
+    {
+      "end": 51.713,
+      "english": "",
+      "id": "dhp202:0",
+      "pali": "Aññatarakuladārikāvatthu",
+      "start": 49.928
+    },
+    {
+      "end": 53.748,
+      "english": "There is no fire like passion, there is no offence like hatred,",
+      "id": "dhp202:1",
+      "pali": "Natthi rāgasamo aggi,",
+      "start": 52.162
+    },
+    {
+      "end": 55.497,
+      "english": "",
+      "id": "dhp202:2",
+      "pali": "Natthi dosasamo kali;",
+      "start": 54.075
+    },
+    {
+      "end": 57.552,
+      "english": "there is no suffering like the components (of mind and body), no happiness other than peace.",
+      "id": "dhp202:3",
+      "pali": "Natthi khandhasamā dukkhā,",
+      "start": 55.881
+    },
+    {
+      "end": 59.425,
+      "english": "",
+      "id": "dhp202:4",
+      "pali": "Natthi santiparaṁ sukhaṁ.",
+      "start": 57.879
+    },
+    {
+      "end": 61.263,
+      "english": "",
+      "id": "dhp203:0",
+      "pali": "Ekaupāsakavatthu",
+      "start": 59.844
+    },
+    {
+      "end": 63.216,
+      "english": "Hunger is the supreme sickness, conditions are the supreme suffering,",
+      "id": "dhp203:1",
+      "pali": "Jighacchāparamā rogā,",
+      "start": 61.682
+    },
+    {
+      "end": 64.897,
+      "english": "",
+      "id": "dhp203:2",
+      "pali": "saṅkhāraparamā dukhā;",
+      "start": 63.494
+    },
+    {
+      "end": 67.067,
+      "english": "knowing this as it really is, (know) Nibbāna is the supreme good.",
+      "id": "dhp203:3",
+      "pali": "Etaṁ ñatvā yathābhūtaṁ,",
+      "start": 65.316
+    },
+    {
+      "end": 68.947,
+      "english": "",
+      "id": "dhp203:4",
+      "pali": "nibbānaṁ paramaṁ sukhaṁ.",
+      "start": 67.36
+    },
+    {
+      "end": 70.862,
+      "english": "",
+      "id": "dhp204:0",
+      "pali": "Pasenadikosalavatthu",
+      "start": 69.379
+    },
+    {
+      "end": 72.759,
+      "english": "Health is the supreme gain, content the supreme wealth,",
+      "id": "dhp204:1",
+      "pali": "Ārogyaparamā lābhā,",
+      "start": 71.313
+    },
+    {
+      "end": 74.51,
+      "english": "",
+      "id": "dhp204:2",
+      "pali": "Santuṭṭhiparamaṁ dhanaṁ;",
+      "start": 73.032
+    },
+    {
+      "end": 76.356,
+      "english": "confidence the supreme kin, Nibbāna the supreme good.",
+      "id": "dhp204:3",
+      "pali": "Vissāsaparamā ñāti,",
+      "start": 74.816
+    },
+    {
+      "end": 78.254,
+      "english": "",
+      "id": "dhp204:4",
+      "pali": "Nibbānaṁ paramaṁ sukhaṁ.",
+      "start": 76.662
+    },
+    {
+      "end": 79.889,
+      "english": "",
+      "id": "dhp205:0",
+      "pali": "Tissattheravatthu",
+      "start": 78.648
+    },
+    {
+      "end": 81.692,
+      "english": "Savouring the taste of solitude, and the taste of peace,",
+      "id": "dhp205:1",
+      "pali": "Pavivekarasaṁ pitvā,",
+      "start": 80.279
+    },
+    {
+      "end": 83.42,
+      "english": "",
+      "id": "dhp205:2",
+      "pali": "rasaṁ upasamassa ca;",
+      "start": 81.979
+    },
+    {
+      "end": 85.416,
+      "english": "he is fearless, faultless, savouring the joyful taste of Dhamma.",
+      "id": "dhp205:3",
+      "pali": "Niddaro hoti nippāpo,",
+      "start": 83.761
+    },
+    {
+      "end": 87.159,
+      "english": "",
+      "id": "dhp205:4",
+      "pali": "dhammapītirasaṁ pivaṁ.",
+      "start": 85.702
+    },
+    {
+      "end": 88.481,
+      "english": "",
+      "id": "dhp206:0",
+      "pali": "Sakkavatthu",
+      "start": 87.574
+    },
+    {
+      "end": 90.493,
+      "english": "Meeting with the noble is good, living together (with them) is always pleasant,",
+      "id": "dhp206:1",
+      "pali": "Sāhu dassanamariyānaṁ,",
+      "start": 88.847
+    },
+    {
+      "end": 92.353,
+      "english": "",
+      "id": "dhp206:2",
+      "pali": "sannivāso sadā sukho;",
+      "start": 90.757
+    },
+    {
+      "end": 94.045,
+      "english": "through not meeting foolish people one will constantly be happy.",
+      "id": "dhp206:3",
+      "pali": "Adassanena bālānaṁ,",
+      "start": 92.665
+    },
+    {
+      "end": 95.851,
+      "english": "",
+      "id": "dhp206:4",
+      "pali": "niccameva sukhī siyā.",
+      "start": 94.342
+    },
+    {
+      "end": 97.679,
+      "english": "For he who consorts with fools grieves for a long time,",
+      "id": "dhp207:1",
+      "pali": "Bālasaṅgatacārī hi,",
+      "start": 96.141
+    },
+    {
+      "end": 99.408,
+      "english": "",
+      "id": "dhp207:2",
+      "pali": "dīghamaddhāna socati;",
+      "start": 97.949
+    },
+    {
+      "end": 101.515,
+      "english": "dwelling with fools is always suffering as it is with enemies,",
+      "id": "dhp207:3",
+      "pali": "Dukkho bālehi saṁvāso,",
+      "start": 99.697
+    },
+    {
+      "end": 103.242,
+      "english": "",
+      "id": "dhp207:4",
+      "pali": "amitteneva sabbadā;",
+      "start": 101.842
+    },
+    {
+      "end": 105.171,
+      "english": "the wise one dwells happily as with an assembly of kin.",
+      "id": "dhp207:5",
+      "pali": "Dhīro ca sukhasaṁvāso,",
+      "start": 103.549
+    },
+    {
+      "end": 107.03,
+      "english": "",
+      "id": "dhp207:6",
+      "pali": "ñātīnaṁva samāgamo.",
+      "start": 105.461
+    },
+    {
+      "end": 108.116,
+      "english": "therefore,",
+      "id": "dhp208:1",
+      "pali": "Tasmā hi—",
+      "start": 107.408
+    },
+    {
+      "end": 110.617,
+      "english": "the firm, the wise and the learned,",
+      "id": "dhp208:2",
+      "pali": "Dhīrañca paññañca bahussutañca,",
+      "start": 108.401
+    },
+    {
+      "end": 112.993,
+      "english": "the virtuous, dutiful and noble –",
+      "id": "dhp208:3",
+      "pali": "Dhorayhasīlaṁ vatavantamariyaṁ;",
+      "start": 110.879
+    },
+    {
+      "end": 115.486,
+      "english": "* (accompany) such a true and intelligent person",
+      "id": "dhp208:4",
+      "pali": "Taṁ tādisaṁ sappurisaṁ sumedhaṁ,",
+      "start": 113.273
+    },
+    {
+      "end": 117.993,
+      "english": "as the moon accompanies the course of the stars.",
+      "id": "dhp208:5",
+      "pali": "Bhajetha nakkhattapathaṁva candimā.",
+      "start": 115.775
+    },
+    {
+      "end": 119.918,
+      "english": "The Chapter about Happiness, the Fifteenth",
+      "id": "dhp208:6",
+      "pali": "Sukhavaggo pannarasamo.",
+      "start": 118.29
+    }
+  ]
+}

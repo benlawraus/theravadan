@@ -1,0 +1,1003 @@
+{
+  "audio_duration": 219.231,
+  "screens": [
+    {
+      "end": 4.915,
+      "segments": [
+        "dhp1:0.1",
+        "dhp1:0.2",
+        "dhp1:0.3"
+      ],
+      "start": 0.0
+    },
+    {
+      "end": 19.744,
+      "segments": [
+        "dhp1:0.4",
+        "dhp1:1",
+        "dhp1:2",
+        "dhp1:3",
+        "dhp1:4",
+        "dhp1:5",
+        "dhp1:6"
+      ],
+      "start": 4.915
+    },
+    {
+      "end": 33.153,
+      "segments": [
+        "dhp2:0",
+        "dhp2:1",
+        "dhp2:2",
+        "dhp2:3",
+        "dhp2:4",
+        "dhp2:5",
+        "dhp2:6"
+      ],
+      "start": 19.744
+    },
+    {
+      "end": 42.906,
+      "segments": [
+        "dhp3:0",
+        "dhp3:1",
+        "dhp3:2",
+        "dhp3:3",
+        "dhp3:4"
+      ],
+      "start": 33.153
+    },
+    {
+      "end": 50.547,
+      "segments": [
+        "dhp4:1",
+        "dhp4:2",
+        "dhp4:3",
+        "dhp4:4"
+      ],
+      "start": 42.906
+    },
+    {
+      "end": 59.874,
+      "segments": [
+        "dhp5:0",
+        "dhp5:1",
+        "dhp5:2",
+        "dhp5:3",
+        "dhp5:4"
+      ],
+      "start": 50.547
+    },
+    {
+      "end": 68.99,
+      "segments": [
+        "dhp6:0",
+        "dhp6:1",
+        "dhp6:2",
+        "dhp6:3",
+        "dhp6:4"
+      ],
+      "start": 59.874
+    },
+    {
+      "end": 82.715,
+      "segments": [
+        "dhp7:0",
+        "dhp7:1",
+        "dhp7:2",
+        "dhp7:3",
+        "dhp7:4",
+        "dhp7:5",
+        "dhp7:6"
+      ],
+      "start": 68.99
+    },
+    {
+      "end": 94.526,
+      "segments": [
+        "dhp8:1",
+        "dhp8:2",
+        "dhp8:3",
+        "dhp8:4",
+        "dhp8:5",
+        "dhp8:6"
+      ],
+      "start": 82.715
+    },
+    {
+      "end": 103.672,
+      "segments": [
+        "dhp9:0",
+        "dhp9:1",
+        "dhp9:2",
+        "dhp9:3",
+        "dhp9:4"
+      ],
+      "start": 94.526
+    },
+    {
+      "end": 110.974,
+      "segments": [
+        "dhp10:1",
+        "dhp10:2",
+        "dhp10:3",
+        "dhp10:4"
+      ],
+      "start": 103.672
+    },
+    {
+      "end": 122.123,
+      "segments": [
+        "dhp11:0",
+        "dhp11:1",
+        "dhp11:2",
+        "dhp11:3",
+        "dhp11:4"
+      ],
+      "start": 110.974
+    },
+    {
+      "end": 130.362,
+      "segments": [
+        "dhp12:1",
+        "dhp12:2",
+        "dhp12:3",
+        "dhp12:4"
+      ],
+      "start": 122.123
+    },
+    {
+      "end": 140.233,
+      "segments": [
+        "dhp13:0",
+        "dhp13:1",
+        "dhp13:2",
+        "dhp13:3",
+        "dhp13:4"
+      ],
+      "start": 130.362
+    },
+    {
+      "end": 148.257,
+      "segments": [
+        "dhp14:1",
+        "dhp14:2",
+        "dhp14:3",
+        "dhp14:4"
+      ],
+      "start": 140.233
+    },
+    {
+      "end": 159.458,
+      "segments": [
+        "dhp15:0",
+        "dhp15:1",
+        "dhp15:2",
+        "dhp15:3",
+        "dhp15:4"
+      ],
+      "start": 148.257
+    },
+    {
+      "end": 170.5,
+      "segments": [
+        "dhp16:0",
+        "dhp16:1",
+        "dhp16:2",
+        "dhp16:3",
+        "dhp16:4"
+      ],
+      "start": 159.458
+    },
+    {
+      "end": 181.142,
+      "segments": [
+        "dhp17:0",
+        "dhp17:1",
+        "dhp17:2",
+        "dhp17:3",
+        "dhp17:4"
+      ],
+      "start": 170.5
+    },
+    {
+      "end": 191.589,
+      "segments": [
+        "dhp18:0",
+        "dhp18:1",
+        "dhp18:2",
+        "dhp18:3",
+        "dhp18:4"
+      ],
+      "start": 181.142
+    },
+    {
+      "end": 203.28,
+      "segments": [
+        "dhp19:0",
+        "dhp19:1",
+        "dhp19:2",
+        "dhp19:3",
+        "dhp19:4"
+      ],
+      "start": 191.589
+    },
+    {
+      "end": 217.46,
+      "segments": [
+        "dhp20:1",
+        "dhp20:2",
+        "dhp20:3",
+        "dhp20:4",
+        "dhp20:5",
+        "dhp20:6"
+      ],
+      "start": 203.28
+    },
+    {
+      "end": 219.231,
+      "segments": [
+        "dhp20:7"
+      ],
+      "start": 217.46
+    }
+  ],
+  "segments": [
+    {
+      "end": 1.146,
+      "english": "",
+      "id": "dhp1:0.1",
+      "pali": "Khuddakanikāya",
+      "start": 0.0
+    },
+    {
+      "end": 2.701,
+      "english": "",
+      "id": "dhp1:0.2",
+      "pali": "Dhammapada",
+      "start": 1.946
+    },
+    {
+      "end": 4.477,
+      "english": "The Chapter about the Pairs",
+      "id": "dhp1:0.3",
+      "pali": "Yamakavagga",
+      "start": 3.55
+    },
+    {
+      "end": 7.016,
+      "english": "",
+      "id": "dhp1:0.4",
+      "pali": "Cakkhupālattheravatthu",
+      "start": 5.352
+    },
+    {
+      "end": 9.625,
+      "english": "Mind precedes thoughts, mind is their chief, (their quality is) made by mind,",
+      "id": "dhp1:1",
+      "pali": "Manopubbaṅgamā dhammā,",
+      "start": 7.996
+    },
+    {
+      "end": 11.439,
+      "english": "",
+      "id": "dhp1:2",
+      "pali": "manoseṭṭhā manomayā;",
+      "start": 9.923
+    },
+    {
+      "end": 13.539,
+      "english": "if with a base mind one speaks or acts,",
+      "id": "dhp1:3",
+      "pali": "Manasā ce paduṭṭhena,",
+      "start": 11.931
+    },
+    {
+      "end": 15.382,
+      "english": "",
+      "id": "dhp1:4",
+      "pali": "bhāsati vā karoti vā;",
+      "start": 13.875
+    },
+    {
+      "end": 17.53,
+      "english": "through that suffering follows him like a wheel (follows) the ox’s foot.",
+      "id": "dhp1:5",
+      "pali": "Tato naṁ dukkhamanveti,",
+      "start": 15.959
+    },
+    {
+      "end": 19.329,
+      "english": "",
+      "id": "dhp1:6",
+      "pali": "cakkaṁva vahato padaṁ.",
+      "start": 17.879
+    },
+    {
+      "end": 21.548,
+      "english": "",
+      "id": "dhp2:0",
+      "pali": "Maṭṭhakuṇḍalīvatthu",
+      "start": 20.158
+    },
+    {
+      "end": 23.791,
+      "english": "Mind precedes thoughts, mind is their chief, (their quality is) made by mind,",
+      "id": "dhp2:1",
+      "pali": "Manopubbaṅgamā dhammā,",
+      "start": 22.202
+    },
+    {
+      "end": 25.536,
+      "english": "",
+      "id": "dhp2:2",
+      "pali": "manoseṭṭhā manomayā;",
+      "start": 24.061
+    },
+    {
+      "end": 27.415,
+      "english": "if with pure mind one speaks or acts,",
+      "id": "dhp2:3",
+      "pali": "Manasā ce pasannena,",
+      "start": 26.011
+    },
+    {
+      "end": 29.148,
+      "english": "",
+      "id": "dhp2:4",
+      "pali": "bhāsati vā karoti vā;",
+      "start": 27.696
+    },
+    {
+      "end": 31.124,
+      "english": "through that happiness follows him like a shadow which does not depart.",
+      "id": "dhp2:5",
+      "pali": "Tato naṁ sukhamanveti,",
+      "start": 29.684
+    },
+    {
+      "end": 32.797,
+      "english": "",
+      "id": "dhp2:6",
+      "pali": "chāyāva anapāyinī.",
+      "start": 31.414
+    },
+    {
+      "end": 34.725,
+      "english": "",
+      "id": "dhp3:0",
+      "pali": "Tissattheravatthu",
+      "start": 33.51
+    },
+    {
+      "end": 36.902,
+      "english": "“He abused me, he struck at me, he overcame me, he robbed me,”",
+      "id": "dhp3:1",
+      "pali": "Akkocchi maṁ avadhi maṁ,",
+      "start": 35.291
+    },
+    {
+      "end": 38.553,
+      "english": "",
+      "id": "dhp3:2",
+      "pali": "ajini maṁ ahāsi me;",
+      "start": 37.232
+    },
+    {
+      "end": 40.573,
+      "english": "those who bear ill-will towards this their hatred is never appeased.",
+      "id": "dhp3:3",
+      "pali": "Ye ca taṁ upanayhanti,",
+      "start": 38.999
+    },
+    {
+      "end": 42.603,
+      "english": "",
+      "id": "dhp3:4",
+      "pali": "veraṁ tesaṁ na sammati.",
+      "start": 40.873
+    },
+    {
+      "end": 44.746,
+      "english": "“He abused me, he struck at me, he overcame me, he robbed me,”",
+      "id": "dhp4:1",
+      "pali": "Akkocchi maṁ avadhi maṁ,",
+      "start": 43.209
+    },
+    {
+      "end": 46.335,
+      "english": "",
+      "id": "dhp4:2",
+      "pali": "ajini maṁ ahāsi me;",
+      "start": 45.043
+    },
+    {
+      "end": 48.388,
+      "english": "those who do not bear ill-will towards this their hatred is appeased.",
+      "id": "dhp4:3",
+      "pali": "Ye ca taṁ nupanayhanti,",
+      "start": 46.793
+    },
+    {
+      "end": 50.238,
+      "english": "",
+      "id": "dhp4:4",
+      "pali": "veraṁ tesūpasammati.",
+      "start": 48.694
+    },
+    {
+      "end": 52.12,
+      "english": "",
+      "id": "dhp5:0",
+      "pali": "Kāḷayakkhinīvatthu",
+      "start": 50.856
+    },
+    {
+      "end": 54.142,
+      "english": "For not by hatred do hatreds cease at any time in this place,",
+      "id": "dhp5:1",
+      "pali": "Na hi verena verāni,",
+      "start": 52.658
+    },
+    {
+      "end": 55.969,
+      "english": "",
+      "id": "dhp5:2",
+      "pali": "sammantīdha kudācanaṁ;",
+      "start": 54.395
+    },
+    {
+      "end": 57.827,
+      "english": "they only cease with non-hatred, this truth is (surely) eternal.",
+      "id": "dhp5:3",
+      "pali": "Averena ca sammanti,",
+      "start": 56.429
+    },
+    {
+      "end": 59.618,
+      "english": "",
+      "id": "dhp5:4",
+      "pali": "esa dhammo sanantano.",
+      "start": 58.166
+    },
+    {
+      "end": 61.203,
+      "english": "",
+      "id": "dhp6:0",
+      "pali": "Kosambakavatthu",
+      "start": 60.13
+    },
+    {
+      "end": 63.19,
+      "english": "The others do not understand that we should restrain ourselves here,",
+      "id": "dhp6:1",
+      "pali": "Pare ca na vijānanti,",
+      "start": 61.797
+    },
+    {
+      "end": 64.883,
+      "english": "",
+      "id": "dhp6:2",
+      "pali": "mayamettha yamāmase;",
+      "start": 63.462
+    },
+    {
+      "end": 66.89,
+      "english": "but (for) those here who do understand, through that, (their) dissensions do cease.",
+      "id": "dhp6:3",
+      "pali": "Ye ca tattha vijānanti,",
+      "start": 65.315
+    },
+    {
+      "end": 68.746,
+      "english": "",
+      "id": "dhp6:4",
+      "pali": "tato sammanti medhagā.",
+      "start": 67.193
+    },
+    {
+      "end": 70.771,
+      "english": "",
+      "id": "dhp7:0",
+      "pali": "Mahākāḷattheravatthu",
+      "start": 69.234
+    },
+    {
+      "end": 73.035,
+      "english": "Living contemplating what is pleasant, uncontrolled in sense faculties,",
+      "id": "dhp7:1",
+      "pali": "Subhānupassiṁ viharantaṁ,",
+      "start": 71.235
+    },
+    {
+      "end": 74.789,
+      "english": "",
+      "id": "dhp7:2",
+      "pali": "indriyesu asaṁvutaṁ;",
+      "start": 73.304
+    },
+    {
+      "end": 76.873,
+      "english": "not knowing the limit in food, indolent, low in energy –",
+      "id": "dhp7:3",
+      "pali": "Bhojanamhi cāmattaññuṁ,",
+      "start": 75.275
+    },
+    {
+      "end": 78.623,
+      "english": "",
+      "id": "dhp7:4",
+      "pali": "kusītaṁ hīnavīriyaṁ;",
+      "start": 77.207
+    },
+    {
+      "end": 80.462,
+      "english": "Māra surely overthrows that one, like wind (overthrows) a weak tree.",
+      "id": "dhp7:5",
+      "pali": "Taṁ ve pasahati māro,",
+      "start": 79.112
+    },
+    {
+      "end": 82.495,
+      "english": "",
+      "id": "dhp7:6",
+      "pali": "vāto rukkhaṁva dubbalaṁ.",
+      "start": 80.722
+    },
+    {
+      "end": 84.689,
+      "english": "Living contemplating the unpleasant, well-controlled in sense faculties,",
+      "id": "dhp8:1",
+      "pali": "Asubhānupassiṁ viharantaṁ,",
+      "start": 82.934
+    },
+    {
+      "end": 86.501,
+      "english": "",
+      "id": "dhp8:2",
+      "pali": "Indriyesu susaṁvutaṁ;",
+      "start": 84.996
+    },
+    {
+      "end": 88.461,
+      "english": "and knowing the limit in food, faithful, with energy aroused –",
+      "id": "dhp8:3",
+      "pali": "Bhojanamhi ca mattaññuṁ,",
+      "start": 86.916
+    },
+    {
+      "end": 90.334,
+      "english": "",
+      "id": "dhp8:4",
+      "pali": "Saddhaṁ āraddhavīriyaṁ;",
+      "start": 88.727
+    },
+    {
+      "end": 92.347,
+      "english": "Māra does not overthrow that one, just as wind does not (overthrow) a mountain made of rock.",
+      "id": "dhp8:5",
+      "pali": "Taṁ ve nappasahati māro,",
+      "start": 90.794
+    },
+    {
+      "end": 94.303,
+      "english": "",
+      "id": "dhp8:6",
+      "pali": "Vāto selaṁva pabbataṁ.",
+      "start": 92.605
+    },
+    {
+      "end": 95.898,
+      "english": "",
+      "id": "dhp9:0",
+      "pali": "Devadattavatthu",
+      "start": 94.749
+    },
+    {
+      "end": 97.884,
+      "english": "The one who, while still impure, would wear the renunciant’s robe,",
+      "id": "dhp9:1",
+      "pali": "Anikkasāvo kāsāvaṁ,",
+      "start": 96.357
+    },
+    {
+      "end": 99.735,
+      "english": "",
+      "id": "dhp9:2",
+      "pali": "yo vatthaṁ paridahissati;",
+      "start": 98.116
+    },
+    {
+      "end": 101.631,
+      "english": "unendowed with restraint and truth, is not worthy of the renunciant’s robe.",
+      "id": "dhp9:3",
+      "pali": "Apeto damasaccena,",
+      "start": 100.203
+    },
+    {
+      "end": 103.468,
+      "english": "",
+      "id": "dhp9:4",
+      "pali": "na so kāsāvamarahati.",
+      "start": 101.877
+    },
+    {
+      "end": 105.372,
+      "english": "The one who, steady in virtue, throws out (any) impurity,",
+      "id": "dhp10:1",
+      "pali": "Yo ca vantakasāvassa,",
+      "start": 103.876
+    },
+    {
+      "end": 107.022,
+      "english": "",
+      "id": "dhp10:2",
+      "pali": "sīlesu susamāhito;",
+      "start": 105.537
+    },
+    {
+      "end": 108.839,
+      "english": "endowed with restraint and truth, is indeed worthy of the renunciant’s robe.",
+      "id": "dhp10:3",
+      "pali": "Upeto damasaccena,",
+      "start": 107.455
+    },
+    {
+      "end": 110.695,
+      "english": "",
+      "id": "dhp10:4",
+      "pali": "sa ve kāsāvamarahati.",
+      "start": 109.061
+    },
+    {
+      "end": 113.045,
+      "english": "",
+      "id": "dhp11:0",
+      "pali": "Sāriputtattheravatthu",
+      "start": 111.252
+    },
+    {
+      "end": 115.425,
+      "english": "Finding the essential in the unessential, and seeing the unessential in the essential,",
+      "id": "dhp11:1",
+      "pali": "Asāre sāramatino,",
+      "start": 114.056
+    },
+    {
+      "end": 117.457,
+      "english": "",
+      "id": "dhp11:2",
+      "pali": "sāre cāsāradassino;",
+      "start": 115.816
+    },
+    {
+      "end": 119.815,
+      "english": "they do not understand what is the essential, and resort to wrong intention.",
+      "id": "dhp11:3",
+      "pali": "Te sāraṁ nādhigacchanti,",
+      "start": 118.167
+    },
+    {
+      "end": 121.728,
+      "english": "",
+      "id": "dhp11:4",
+      "pali": "micchāsaṅkappagocarā.",
+      "start": 120.174
+    },
+    {
+      "end": 124.236,
+      "english": "Knowing the essential in what is essential, and the,",
+      "id": "dhp12:1",
+      "pali": "Sārañca sārato ñatvā,",
+      "start": 122.518
+    },
+    {
+      "end": 125.959,
+      "english": "",
+      "id": "dhp12:2",
+      "pali": "asārañca asārato;",
+      "start": 124.619
+    },
+    {
+      "end": 128.188,
+      "english": "they understand what is essential, and resort to right intention.",
+      "id": "dhp12:3",
+      "pali": "Te sāraṁ adhigacchanti,",
+      "start": 126.633
+    },
+    {
+      "end": 129.992,
+      "english": "",
+      "id": "dhp12:4",
+      "pali": "sammāsaṅkappagocarā.",
+      "start": 128.46
+    },
+    {
+      "end": 132.015,
+      "english": "",
+      "id": "dhp13:0",
+      "pali": "Nandattheravatthu",
+      "start": 130.732
+    },
+    {
+      "end": 134.384,
+      "english": "Just as the rain penetrates a house with thatching that is poor,",
+      "id": "dhp13:1",
+      "pali": "Yathā agāraṁ ducchannaṁ,",
+      "start": 132.646
+    },
+    {
+      "end": 136.162,
+      "english": "",
+      "id": "dhp13:2",
+      "pali": "vuṭṭhī samativijjhati;",
+      "start": 134.712
+    },
+    {
+      "end": 138.313,
+      "english": "so passion penetrates a mind that is undeveloped.",
+      "id": "dhp13:3",
+      "pali": "Evaṁ abhāvitaṁ cittaṁ,",
+      "start": 136.756
+    },
+    {
+      "end": 139.929,
+      "english": "",
+      "id": "dhp13:4",
+      "pali": "rāgo samativijjhati.",
+      "start": 138.565
+    },
+    {
+      "end": 142.186,
+      "english": "Just as rain does not penetrate a house with thatching that is good,",
+      "id": "dhp14:1",
+      "pali": "Yathā agāraṁ suchannaṁ,",
+      "start": 140.537
+    },
+    {
+      "end": 144.054,
+      "english": "",
+      "id": "dhp14:2",
+      "pali": "vuṭṭhī na samativijjhati;",
+      "start": 142.436
+    },
+    {
+      "end": 146.121,
+      "english": "so passion cannot penetrate a mind that is well-developed.",
+      "id": "dhp14:3",
+      "pali": "Evaṁ subhāvitaṁ cittaṁ,",
+      "start": 144.576
+    },
+    {
+      "end": 147.958,
+      "english": "",
+      "id": "dhp14:4",
+      "pali": "rāgo na samativijjhati.",
+      "start": 146.368
+    },
+    {
+      "end": 149.954,
+      "english": "",
+      "id": "dhp15:0",
+      "pali": "Cundasūkarikavatthu",
+      "start": 148.556
+    },
+    {
+      "end": 152.421,
+      "english": "Here he laments, after death he laments,",
+      "id": "dhp15:1",
+      "pali": "Idha socati pecca socati,",
+      "start": 150.502
+    },
+    {
+      "end": 154.603,
+      "english": "the wicked one laments in both places,",
+      "id": "dhp15:2",
+      "pali": "Pāpakārī ubhayattha socati;",
+      "start": 152.778
+    },
+    {
+      "end": 157.007,
+      "english": "he laments, he suffers vexation,",
+      "id": "dhp15:3",
+      "pali": "So socati so vihaññati,",
+      "start": 155.148
+    },
+    {
+      "end": 159.195,
+      "english": "seeing the defilement of his own deeds.",
+      "id": "dhp15:4",
+      "pali": "Disvā kammakiliṭṭhamattano.",
+      "start": 157.305
+    },
+    {
+      "end": 161.313,
+      "english": "",
+      "id": "dhp16:0",
+      "pali": "Dhammikaupāsakavatthu",
+      "start": 159.721
+    },
+    {
+      "end": 163.683,
+      "english": "Here he rejoices, after death he rejoices,",
+      "id": "dhp16:1",
+      "pali": "Idha modati pecca modati,",
+      "start": 161.827
+    },
+    {
+      "end": 165.784,
+      "english": "the meritorious one rejoices in both places,",
+      "id": "dhp16:2",
+      "pali": "Katapuñño ubhayattha modati;",
+      "start": 164.032
+    },
+    {
+      "end": 168.039,
+      "english": "he rejoices, he greatly rejoices,",
+      "id": "dhp16:3",
+      "pali": "So modati so pamodati,",
+      "start": 166.218
+    },
+    {
+      "end": 170.244,
+      "english": "seeing the purity of his own deeds.",
+      "id": "dhp16:4",
+      "pali": "Disvā kammavisuddhimattano.",
+      "start": 168.324
+    },
+    {
+      "end": 171.932,
+      "english": "",
+      "id": "dhp17:0",
+      "pali": "Devadattavatthu",
+      "start": 170.757
+    },
+    {
+      "end": 174.275,
+      "english": "Here he suffers, after death he suffers,",
+      "id": "dhp17:1",
+      "pali": "Idha tappati pecca tappati,",
+      "start": 172.388
+    },
+    {
+      "end": 176.399,
+      "english": "the wicked one suffers in both places,",
+      "id": "dhp17:2",
+      "pali": "Pāpakārī ubhayattha tappati;",
+      "start": 174.621
+    },
+    {
+      "end": 178.626,
+      "english": "he suffers, thinking: “I have done wickedness,”",
+      "id": "dhp17:3",
+      "pali": "“Pāpaṁ me katan”ti tappati,",
+      "start": 176.961
+    },
+    {
+      "end": 180.931,
+      "english": "gone to a bad fate, he suffers much more.",
+      "id": "dhp17:4",
+      "pali": "Bhiyyo tappati duggatiṁ gato.",
+      "start": 178.911
+    },
+    {
+      "end": 182.56,
+      "english": "",
+      "id": "dhp18:0",
+      "pali": "Sumanadevīvatthu",
+      "start": 181.352
+    },
+    {
+      "end": 184.883,
+      "english": "Here she is happy, after death she is happy,",
+      "id": "dhp18:1",
+      "pali": "Idha nandati pecca nandati,",
+      "start": 183.016
+    },
+    {
+      "end": 187.004,
+      "english": "the righteous one is happy in both places,",
+      "id": "dhp18:2",
+      "pali": "Katapuñño ubhayattha nandati;",
+      "start": 185.231
+    },
+    {
+      "end": 189.167,
+      "english": "she is happy, thinking: “I have done merit,”",
+      "id": "dhp18:3",
+      "pali": "“Puññaṁ me katan”ti nandati,",
+      "start": 187.523
+    },
+    {
+      "end": 191.385,
+      "english": "gone to a good fate, she is happy much more.",
+      "id": "dhp18:4",
+      "pali": "Bhiyyo nandati suggatiṁ gato.",
+      "start": 189.421
+    },
+    {
+      "end": 193.562,
+      "english": "",
+      "id": "dhp19:0",
+      "pali": "Dvesahāyakabhikkhuvatthu",
+      "start": 191.794
+    },
+    {
+      "end": 195.988,
+      "english": "Even though reciting abundant scriptures,",
+      "id": "dhp19:1",
+      "pali": "Bahumpi ce saṁhita bhāsamāno,",
+      "start": 193.944
+    },
+    {
+      "end": 198.434,
+      "english": "the heedless fellow, who does not do (what they say),",
+      "id": "dhp19:2",
+      "pali": "Na takkaro hoti naro pamatto;",
+      "start": 196.331
+    },
+    {
+      "end": 200.936,
+      "english": "like a cowboy counting other’s cattle,",
+      "id": "dhp19:3",
+      "pali": "Gopova gāvo gaṇayaṁ paresaṁ,",
+      "start": 198.866
+    },
+    {
+      "end": 203.087,
+      "english": "does not partake of the ascetic life.",
+      "id": "dhp19:4",
+      "pali": "Na bhāgavā sāmaññassa hoti.",
+      "start": 201.199
+    },
+    {
+      "end": 205.468,
+      "english": "Even though reciting but few scriptures,",
+      "id": "dhp20:1",
+      "pali": "Appampi ce saṁhita bhāsamāno,",
+      "start": 203.473
+    },
+    {
+      "end": 207.746,
+      "english": "but living righteously in accordance with Dhamma,",
+      "id": "dhp20:2",
+      "pali": "Dhammassa hoti anudhammacārī;",
+      "start": 205.739
+    },
+    {
+      "end": 210.285,
+      "english": "abandoning greed, hate and delusion,",
+      "id": "dhp20:3",
+      "pali": "Rāgañca dosañca pahāya mohaṁ,",
+      "start": 208.052
+    },
+    {
+      "end": 212.657,
+      "english": "understanding aright, with mind well-released,",
+      "id": "dhp20:4",
+      "pali": "Sammappajāno suvimuttacitto;",
+      "start": 210.571
+    },
+    {
+      "end": 215.154,
+      "english": "that one, unattached here and hereafter,",
+      "id": "dhp20:5",
+      "pali": "Anupādiyāno idha vā huraṁ vā,",
+      "start": 212.978
+    },
+    {
+      "end": 217.318,
+      "english": "(surely) partakes of the ascetic life.",
+      "id": "dhp20:6",
+      "pali": "Sa bhāgavā sāmaññassa hoti.",
+      "start": 215.406
+    },
+    {
+      "end": 218.997,
+      "english": "Reverence to him, the Fortunate One, the Worthy One, the Perfect Sambuddha",
+      "id": "dhp20:7",
+      "pali": "Yamakavaggo paṭhamo.",
+      "start": 217.601
+    }
+  ]
+}

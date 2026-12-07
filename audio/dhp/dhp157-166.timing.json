@@ -1,0 +1,543 @@
+{
+  "audio_duration": 111.36,
+  "screens": [
+    {
+      "end": 4.637,
+      "segments": [
+        "dhp157:0.1",
+        "dhp157:0.2",
+        "dhp157:0.3"
+      ],
+      "start": 0.0
+    },
+    {
+      "end": 15.286,
+      "segments": [
+        "dhp157:0.4",
+        "dhp157:1",
+        "dhp157:2",
+        "dhp157:3",
+        "dhp157:4"
+      ],
+      "start": 4.637
+    },
+    {
+      "end": 25.422,
+      "segments": [
+        "dhp158:0",
+        "dhp158:1",
+        "dhp158:2",
+        "dhp158:3",
+        "dhp158:4"
+      ],
+      "start": 15.286
+    },
+    {
+      "end": 35.507,
+      "segments": [
+        "dhp159:0",
+        "dhp159:1",
+        "dhp159:2",
+        "dhp159:3",
+        "dhp159:4"
+      ],
+      "start": 25.422
+    },
+    {
+      "end": 45.75,
+      "segments": [
+        "dhp160:0",
+        "dhp160:1",
+        "dhp160:2",
+        "dhp160:3",
+        "dhp160:4"
+      ],
+      "start": 35.507
+    },
+    {
+      "end": 55.608,
+      "segments": [
+        "dhp161:0",
+        "dhp161:1",
+        "dhp161:2",
+        "dhp161:3",
+        "dhp161:4"
+      ],
+      "start": 45.75
+    },
+    {
+      "end": 65.141,
+      "segments": [
+        "dhp162:0",
+        "dhp162:1",
+        "dhp162:2",
+        "dhp162:3",
+        "dhp162:4"
+      ],
+      "start": 55.608
+    },
+    {
+      "end": 74.707,
+      "segments": [
+        "dhp163:0",
+        "dhp163:1",
+        "dhp163:2",
+        "dhp163:3",
+        "dhp163:4"
+      ],
+      "start": 65.141
+    },
+    {
+      "end": 87.123,
+      "segments": [
+        "dhp164:0",
+        "dhp164:1",
+        "dhp164:2",
+        "dhp164:3",
+        "dhp164:4",
+        "dhp164:5",
+        "dhp164:6"
+      ],
+      "start": 74.707
+    },
+    {
+      "end": 100.427,
+      "segments": [
+        "dhp165:0",
+        "dhp165:1",
+        "dhp165:2",
+        "dhp165:3",
+        "dhp165:4",
+        "dhp165:5",
+        "dhp165:6"
+      ],
+      "start": 87.123
+    },
+    {
+      "end": 109.266,
+      "segments": [
+        "dhp166:0",
+        "dhp166:1",
+        "dhp166:2",
+        "dhp166:3",
+        "dhp166:4"
+      ],
+      "start": 100.427
+    },
+    {
+      "end": 111.36,
+      "segments": [
+        "dhp166:5"
+      ],
+      "start": 109.266
+    }
+  ],
+  "segments": [
+    {
+      "end": 1.266,
+      "english": "",
+      "id": "dhp157:0.1",
+      "pali": "Khuddakanikāya",
+      "start": 0.0
+    },
+    {
+      "end": 2.713,
+      "english": "",
+      "id": "dhp157:0.2",
+      "pali": "Dhammapada",
+      "start": 1.842
+    },
+    {
+      "end": 4.291,
+      "english": "The Chapter about the Self",
+      "id": "dhp157:0.3",
+      "pali": "Attavagga",
+      "start": 3.43
+    },
+    {
+      "end": 6.577,
+      "english": "",
+      "id": "dhp157:0.4",
+      "pali": "Bodhirājakumāravatthu",
+      "start": 4.983
+    },
+    {
+      "end": 9.261,
+      "english": "If one regards oneself as dear one should guard oneself right well,",
+      "id": "dhp157:1",
+      "pali": "Attānañce piyaṁ jaññā,",
+      "start": 7.468
+    },
+    {
+      "end": 11.104,
+      "english": "",
+      "id": "dhp157:2",
+      "pali": "rakkheyya naṁ surakkhitaṁ;",
+      "start": 9.631
+    },
+    {
+      "end": 13.208,
+      "english": "during one of the three watches (of the night) the wise one should stay alert.",
+      "id": "dhp157:3",
+      "pali": "Tiṇṇaṁ aññataraṁ yāmaṁ,",
+      "start": 11.638
+    },
+    {
+      "end": 14.818,
+      "english": "",
+      "id": "dhp157:4",
+      "pali": "paṭijaggeyya paṇḍito.",
+      "start": 13.54
+    },
+    {
+      "end": 17.825,
+      "english": "",
+      "id": "dhp158:0",
+      "pali": "Upanandasakyaputtattheravatthu",
+      "start": 15.753
+    },
+    {
+      "end": 19.952,
+      "english": "First one should establish oneself in what is suitable,",
+      "id": "dhp158:1",
+      "pali": "Attānameva paṭhamaṁ,",
+      "start": 18.601
+    },
+    {
+      "end": 21.503,
+      "english": "",
+      "id": "dhp158:2",
+      "pali": "patirūpe nivesaye;",
+      "start": 20.257
+    },
+    {
+      "end": 23.373,
+      "english": "then one can advise another, the wise one should not have (any) defilement.",
+      "id": "dhp158:3",
+      "pali": "Athaññamanusāseyya,",
+      "start": 22.012
+    },
+    {
+      "end": 24.982,
+      "english": "",
+      "id": "dhp158:4",
+      "pali": "na kilisseyya paṇḍito.",
+      "start": 23.64
+    },
+    {
+      "end": 27.58,
+      "english": "",
+      "id": "dhp159:0",
+      "pali": "Padhānikatissattheravatthu",
+      "start": 25.862
+    },
+    {
+      "end": 30.036,
+      "english": "He should do himself as he would advise another (to do),",
+      "id": "dhp159:1",
+      "pali": "Attānañce tathā kayirā,",
+      "start": 28.352
+    },
+    {
+      "end": 31.581,
+      "english": "",
+      "id": "dhp159:2",
+      "pali": "yathāññamanusāsati;",
+      "start": 30.327
+    },
+    {
+      "end": 33.423,
+      "english": "being well-trained, he could surely train (another), for it is said the self is difficult to train.",
+      "id": "dhp159:3",
+      "pali": "Sudanto vata dametha,",
+      "start": 32.031
+    },
+    {
+      "end": 35.076,
+      "english": "",
+      "id": "dhp159:4",
+      "pali": "attā hi kira duddamo.",
+      "start": 33.725
+    },
+    {
+      "end": 37.996,
+      "english": "",
+      "id": "dhp160:0",
+      "pali": "Kumārakassapamātuttherivatthu",
+      "start": 35.938
+    },
+    {
+      "end": 40.271,
+      "english": "For the self is the friend of self, for what other friend would there be?",
+      "id": "dhp160:1",
+      "pali": "Attā hi attano nātho,",
+      "start": 38.666
+    },
+    {
+      "end": 42.006,
+      "english": "",
+      "id": "dhp160:2",
+      "pali": "ko hi nātho paro siyā;",
+      "start": 40.628
+    },
+    {
+      "end": 43.788,
+      "english": "When the self is well-trained, one finds a friend that is hard to find.",
+      "id": "dhp160:3",
+      "pali": "Attanā hi sudantena,",
+      "start": 42.453
+    },
+    {
+      "end": 45.394,
+      "english": "",
+      "id": "dhp160:4",
+      "pali": "nāthaṁ labhati dullabhaṁ.",
+      "start": 44.047
+    },
+    {
+      "end": 47.755,
+      "english": "",
+      "id": "dhp161:0",
+      "pali": "Mahākālaupāsakavatthu",
+      "start": 46.106
+    },
+    {
+      "end": 49.962,
+      "english": "That wickedness done by oneself, born in oneself, arising in oneself,",
+      "id": "dhp161:1",
+      "pali": "Attanā hi kataṁ pāpaṁ,",
+      "start": 48.434
+    },
+    {
+      "end": 51.741,
+      "english": "",
+      "id": "dhp161:2",
+      "pali": "Attajaṁ attasambhavaṁ;",
+      "start": 50.27
+    },
+    {
+      "end": 53.476,
+      "english": "crushes the one who is stupid, as a diamond (crushes) a rock-jewel.",
+      "id": "dhp161:3",
+      "pali": "Abhimatthati dummedhaṁ,",
+      "start": 52.169
+    },
+    {
+      "end": 55.271,
+      "english": "",
+      "id": "dhp161:4",
+      "pali": "Vajiraṁvasmamayaṁ maṇiṁ.",
+      "start": 53.739
+    },
+    {
+      "end": 57.053,
+      "english": "",
+      "id": "dhp162:0",
+      "pali": "Devadattavatthu",
+      "start": 55.945
+    },
+    {
+      "end": 59.363,
+      "english": "The one who is covered with an exceeding lack of virtue, like a deadly creeper on a Sal tree,",
+      "id": "dhp162:1",
+      "pali": "Yassa accantadussilyaṁ,",
+      "start": 57.665
+    },
+    {
+      "end": 61.254,
+      "english": "",
+      "id": "dhp162:2",
+      "pali": "māluvā sālamivotthataṁ;",
+      "start": 59.618
+    },
+    {
+      "end": 63.106,
+      "english": "makes himself the same as his enemy wishes him to be.",
+      "id": "dhp162:3",
+      "pali": "Karoti so tathattānaṁ,",
+      "start": 61.686
+    },
+    {
+      "end": 64.813,
+      "english": "",
+      "id": "dhp162:4",
+      "pali": "yathā naṁ icchatī diso.",
+      "start": 63.35
+    },
+    {
+      "end": 67.262,
+      "english": "",
+      "id": "dhp163:0",
+      "pali": "Saṅghabhedaparisakkanavatthu",
+      "start": 65.469
+    },
+    {
+      "end": 69.208,
+      "english": "Easily done are things not good, and unbeneficial for oneself,",
+      "id": "dhp163:1",
+      "pali": "Sukarāni asādhūni,",
+      "start": 67.805
+    },
+    {
+      "end": 70.806,
+      "english": "",
+      "id": "dhp163:2",
+      "pali": "attano ahitāni ca;",
+      "start": 69.499
+    },
+    {
+      "end": 72.813,
+      "english": "but that which is beneficial and good is supremely hard to do.",
+      "id": "dhp163:3",
+      "pali": "Yaṁ ve hitañca sādhuñca,",
+      "start": 71.177
+    },
+    {
+      "end": 74.355,
+      "english": "",
+      "id": "dhp163:4",
+      "pali": "taṁ ve paramadukkaraṁ.",
+      "start": 73.1
+    },
+    {
+      "end": 76.127,
+      "english": "",
+      "id": "dhp164:0",
+      "pali": "Kālattheravatthu",
+      "start": 75.059
+    },
+    {
+      "end": 78.087,
+      "english": "* Whoever reviles the worthy teaching of the Noble Ones who live by Dhamma,",
+      "id": "dhp164:1",
+      "pali": "Yo sāsanaṁ arahataṁ,",
+      "start": 76.687
+    },
+    {
+      "end": 79.787,
+      "english": "",
+      "id": "dhp164:2",
+      "pali": "ariyānaṁ dhammajīvinaṁ;",
+      "start": 78.38
+    },
+    {
+      "end": 81.574,
+      "english": "that stupid one, depending on wicked views,",
+      "id": "dhp164:3",
+      "pali": "Paṭikkosati dummedho,",
+      "start": 80.19
+    },
+    {
+      "end": 83.39,
+      "english": "",
+      "id": "dhp164:4",
+      "pali": "diṭṭhiṁ nissāya pāpikaṁ;",
+      "start": 81.815
+    },
+    {
+      "end": 85.144,
+      "english": "like the bamboo when it bears fruit, brings about his own destruction.",
+      "id": "dhp164:5",
+      "pali": "Phalāni kaṭṭhakasseva,",
+      "start": 83.784
+    },
+    {
+      "end": 86.754,
+      "english": "",
+      "id": "dhp164:6",
+      "pali": "attaghātāya phallati.",
+      "start": 85.397
+    },
+    {
+      "end": 89.004,
+      "english": "",
+      "id": "dhp165:0",
+      "pali": "Cūḷakālaupāsakavatthu",
+      "start": 87.492
+    },
+    {
+      "end": 91.114,
+      "english": "By oneself alone is a wicked deed done, by oneself is one defiled,",
+      "id": "dhp165:1",
+      "pali": "Attanā hi kataṁ pāpaṁ,",
+      "start": 89.633
+    },
+    {
+      "end": 92.761,
+      "english": "",
+      "id": "dhp165:2",
+      "pali": "attanā saṅkilissati;",
+      "start": 91.387
+    },
+    {
+      "end": 94.577,
+      "english": "by oneself is a wicked deed left undone, by oneself is one purified,",
+      "id": "dhp165:3",
+      "pali": "Attanā akataṁ pāpaṁ,",
+      "start": 93.162
+    },
+    {
+      "end": 96.138,
+      "english": "",
+      "id": "dhp165:4",
+      "pali": "attanāva visujjhati;",
+      "start": 94.842
+    },
+    {
+      "end": 98.234,
+      "english": "purity and impurity come from oneself, (for) no one can purify another.",
+      "id": "dhp165:5",
+      "pali": "Suddhī asuddhi paccattaṁ,",
+      "start": 96.501
+    },
+    {
+      "end": 100.103,
+      "english": "",
+      "id": "dhp165:6",
+      "pali": "nāñño aññaṁ visodhaye.",
+      "start": 98.499
+    },
+    {
+      "end": 102.211,
+      "english": "",
+      "id": "dhp166:0",
+      "pali": "Attadatthattheravatthu",
+      "start": 100.75
+    },
+    {
+      "end": 104.186,
+      "english": "One should not neglect one’s own good for another’s, however great;",
+      "id": "dhp166:1",
+      "pali": "Attadatthaṁ paratthena,",
+      "start": 102.762
+    },
+    {
+      "end": 105.748,
+      "english": "",
+      "id": "dhp166:2",
+      "pali": "bahunāpi na hāpaye;",
+      "start": 104.434
+    },
+    {
+      "end": 107.546,
+      "english": "knowing what is good for oneself one should be intent on that good.",
+      "id": "dhp166:3",
+      "pali": "Attadatthamabhiññāya,",
+      "start": 106.176
+    },
+    {
+      "end": 109.054,
+      "english": "",
+      "id": "dhp166:4",
+      "pali": "sadatthapasuto siyā.",
+      "start": 107.798
+    },
+    {
+      "end": 110.918,
+      "english": "The Chapter about the Self, the Twelfth",
+      "id": "dhp166:5",
+      "pali": "Attavaggo dvādasamo.",
+      "start": 109.478
+    }
+  ]
+}

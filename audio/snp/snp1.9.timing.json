@@ -1,0 +1,816 @@
+{
+  "audio": "snp1.9_root-pli-ms.mp3",
+  "audio_duration": 273.716,
+  "segments": [
+    {
+      "id": "snp1.9:0.2",
+      "start": 0.0,
+      "end": 1.483,
+      "text": "Hemavatasutta"
+    },
+    {
+      "id": "snp1.9:1.1",
+      "start": 2.853,
+      "end": 4.849,
+      "text": "“Ajja pannaraso uposatho,"
+    },
+    {
+      "id": "snp1.9:1.2",
+      "start": 5.236,
+      "end": 6.775,
+      "text": "(iti sātāgiro yakkho)"
+    },
+    {
+      "id": "snp1.9:1.3",
+      "start": 7.196,
+      "end": 8.885,
+      "text": "Dibbā ratti upaṭṭhitā;"
+    },
+    {
+      "id": "snp1.9:1.4",
+      "start": 9.323,
+      "end": 10.868,
+      "text": "Anomanāmaṁ satthāraṁ,"
+    },
+    {
+      "id": "snp1.9:1.5",
+      "start": 11.152,
+      "end": 12.758,
+      "text": "Handa passāma gotamaṁ”."
+    },
+    {
+      "id": "snp1.9:2.1",
+      "start": 13.365,
+      "end": 14.87,
+      "text": "“Kacci mano supaṇihito,"
+    },
+    {
+      "id": "snp1.9:2.2",
+      "start": 15.193,
+      "end": 16.554,
+      "text": "(iti hemavato yakkho)"
+    },
+    {
+      "id": "snp1.9:2.3",
+      "start": 16.921,
+      "end": 18.456,
+      "text": "Sabbabhūtesu tādino;"
+    },
+    {
+      "id": "snp1.9:2.4",
+      "start": 18.967,
+      "end": 20.735,
+      "text": "Kacci iṭṭhe aniṭṭhe ca,"
+    },
+    {
+      "id": "snp1.9:2.5",
+      "start": 20.999,
+      "end": 22.527,
+      "text": "Saṅkappassa vasīkatā”."
+    },
+    {
+      "id": "snp1.9:3.1",
+      "start": 23.069,
+      "end": 24.662,
+      "text": "“Mano cassa supaṇihito,"
+    },
+    {
+      "id": "snp1.9:3.2",
+      "start": 24.993,
+      "end": 26.365,
+      "text": "(iti sātāgiro yakkho)"
+    },
+    {
+      "id": "snp1.9:3.3",
+      "start": 26.702,
+      "end": 28.201,
+      "text": "Sabbabhūtesu tādino;"
+    },
+    {
+      "id": "snp1.9:3.4",
+      "start": 28.65,
+      "end": 30.355,
+      "text": "Atho iṭṭhe aniṭṭhe ca,"
+    },
+    {
+      "id": "snp1.9:3.5",
+      "start": 30.603,
+      "end": 32.09,
+      "text": "Saṅkappassa vasīkatā”."
+    },
+    {
+      "id": "snp1.9:4.1",
+      "start": 32.646,
+      "end": 34.294,
+      "text": "“Kacci adinnaṁ nādiyati,"
+    },
+    {
+      "id": "snp1.9:4.2",
+      "start": 34.64,
+      "end": 35.976,
+      "text": "(iti hemavato yakkho)"
+    },
+    {
+      "id": "snp1.9:4.3",
+      "start": 36.362,
+      "end": 37.922,
+      "text": "Kacci pāṇesu saññato;"
+    },
+    {
+      "id": "snp1.9:4.4",
+      "start": 38.391,
+      "end": 40.007,
+      "text": "Kacci ārā pamādamhā,"
+    },
+    {
+      "id": "snp1.9:4.5",
+      "start": 40.312,
+      "end": 41.903,
+      "text": "Kacci jhānaṁ na riñcati”."
+    },
+    {
+      "id": "snp1.9:5.1",
+      "start": 42.351,
+      "end": 44.092,
+      "text": "“Na so adinnaṁ ādiyati,"
+    },
+    {
+      "id": "snp1.9:5.2",
+      "start": 44.434,
+      "end": 45.799,
+      "text": "(iti sātāgiro yakkho)"
+    },
+    {
+      "id": "snp1.9:5.3",
+      "start": 46.095,
+      "end": 47.694,
+      "text": "Atho pāṇesu saññato;"
+    },
+    {
+      "id": "snp1.9:5.4",
+      "start": 47.993,
+      "end": 49.624,
+      "text": "Atho ārā pamādamhā,"
+    },
+    {
+      "id": "snp1.9:5.5",
+      "start": 49.901,
+      "end": 51.569,
+      "text": "Buddho jhānaṁ na riñcati”."
+    },
+    {
+      "id": "snp1.9:6.1",
+      "start": 52.041,
+      "end": 53.501,
+      "text": "“Kacci musā na bhaṇati,"
+    },
+    {
+      "id": "snp1.9:6.2",
+      "start": 53.871,
+      "end": 55.182,
+      "text": "(iti hemavato yakkho)"
+    },
+    {
+      "id": "snp1.9:6.3",
+      "start": 55.612,
+      "end": 57.207,
+      "text": "Kacci na khīṇabyappatho;"
+    },
+    {
+      "id": "snp1.9:6.4",
+      "start": 57.671,
+      "end": 59.189,
+      "text": "Kacci vebhūtiyaṁ nāha,"
+    },
+    {
+      "id": "snp1.9:6.5",
+      "start": 59.519,
+      "end": 61.135,
+      "text": "Kacci samphaṁ na bhāsati”."
+    },
+    {
+      "id": "snp1.9:7.1",
+      "start": 61.583,
+      "end": 63.139,
+      "text": "“Musā ca so na bhaṇati,"
+    },
+    {
+      "id": "snp1.9:7.2",
+      "start": 63.474,
+      "end": 64.83,
+      "text": "(iti sātāgiro yakkho)"
+    },
+    {
+      "id": "snp1.9:7.3",
+      "start": 65.134,
+      "end": 66.775,
+      "text": "Atho na khīṇabyappatho;"
+    },
+    {
+      "id": "snp1.9:7.4",
+      "start": 67.192,
+      "end": 68.676,
+      "text": "Atho vebhūtiyaṁ nāha,"
+    },
+    {
+      "id": "snp1.9:7.5",
+      "start": 68.991,
+      "end": 70.681,
+      "text": "Mantā atthañca bhāsati”."
+    },
+    {
+      "id": "snp1.9:8.1",
+      "start": 71.201,
+      "end": 73.214,
+      "text": "“Kacci na rajjati kāmesu,"
+    },
+    {
+      "id": "snp1.9:8.2",
+      "start": 73.672,
+      "end": 75.215,
+      "text": "(iti hemavato yakkho)"
+    },
+    {
+      "id": "snp1.9:8.3",
+      "start": 75.708,
+      "end": 77.458,
+      "text": "Kacci cittaṁ anāvilaṁ;"
+    },
+    {
+      "id": "snp1.9:8.4",
+      "start": 77.932,
+      "end": 79.728,
+      "text": "Kacci mohaṁ atikkanto,"
+    },
+    {
+      "id": "snp1.9:8.5",
+      "start": 80.107,
+      "end": 81.916,
+      "text": "Kacci dhammesu cakkhumā”."
+    },
+    {
+      "id": "snp1.9:9.1",
+      "start": 82.558,
+      "end": 84.24,
+      "text": "“Na so rajjati kāmesu,"
+    },
+    {
+      "id": "snp1.9:9.2",
+      "start": 84.634,
+      "end": 86.096,
+      "text": "(iti sātāgiro yakkho)"
+    },
+    {
+      "id": "snp1.9:9.3",
+      "start": 86.583,
+      "end": 88.068,
+      "text": "Atho cittaṁ anāvilaṁ;"
+    },
+    {
+      "id": "snp1.9:9.4",
+      "start": 88.473,
+      "end": 90.126,
+      "text": "Sabbamohaṁ atikkanto,"
+    },
+    {
+      "id": "snp1.9:9.5",
+      "start": 90.417,
+      "end": 92.23,
+      "text": "Buddho dhammesu cakkhumā”."
+    },
+    {
+      "id": "snp1.9:10.1",
+      "start": 92.685,
+      "end": 94.508,
+      "text": "“Kacci vijjāya sampanno,"
+    },
+    {
+      "id": "snp1.9:10.2",
+      "start": 94.841,
+      "end": 96.257,
+      "text": "(iti hemavato yakkho)"
+    },
+    {
+      "id": "snp1.9:10.3",
+      "start": 96.718,
+      "end": 98.277,
+      "text": "Kacci saṁsuddhacāraṇo;"
+    },
+    {
+      "id": "snp1.9:10.4",
+      "start": 98.728,
+      "end": 100.37,
+      "text": "Kaccissa āsavā khīṇā,"
+    },
+    {
+      "id": "snp1.9:10.5",
+      "start": 100.697,
+      "end": 102.19,
+      "text": "Kacci natthi punabbhavo”."
+    },
+    {
+      "id": "snp1.9:11.1",
+      "start": 102.709,
+      "end": 104.45,
+      "text": "“Vijjāya ceva sampanno,"
+    },
+    {
+      "id": "snp1.9:11.2",
+      "start": 104.794,
+      "end": 106.191,
+      "text": "(iti sātāgiro yakkho)"
+    },
+    {
+      "id": "snp1.9:11.3",
+      "start": 106.64,
+      "end": 108.024,
+      "text": "Atho saṁsuddhacāraṇo;"
+    },
+    {
+      "id": "snp1.9:11.4",
+      "start": 108.401,
+      "end": 110.093,
+      "text": "Sabbassa āsavā khīṇā,"
+    },
+    {
+      "id": "snp1.9:11.5",
+      "start": 110.395,
+      "end": 111.911,
+      "text": "Natthi tassa punabbhavo”."
+    },
+    {
+      "id": "snp1.9:12.1",
+      "start": 112.452,
+      "end": 114.278,
+      "text": "“Sampannaṁ munino cittaṁ,"
+    },
+    {
+      "id": "snp1.9:12.2",
+      "start": 114.584,
+      "end": 116.057,
+      "text": "Kammunā byappathena ca;"
+    },
+    {
+      "id": "snp1.9:12.3",
+      "start": 116.502,
+      "end": 117.98,
+      "text": "Vijjācaraṇasampannaṁ,"
+    },
+    {
+      "id": "snp1.9:12.4",
+      "start": 118.208,
+      "end": 119.687,
+      "text": "Dhammato naṁ pasaṁsati”."
+    },
+    {
+      "id": "snp1.9:13.1",
+      "start": 120.199,
+      "end": 121.984,
+      "text": "“Sampannaṁ munino cittaṁ,"
+    },
+    {
+      "id": "snp1.9:13.2",
+      "start": 122.259,
+      "end": 123.684,
+      "text": "Kammunā byappathena ca;"
+    },
+    {
+      "id": "snp1.9:13.3",
+      "start": 124.08,
+      "end": 125.539,
+      "text": "Vijjācaraṇasampannaṁ,"
+    },
+    {
+      "id": "snp1.9:13.4",
+      "start": 125.757,
+      "end": 127.127,
+      "text": "Dhammato anumodasi."
+    },
+    {
+      "id": "snp1.9:14.1",
+      "start": 127.604,
+      "end": 129.359,
+      "text": "Sampannaṁ munino cittaṁ,"
+    },
+    {
+      "id": "snp1.9:14.2",
+      "start": 129.628,
+      "end": 131.037,
+      "text": "Kammunā byappathena ca;"
+    },
+    {
+      "id": "snp1.9:14.3",
+      "start": 131.437,
+      "end": 132.901,
+      "text": "Vijjācaraṇasampannaṁ,"
+    },
+    {
+      "id": "snp1.9:14.4",
+      "start": 133.148,
+      "end": 134.703,
+      "text": "Handa passāma gotamaṁ”."
+    },
+    {
+      "id": "snp1.9:15.1",
+      "start": 135.189,
+      "end": 136.89,
+      "text": "“Eṇijaṅghaṁ kisaṁ vīraṁ,"
+    },
+    {
+      "id": "snp1.9:15.2",
+      "start": 137.201,
+      "end": 138.78,
+      "text": "Appāhāraṁ alolupaṁ;"
+    },
+    {
+      "id": "snp1.9:15.3",
+      "start": 139.221,
+      "end": 140.967,
+      "text": "Muniṁ vanasmiṁ jhāyantaṁ,"
+    },
+    {
+      "id": "snp1.9:15.4",
+      "start": 141.272,
+      "end": 142.835,
+      "text": "Ehi passāma gotamaṁ."
+    },
+    {
+      "id": "snp1.9:16.1",
+      "start": 143.121,
+      "end": 145.047,
+      "text": "Sīhaṁvekacaraṁ nāgaṁ,"
+    },
+    {
+      "id": "snp1.9:16.2",
+      "start": 145.423,
+      "end": 147.059,
+      "text": "Kāmesu anapekkhinaṁ;"
+    },
+    {
+      "id": "snp1.9:16.3",
+      "start": 147.6,
+      "end": 149.204,
+      "text": "Upasaṅkamma pucchāma,"
+    },
+    {
+      "id": "snp1.9:16.4",
+      "start": 149.546,
+      "end": 151.157,
+      "text": "Maccupāsappamocanaṁ."
+    },
+    {
+      "id": "snp1.9:17.1",
+      "start": 151.731,
+      "end": 153.425,
+      "text": "Akkhātāraṁ pavattāraṁ,"
+    },
+    {
+      "id": "snp1.9:17.2",
+      "start": 153.752,
+      "end": 155.281,
+      "text": "Sabbadhammāna pāraguṁ;"
+    },
+    {
+      "id": "snp1.9:17.3",
+      "start": 155.78,
+      "end": 157.477,
+      "text": "Buddhaṁ verabhayātītaṁ,"
+    },
+    {
+      "id": "snp1.9:17.4",
+      "start": 157.791,
+      "end": 159.543,
+      "text": "Mayaṁ pucchāma gotamaṁ”."
+    },
+    {
+      "id": "snp1.9:18.1",
+      "start": 160.332,
+      "end": 161.918,
+      "text": "“Kismiṁ loko samuppanno,"
+    },
+    {
+      "id": "snp1.9:18.2",
+      "start": 162.327,
+      "end": 163.559,
+      "text": "(iti hemavato yakkho)"
+    },
+    {
+      "id": "snp1.9:18.3",
+      "start": 163.998,
+      "end": 165.473,
+      "text": "Kismiṁ kubbati santhavaṁ;"
+    },
+    {
+      "id": "snp1.9:18.4",
+      "start": 166.001,
+      "end": 167.355,
+      "text": "Kissa loko upādāya,"
+    },
+    {
+      "id": "snp1.9:18.5",
+      "start": 167.694,
+      "end": 169.145,
+      "text": "Kismiṁ loko vihaññati”."
+    },
+    {
+      "id": "snp1.9:19.1",
+      "start": 169.759,
+      "end": 171.32,
+      "text": "“Chasu loko samuppanno,"
+    },
+    {
+      "id": "snp1.9:19.2",
+      "start": 171.624,
+      "end": 172.614,
+      "text": "(hemavatāti bhagavā)"
+    },
+    {
+      "id": "snp1.9:19.3",
+      "start": 173.071,
+      "end": 174.52,
+      "text": "Chasu kubbati santhavaṁ;"
+    },
+    {
+      "id": "snp1.9:19.4",
+      "start": 174.995,
+      "end": 176.211,
+      "text": "Channameva upādāya,"
+    },
+    {
+      "id": "snp1.9:19.5",
+      "start": 176.506,
+      "end": 177.896,
+      "text": "Chasu loko vihaññati”."
+    },
+    {
+      "id": "snp1.9:20.1",
+      "start": 178.415,
+      "end": 179.889,
+      "text": "“Katamaṁ taṁ upādānaṁ,"
+    },
+    {
+      "id": "snp1.9:20.2",
+      "start": 180.141,
+      "end": 181.584,
+      "text": "Yattha loko vihaññati;"
+    },
+    {
+      "id": "snp1.9:20.3",
+      "start": 182.094,
+      "end": 183.778,
+      "text": "Niyyānaṁ pucchito brūhi,"
+    },
+    {
+      "id": "snp1.9:20.4",
+      "start": 184.105,
+      "end": 185.569,
+      "text": "Kathaṁ dukkhā pamuccati”."
+    },
+    {
+      "id": "snp1.9:21.1",
+      "start": 186.1,
+      "end": 187.529,
+      "text": "“Pañca kāmaguṇā loke,"
+    },
+    {
+      "id": "snp1.9:21.2",
+      "start": 187.775,
+      "end": 189.143,
+      "text": "Manochaṭṭhā paveditā;"
+    },
+    {
+      "id": "snp1.9:21.3",
+      "start": 189.622,
+      "end": 191.227,
+      "text": "Ettha chandaṁ virājetvā,"
+    },
+    {
+      "id": "snp1.9:21.4",
+      "start": 191.527,
+      "end": 192.96,
+      "text": "Evaṁ dukkhā pamuccati."
+    },
+    {
+      "id": "snp1.9:22.1",
+      "start": 193.528,
+      "end": 195.102,
+      "text": "Etaṁ lokassa niyyānaṁ,"
+    },
+    {
+      "id": "snp1.9:22.2",
+      "start": 195.402,
+      "end": 197.018,
+      "text": "Akkhātaṁ vo yathātathaṁ;"
+    },
+    {
+      "id": "snp1.9:22.3",
+      "start": 197.462,
+      "end": 198.919,
+      "text": "Etaṁ vo ahamakkhāmi,"
+    },
+    {
+      "id": "snp1.9:22.4",
+      "start": 199.239,
+      "end": 200.702,
+      "text": "Evaṁ dukkhā pamuccati”."
+    },
+    {
+      "id": "snp1.9:23.1",
+      "start": 201.195,
+      "end": 202.816,
+      "text": "“Ko sūdha tarati oghaṁ,"
+    },
+    {
+      "id": "snp1.9:23.2",
+      "start": 203.143,
+      "end": 204.534,
+      "text": "Kodha tarati aṇṇavaṁ;"
+    },
+    {
+      "id": "snp1.9:23.3",
+      "start": 204.97,
+      "end": 206.451,
+      "text": "Appatiṭṭhe anālambe,"
+    },
+    {
+      "id": "snp1.9:23.4",
+      "start": 206.739,
+      "end": 208.222,
+      "text": "Ko gambhīre na sīdati”."
+    },
+    {
+      "id": "snp1.9:24.1",
+      "start": 208.647,
+      "end": 210.335,
+      "text": "“Sabbadā sīlasampanno,"
+    },
+    {
+      "id": "snp1.9:24.2",
+      "start": 210.657,
+      "end": 211.965,
+      "text": "Paññavā susamāhito;"
+    },
+    {
+      "id": "snp1.9:24.3",
+      "start": 212.428,
+      "end": 213.897,
+      "text": "Ajjhattacintī satimā,"
+    },
+    {
+      "id": "snp1.9:24.4",
+      "start": 214.185,
+      "end": 215.695,
+      "text": "Oghaṁ tarati duttaraṁ."
+    },
+    {
+      "id": "snp1.9:25.1",
+      "start": 215.979,
+      "end": 217.739,
+      "text": "Virato kāmasaññāya,"
+    },
+    {
+      "id": "snp1.9:25.2",
+      "start": 218.077,
+      "end": 219.765,
+      "text": "Sabbasaṁyojanātigo;"
+    },
+    {
+      "id": "snp1.9:25.3",
+      "start": 220.315,
+      "end": 221.97,
+      "text": "Nandībhavaparikkhīṇo,"
+    },
+    {
+      "id": "snp1.9:25.4",
+      "start": 222.231,
+      "end": 224.017,
+      "text": "So gambhīre na sīdati”."
+    },
+    {
+      "id": "snp1.9:26.1",
+      "start": 224.827,
+      "end": 227.121,
+      "text": "“Gambhīrapaññaṁ nipuṇatthadassiṁ,"
+    },
+    {
+      "id": "snp1.9:26.2",
+      "start": 227.464,
+      "end": 229.711,
+      "text": "Akiñcanaṁ kāmabhave asattaṁ;"
+    },
+    {
+      "id": "snp1.9:26.3",
+      "start": 230.076,
+      "end": 232.661,
+      "text": "Taṁ passatha sabbadhi vippamuttaṁ,"
+    },
+    {
+      "id": "snp1.9:26.4",
+      "start": 232.965,
+      "end": 235.121,
+      "text": "Dibbe pathe kamamānaṁ mahesiṁ."
+    },
+    {
+      "id": "snp1.9:27.1",
+      "start": 235.735,
+      "end": 237.731,
+      "text": "Anomanāmaṁ nipuṇatthadassiṁ,"
+    },
+    {
+      "id": "snp1.9:27.2",
+      "start": 238.165,
+      "end": 240.392,
+      "text": "Paññādadaṁ kāmālaye asattaṁ;"
+    },
+    {
+      "id": "snp1.9:27.3",
+      "start": 240.908,
+      "end": 243.178,
+      "text": "Taṁ passatha sabbaviduṁ sumedhaṁ,"
+    },
+    {
+      "id": "snp1.9:27.4",
+      "start": 243.515,
+      "end": 245.523,
+      "text": "Ariye pathe kamamānaṁ mahesiṁ."
+    },
+    {
+      "id": "snp1.9:28.1",
+      "start": 246.086,
+      "end": 247.813,
+      "text": "Sudiṭṭhaṁ vata no ajja,"
+    },
+    {
+      "id": "snp1.9:28.2",
+      "start": 248.073,
+      "end": 249.761,
+      "text": "Suppabhātaṁ suhuṭṭhitaṁ;"
+    },
+    {
+      "id": "snp1.9:28.3",
+      "start": 250.217,
+      "end": 252.035,
+      "text": "Yaṁ addasāma sambuddhaṁ,"
+    },
+    {
+      "id": "snp1.9:28.4",
+      "start": 252.318,
+      "end": 253.679,
+      "text": "Oghatiṇṇamanāsavaṁ."
+    },
+    {
+      "id": "snp1.9:29.1",
+      "start": 254.234,
+      "end": 255.718,
+      "text": "Ime dasasatā yakkhā,"
+    },
+    {
+      "id": "snp1.9:29.2",
+      "start": 256.063,
+      "end": 257.567,
+      "text": "Iddhimanto yasassino;"
+    },
+    {
+      "id": "snp1.9:29.3",
+      "start": 257.99,
+      "end": 259.648,
+      "text": "Sabbe taṁ saraṇaṁ yanti,"
+    },
+    {
+      "id": "snp1.9:29.4",
+      "start": 259.947,
+      "end": 261.504,
+      "text": "Tvaṁ no satthā anuttaro."
+    },
+    {
+      "id": "snp1.9:30.1",
+      "start": 262.049,
+      "end": 263.517,
+      "text": "Te mayaṁ vicarissāma,"
+    },
+    {
+      "id": "snp1.9:30.2",
+      "start": 263.855,
+      "end": 265.589,
+      "text": "Gāmā gāmaṁ nagā nagaṁ;"
+    },
+    {
+      "id": "snp1.9:30.3",
+      "start": 266.009,
+      "end": 267.615,
+      "text": "Namassamānā sambuddhaṁ,"
+    },
+    {
+      "id": "snp1.9:30.4",
+      "start": 267.871,
+      "end": 269.638,
+      "text": "Dhammassa ca sudhammatan”ti."
+    },
+    {
+      "id": "snp1.9:30.5",
+      "start": 270.183,
+      "end": 271.733,
+      "text": "Hemavatasuttaṁ navamaṁ."
+    }
+  ]
+}

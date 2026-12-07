@@ -1,0 +1,1061 @@
+{
+  "audio_duration": 222.602,
+  "screens": [
+    {
+      "end": 4.672,
+      "segments": [
+        "dhp360:0.1",
+        "dhp360:0.2",
+        "dhp360:0.3"
+      ],
+      "start": 0.0
+    },
+    {
+      "end": 14.961,
+      "segments": [
+        "dhp360:0.4",
+        "dhp360:1",
+        "dhp360:2",
+        "dhp360:3",
+        "dhp360:4"
+      ],
+      "start": 4.672
+    },
+    {
+      "end": 26.411,
+      "segments": [
+        "dhp361:1",
+        "dhp361:2",
+        "dhp361:3",
+        "dhp361:4",
+        "dhp361:5",
+        "dhp361:6"
+      ],
+      "start": 14.961
+    },
+    {
+      "end": 38.063,
+      "segments": [
+        "dhp362:0",
+        "dhp362:1",
+        "dhp362:2",
+        "dhp362:3",
+        "dhp362:4"
+      ],
+      "start": 26.411
+    },
+    {
+      "end": 47.25,
+      "segments": [
+        "dhp363:0",
+        "dhp363:1",
+        "dhp363:2",
+        "dhp363:3",
+        "dhp363:4"
+      ],
+      "start": 38.063
+    },
+    {
+      "end": 57.247,
+      "segments": [
+        "dhp364:0",
+        "dhp364:1",
+        "dhp364:2",
+        "dhp364:3",
+        "dhp364:4"
+      ],
+      "start": 47.25
+    },
+    {
+      "end": 67.057,
+      "segments": [
+        "dhp365:0",
+        "dhp365:1",
+        "dhp365:2",
+        "dhp365:3",
+        "dhp365:4"
+      ],
+      "start": 57.247
+    },
+    {
+      "end": 74.654,
+      "segments": [
+        "dhp366:1",
+        "dhp366:2",
+        "dhp366:3",
+        "dhp366:4"
+      ],
+      "start": 67.057
+    },
+    {
+      "end": 84.508,
+      "segments": [
+        "dhp367:0",
+        "dhp367:1",
+        "dhp367:2",
+        "dhp367:3",
+        "dhp367:4"
+      ],
+      "start": 74.654
+    },
+    {
+      "end": 94.001,
+      "segments": [
+        "dhp368:0",
+        "dhp368:1",
+        "dhp368:2",
+        "dhp368:3",
+        "dhp368:4"
+      ],
+      "start": 84.508
+    },
+    {
+      "end": 101.813,
+      "segments": [
+        "dhp369:1",
+        "dhp369:2",
+        "dhp369:3",
+        "dhp369:4"
+      ],
+      "start": 94.001
+    },
+    {
+      "end": 109.102,
+      "segments": [
+        "dhp370:1",
+        "dhp370:2",
+        "dhp370:3",
+        "dhp370:4"
+      ],
+      "start": 101.813
+    },
+    {
+      "end": 119.99,
+      "segments": [
+        "dhp371:1",
+        "dhp371:2",
+        "dhp371:3",
+        "dhp371:4"
+      ],
+      "start": 109.102
+    },
+    {
+      "end": 128.59,
+      "segments": [
+        "dhp372:1",
+        "dhp372:2",
+        "dhp372:3",
+        "dhp372:4"
+      ],
+      "start": 119.99
+    },
+    {
+      "end": 136.537,
+      "segments": [
+        "dhp373:1",
+        "dhp373:2",
+        "dhp373:3",
+        "dhp373:4"
+      ],
+      "start": 128.59
+    },
+    {
+      "end": 144.119,
+      "segments": [
+        "dhp374:1",
+        "dhp374:2",
+        "dhp374:3",
+        "dhp374:4"
+      ],
+      "start": 136.537
+    },
+    {
+      "end": 151.44,
+      "segments": [
+        "dhp375:1",
+        "dhp375:2",
+        "dhp375:3",
+        "dhp375:4"
+      ],
+      "start": 144.119
+    },
+    {
+      "end": 162.595,
+      "segments": [
+        "dhp376:1",
+        "dhp376:2",
+        "dhp376:3",
+        "dhp376:4",
+        "dhp376:5",
+        "dhp376:6"
+      ],
+      "start": 151.44
+    },
+    {
+      "end": 172.366,
+      "segments": [
+        "dhp377:0",
+        "dhp377:1",
+        "dhp377:2",
+        "dhp377:3",
+        "dhp377:4"
+      ],
+      "start": 162.595
+    },
+    {
+      "end": 182.103,
+      "segments": [
+        "dhp378:0",
+        "dhp378:1",
+        "dhp378:2",
+        "dhp378:3",
+        "dhp378:4"
+      ],
+      "start": 172.366
+    },
+    {
+      "end": 191.607,
+      "segments": [
+        "dhp379:0",
+        "dhp379:1",
+        "dhp379:2",
+        "dhp379:3",
+        "dhp379:4"
+      ],
+      "start": 182.103
+    },
+    {
+      "end": 201.223,
+      "segments": [
+        "dhp380:1",
+        "dhp380:2",
+        "dhp380:3",
+        "dhp380:4",
+        "dhp380:5"
+      ],
+      "start": 191.607
+    },
+    {
+      "end": 210.541,
+      "segments": [
+        "dhp381:0",
+        "dhp381:1",
+        "dhp381:2",
+        "dhp381:3",
+        "dhp381:4"
+      ],
+      "start": 201.223
+    },
+    {
+      "end": 220.131,
+      "segments": [
+        "dhp382:0",
+        "dhp382:1",
+        "dhp382:2",
+        "dhp382:3",
+        "dhp382:4"
+      ],
+      "start": 210.541
+    },
+    {
+      "end": 222.602,
+      "segments": [
+        "dhp382:5"
+      ],
+      "start": 220.131
+    }
+  ],
+  "segments": [
+    {
+      "end": 1.268,
+      "english": "",
+      "id": "dhp360:0.1",
+      "pali": "Khuddakanikāya",
+      "start": 0.0
+    },
+    {
+      "end": 2.784,
+      "english": "",
+      "id": "dhp360:0.2",
+      "pali": "Dhammapada",
+      "start": 1.871
+    },
+    {
+      "end": 4.343,
+      "english": "The Chapter about Monastics",
+      "id": "dhp360:0.3",
+      "pali": "Bhikkhuvagga",
+      "start": 3.373
+    },
+    {
+      "end": 6.233,
+      "english": "",
+      "id": "dhp360:0.4",
+      "pali": "Pañcabhikkhuvatthu",
+      "start": 5.001
+    },
+    {
+      "end": 8.704,
+      "english": "Restraint of eye is good, restraint of ear is good,",
+      "id": "dhp360:1",
+      "pali": "Cakkhunā saṁvaro sādhu,",
+      "start": 6.94
+    },
+    {
+      "end": 10.631,
+      "english": "",
+      "id": "dhp360:2",
+      "pali": "sādhu sotena saṁvaro;",
+      "start": 8.984
+    },
+    {
+      "end": 12.72,
+      "english": "restraint of nose is good, restraint of tongue is good,",
+      "id": "dhp360:3",
+      "pali": "Ghānena saṁvaro sādhu,",
+      "start": 11.078
+    },
+    {
+      "end": 14.651,
+      "english": "",
+      "id": "dhp360:4",
+      "pali": "sādhu jivhāya saṁvaro.",
+      "start": 12.997
+    },
+    {
+      "end": 16.816,
+      "english": "restraint of body is good, restraint of speech is good,",
+      "id": "dhp361:1",
+      "pali": "Kāyena saṁvaro sādhu,",
+      "start": 15.27
+    },
+    {
+      "end": 18.582,
+      "english": "",
+      "id": "dhp361:2",
+      "pali": "sādhu vācāya saṁvaro;",
+      "start": 17.025
+    },
+    {
+      "end": 20.502,
+      "english": "restraint of mind is good, restraint is everywhere good,",
+      "id": "dhp361:3",
+      "pali": "Manasā saṁvaro sādhu,",
+      "start": 18.969
+    },
+    {
+      "end": 22.327,
+      "english": "",
+      "id": "dhp361:4",
+      "pali": "sādhu sabbattha saṁvaro;",
+      "start": 20.703
+    },
+    {
+      "end": 24.33,
+      "english": "a monastic who is restrained everywhere is liberated from all suffering.",
+      "id": "dhp361:5",
+      "pali": "Sabbattha saṁvuto bhikkhu,",
+      "start": 22.68
+    },
+    {
+      "end": 26.094,
+      "english": "",
+      "id": "dhp361:6",
+      "pali": "sabbadukkhā pamuccati.",
+      "start": 24.547
+    },
+    {
+      "end": 28.427,
+      "english": "",
+      "id": "dhp362:0",
+      "pali": "Haṁsaghātakabhikkhuvatthu",
+      "start": 26.727
+    },
+    {
+      "end": 30.958,
+      "english": "One who controls his hands, controls his feet,",
+      "id": "dhp362:1",
+      "pali": "Hatthasaṁyato pādasaṁyato,",
+      "start": 28.989
+    },
+    {
+      "end": 33.192,
+      "english": "controls his speech, controls the (mind) supreme,",
+      "id": "dhp362:2",
+      "pali": "Vācāsaṁyato saṁyatuttamo;",
+      "start": 31.215
+    },
+    {
+      "end": 35.262,
+      "english": "with inner delight and composure,",
+      "id": "dhp362:3",
+      "pali": "Ajjhattarato samāhito,",
+      "start": 33.646
+    },
+    {
+      "end": 37.783,
+      "english": "solitary, content: that one is called a monastic.",
+      "id": "dhp362:4",
+      "pali": "Eko santusito tamāhu bhikkhuṁ.",
+      "start": 35.551
+    },
+    {
+      "end": 39.387,
+      "english": "",
+      "id": "dhp363:0",
+      "pali": "Kokālikavatthu",
+      "start": 38.344
+    },
+    {
+      "end": 41.418,
+      "english": "That monastic who restrains the mouth, who speaks well, and who is modest,",
+      "id": "dhp363:1",
+      "pali": "Yo mukhasaṁyato bhikkhu,",
+      "start": 39.798
+    },
+    {
+      "end": 43.158,
+      "english": "",
+      "id": "dhp363:2",
+      "pali": "mantabhāṇī anuddhato;",
+      "start": 41.642
+    },
+    {
+      "end": 45.215,
+      "english": "who explains the meaning of the Dhamma, his speech is sweet.",
+      "id": "dhp363:3",
+      "pali": "Atthaṁ dhammañca dīpeti,",
+      "start": 43.552
+    },
+    {
+      "end": 47.019,
+      "english": "",
+      "id": "dhp363:4",
+      "pali": "madhuraṁ tassa bhāsitaṁ.",
+      "start": 45.462
+    },
+    {
+      "end": 49.14,
+      "english": "",
+      "id": "dhp364:0",
+      "pali": "Dhammārāmattheravatthu",
+      "start": 47.482
+    },
+    {
+      "end": 51.281,
+      "english": "The one who finds pleasure in the Dhamma, delights in Dhamma, reflects on Dhamma,",
+      "id": "dhp364:1",
+      "pali": "Dhammārāmo dhammarato,",
+      "start": 49.601
+    },
+    {
+      "end": 53.016,
+      "english": "",
+      "id": "dhp364:2",
+      "pali": "dhammaṁ anuvicintayaṁ;",
+      "start": 51.515
+    },
+    {
+      "end": 55.033,
+      "english": "the monastic who remembers Dhamma, does not abandon the Good Dhamma.",
+      "id": "dhp364:3",
+      "pali": "Dhammaṁ anussaraṁ bhikkhu,",
+      "start": 53.367
+    },
+    {
+      "end": 57.007,
+      "english": "",
+      "id": "dhp364:4",
+      "pali": "saddhammā na parihāyati.",
+      "start": 55.263
+    },
+    {
+      "end": 59.324,
+      "english": "",
+      "id": "dhp365:0",
+      "pali": "Vipakkhasevakabhikkhuvatthu",
+      "start": 57.487
+    },
+    {
+      "end": 61.414,
+      "english": "One should not despise one’s own gains, one should not live envious of others,",
+      "id": "dhp365:1",
+      "pali": "Salābhaṁ nātimaññeyya,",
+      "start": 59.706
+    },
+    {
+      "end": 63.251,
+      "english": "",
+      "id": "dhp365:2",
+      "pali": "nāññesaṁ pihayaṁ care;",
+      "start": 61.645
+    },
+    {
+      "end": 65.176,
+      "english": "the monastic who is envious of others does not attain concentration.",
+      "id": "dhp365:3",
+      "pali": "Aññesaṁ pihayaṁ bhikkhu,",
+      "start": 63.635
+    },
+    {
+      "end": 66.848,
+      "english": "",
+      "id": "dhp365:4",
+      "pali": "samādhiṁ nādhigacchati.",
+      "start": 65.349
+    },
+    {
+      "end": 68.826,
+      "english": "Even if a monastic gains little he should not despise his gains,",
+      "id": "dhp366:1",
+      "pali": "Appalābhopi ce bhikkhu,",
+      "start": 67.266
+    },
+    {
+      "end": 70.517,
+      "english": "",
+      "id": "dhp366:2",
+      "pali": "salābhaṁ nātimaññati;",
+      "start": 69.016
+    },
+    {
+      "end": 72.537,
+      "english": "even the very gods praise the one of pure life who is diligent.",
+      "id": "dhp366:3",
+      "pali": "Taṁ ve devā pasaṁsanti,",
+      "start": 70.922
+    },
+    {
+      "end": 74.442,
+      "english": "",
+      "id": "dhp366:4",
+      "pali": "suddhājīviṁ atanditaṁ.",
+      "start": 72.746
+    },
+    {
+      "end": 76.795,
+      "english": "",
+      "id": "dhp367:0",
+      "pali": "Pañcaggadāyakabrāhmaṇavatthu",
+      "start": 74.866
+    },
+    {
+      "end": 78.901,
+      "english": "The one who does not have fondness at all for mind and body,",
+      "id": "dhp367:1",
+      "pali": "Sabbaso nāmarūpasmiṁ,",
+      "start": 77.229
+    },
+    {
+      "end": 80.593,
+      "english": "",
+      "id": "dhp367:2",
+      "pali": "yassa natthi mamāyitaṁ;",
+      "start": 79.121
+    },
+    {
+      "end": 82.382,
+      "english": "and who grieves not for what does not exist, is surely called a monastic.",
+      "id": "dhp367:3",
+      "pali": "Asatā ca na socati,",
+      "start": 80.993
+    },
+    {
+      "end": 84.29,
+      "english": "",
+      "id": "dhp367:4",
+      "pali": "sa ve “bhikkhū”ti vuccati.",
+      "start": 82.58
+    },
+    {
+      "end": 86.198,
+      "english": "",
+      "id": "dhp368:0",
+      "pali": "Sambahulabhikkhuvatthu",
+      "start": 84.727
+    },
+    {
+      "end": 88.359,
+      "english": "That monastic who dwells in loving-kindness, with faith in Buddha’s dispensation,",
+      "id": "dhp368:1",
+      "pali": "Mettāvihārī yo bhikkhu,",
+      "start": 86.608
+    },
+    {
+      "end": 90.075,
+      "english": "",
+      "id": "dhp368:2",
+      "pali": "pasanno buddhasāsane;",
+      "start": 88.639
+    },
+    {
+      "end": 91.951,
+      "english": "should attain the state of peace, the joy in stilling of (all) conditions.",
+      "id": "dhp368:3",
+      "pali": "Adhigacche padaṁ santaṁ,",
+      "start": 90.451
+    },
+    {
+      "end": 93.809,
+      "english": "",
+      "id": "dhp368:4",
+      "pali": "saṅkhārūpasamaṁ sukhaṁ.",
+      "start": 92.152
+    },
+    {
+      "end": 95.941,
+      "english": "Please bail out this boat, monastic, when bailed out it will go lightly,",
+      "id": "dhp369:1",
+      "pali": "Siñca bhikkhu imaṁ nāvaṁ,",
+      "start": 94.193
+    },
+    {
+      "end": 97.765,
+      "english": "",
+      "id": "dhp369:2",
+      "pali": "sittā te lahumessati;",
+      "start": 96.141
+    },
+    {
+      "end": 99.882,
+      "english": "cutting off passion and hatred, from here one will go to Nibbāna.",
+      "id": "dhp369:3",
+      "pali": "Chetvā rāgañca dosañca,",
+      "start": 98.109
+    },
+    {
+      "end": 101.58,
+      "english": "",
+      "id": "dhp369:4",
+      "pali": "tato nibbānamehisi.",
+      "start": 100.146
+    },
+    {
+      "end": 103.661,
+      "english": "One should cut off five, one should abandon five, one should cultivate five more,",
+      "id": "dhp370:1",
+      "pali": "Pañca chinde pañca jahe,",
+      "start": 102.045
+    },
+    {
+      "end": 105.335,
+      "english": "",
+      "id": "dhp370:2",
+      "pali": "pañca cuttari bhāvaye;",
+      "start": 103.94
+    },
+    {
+      "end": 107.208,
+      "english": "the monastic who surmounts five attachments is called a flood-crosser.",
+      "id": "dhp370:3",
+      "pali": "Pañca saṅgātigo bhikkhu,",
+      "start": 105.69
+    },
+    {
+      "end": 108.925,
+      "english": "",
+      "id": "dhp370:4",
+      "pali": "“oghatiṇṇo”ti vuccati.",
+      "start": 107.485
+    },
+    {
+      "end": 111.323,
+      "english": "Meditate, monastic, do not be heedless,",
+      "id": "dhp371:1",
+      "pali": "Jhāya bhikkhu mā pamādo,",
+      "start": 109.278
+    },
+    {
+      "end": 114.151,
+      "english": "do not let your mind swirl around in strands of desire,",
+      "id": "dhp371:2",
+      "pali": "Mā te kāmaguṇe ramessu cittaṁ;",
+      "start": 111.835
+    },
+    {
+      "end": 116.678,
+      "english": "do not, heedless, swallow a (hot) iron ball,",
+      "id": "dhp371:3",
+      "pali": "Mā lohaguḷaṁ gilī pamatto,",
+      "start": 114.661
+    },
+    {
+      "end": 119.585,
+      "english": "do not, while burning, cry: ‘This is suffering.’",
+      "id": "dhp371:4",
+      "pali": "Mā kandi “dukkhamidan”ti dayhamāno.",
+      "start": 117.02
+    },
+    {
+      "end": 122.157,
+      "english": "There is no concentration for one without wisdom, there is no wisdom for one without concentration,",
+      "id": "dhp372:1",
+      "pali": "Natthi jhānaṁ apaññassa,",
+      "start": 120.396
+    },
+    {
+      "end": 124.053,
+      "english": "",
+      "id": "dhp372:2",
+      "pali": "paññā natthi ajhāyato;",
+      "start": 122.544
+    },
+    {
+      "end": 126.249,
+      "english": "the one who has both concentration and wisdom is indeed in the presence of Nibbāna.",
+      "id": "dhp372:3",
+      "pali": "Yamhi jhānañca paññā ca,",
+      "start": 124.549
+    },
+    {
+      "end": 128.178,
+      "english": "",
+      "id": "dhp372:4",
+      "pali": "sa ve nibbānasantike.",
+      "start": 126.532
+    },
+    {
+      "end": 130.699,
+      "english": "For the one who has entered an empty place, a monastic with a peaceful mind,",
+      "id": "dhp373:1",
+      "pali": "Suññāgāraṁ paviṭṭhassa,",
+      "start": 129.001
+    },
+    {
+      "end": 132.519,
+      "english": "",
+      "id": "dhp373:2",
+      "pali": "santacittassa bhikkhuno;",
+      "start": 130.966
+    },
+    {
+      "end": 134.336,
+      "english": "there is superhuman delight from insight into true Dhamma.",
+      "id": "dhp373:3",
+      "pali": "Amānusī rati hoti,",
+      "start": 133.029
+    },
+    {
+      "end": 136.201,
+      "english": "",
+      "id": "dhp373:4",
+      "pali": "sammā dhammaṁ vipassato.",
+      "start": 134.599
+    },
+    {
+      "end": 138.367,
+      "english": "Whoever has right mindfulness regarding the rise and fall of the components (of mind and body)",
+      "id": "dhp374:1",
+      "pali": "Yato yato sammasati,",
+      "start": 136.874
+    },
+    {
+      "end": 140.069,
+      "english": "",
+      "id": "dhp374:2",
+      "pali": "khandhānaṁ udayabbayaṁ;",
+      "start": 138.642
+    },
+    {
+      "end": 142.125,
+      "english": "gains joy and happiness, that is the deathless state for the one who knows.",
+      "id": "dhp374:3",
+      "pali": "Labhatī pītipāmojjaṁ,",
+      "start": 140.54
+    },
+    {
+      "end": 143.821,
+      "english": "",
+      "id": "dhp374:4",
+      "pali": "amataṁ taṁ vijānataṁ.",
+      "start": 142.406
+    },
+    {
+      "end": 145.818,
+      "english": "This is the very beginning for the wise monastic here:",
+      "id": "dhp375:1",
+      "pali": "Tatrāyamādi bhavati,",
+      "start": 144.418
+    },
+    {
+      "end": 147.426,
+      "english": "",
+      "id": "dhp375:2",
+      "pali": "idha paññassa bhikkhuno;",
+      "start": 146.078
+    },
+    {
+      "end": 149.392,
+      "english": "contentment, guarding the senses, and restraint in the regulations.",
+      "id": "dhp375:3",
+      "pali": "Indriyagutti santuṭṭhi,",
+      "start": 147.914
+    },
+    {
+      "end": 151.136,
+      "english": "",
+      "id": "dhp375:4",
+      "pali": "pātimokkhe ca saṁvaro.",
+      "start": 149.695
+    },
+    {
+      "end": 153.355,
+      "english": "One should resort to spiritual friends, ones of pure life, ones who are diligent,",
+      "id": "dhp376:1",
+      "pali": "Mitte bhajassu kalyāṇe,",
+      "start": 151.744
+    },
+    {
+      "end": 155.187,
+      "english": "",
+      "id": "dhp376:2",
+      "pali": "suddhājīve atandite;",
+      "start": 153.588
+    },
+    {
+      "end": 157.168,
+      "english": "one should be of friendly disposition, one who will be skilful in his conduct,",
+      "id": "dhp376:3",
+      "pali": "Paṭisanthāravutyassa,",
+      "start": 155.664
+    },
+    {
+      "end": 158.728,
+      "english": "",
+      "id": "dhp376:4",
+      "pali": "ācārakusalo siyā;",
+      "start": 157.444
+    },
+    {
+      "end": 160.552,
+      "english": "rejoicing frequently because of that, one will make an end to suffering.",
+      "id": "dhp376:5",
+      "pali": "Tato pāmojjabahulo,",
+      "start": 159.182
+    },
+    {
+      "end": 162.325,
+      "english": "",
+      "id": "dhp376:6",
+      "pali": "dukkhassantaṁ karissati.",
+      "start": 160.797
+    },
+    {
+      "end": 164.28,
+      "english": "",
+      "id": "dhp377:0",
+      "pali": "Pañcasatabhikkhuvatthu",
+      "start": 162.865
+    },
+    {
+      "end": 166.695,
+      "english": "Just as striped jasmine casts off its withered flowers,",
+      "id": "dhp377:1",
+      "pali": "Vassikā viya pupphāni,",
+      "start": 165.108
+    },
+    {
+      "end": 168.367,
+      "english": "",
+      "id": "dhp377:2",
+      "pali": "maddavāni pamuñcati;",
+      "start": 166.939
+    },
+    {
+      "end": 170.37,
+      "english": "so, monastics, cast off (all) passion and hatred.",
+      "id": "dhp377:3",
+      "pali": "Evaṁ rāgañca dosañca,",
+      "start": 168.801
+    },
+    {
+      "end": 172.108,
+      "english": "",
+      "id": "dhp377:4",
+      "pali": "vippamuñcetha bhikkhavo.",
+      "start": 170.603
+    },
+    {
+      "end": 174.25,
+      "english": "",
+      "id": "dhp378:0",
+      "pali": "Santakāyattheravatthu",
+      "start": 172.624
+    },
+    {
+      "end": 176.564,
+      "english": "Calm in body and calm in speech, having calmness and composure,",
+      "id": "dhp378:1",
+      "pali": "Santakāyo santavāco,",
+      "start": 174.93
+    },
+    {
+      "end": 178.24,
+      "english": "",
+      "id": "dhp378:2",
+      "pali": "santavā susamāhito;",
+      "start": 176.792
+    },
+    {
+      "end": 180.22,
+      "english": "having thrown off worldly gain the monastic is called one at peace.",
+      "id": "dhp378:3",
+      "pali": "Vantalokāmiso bhikkhu,",
+      "start": 178.644
+    },
+    {
+      "end": 181.856,
+      "english": "",
+      "id": "dhp378:4",
+      "pali": "“upasanto”ti vuccati.",
+      "start": 180.48
+    },
+    {
+      "end": 183.988,
+      "english": "",
+      "id": "dhp379:0",
+      "pali": "Naṅgalakulattheravatthu",
+      "start": 182.351
+    },
+    {
+      "end": 186.135,
+      "english": "By oneself one should censure self, by oneself one should be controlled,",
+      "id": "dhp379:1",
+      "pali": "Attanā codayattānaṁ,",
+      "start": 184.581
+    },
+    {
+      "end": 187.67,
+      "english": "",
+      "id": "dhp379:2",
+      "pali": "paṭimaṁsetha attanā;",
+      "start": 186.35
+    },
+    {
+      "end": 189.591,
+      "english": "he who guards himself, mindful, will live happily, monastic.",
+      "id": "dhp379:3",
+      "pali": "So attagutto satimā,",
+      "start": 188.041
+    },
+    {
+      "end": 191.304,
+      "english": "",
+      "id": "dhp379:4",
+      "pali": "sukhaṁ bhikkhu vihāhisi.",
+      "start": 189.807
+    },
+    {
+      "end": 193.518,
+      "english": "Self is the protector of self, self is the refuge of self,",
+      "id": "dhp380:1",
+      "pali": "Attā hi attano nātho,",
+      "start": 191.909
+    },
+    {
+      "end": 195.208,
+      "english": "",
+      "id": "dhp380:2",
+      "pali": "ko hi nātho paro siyā;",
+      "start": 193.807
+    },
+    {
+      "end": 197.151,
+      "english": "",
+      "id": "dhp380:3",
+      "pali": "Attā hi attano gati,",
+      "start": 195.668
+    },
+    {
+      "end": 198.903,
+      "english": "therefore one should restrain oneself, as a merchant his noble horse.",
+      "id": "dhp380:4",
+      "pali": "tasmā saṁyamamattānaṁ;",
+      "start": 197.413
+    },
+    {
+      "end": 200.956,
+      "english": "",
+      "id": "dhp380:5",
+      "pali": "Assaṁ bhadraṁva vāṇijo.",
+      "start": 199.262
+    },
+    {
+      "end": 202.915,
+      "english": "",
+      "id": "dhp381:0",
+      "pali": "Vakkalittheravatthu",
+      "start": 201.491
+    },
+    {
+      "end": 204.932,
+      "english": "The monastic, having much happiness, with faith in the dispensation of the Buddha,",
+      "id": "dhp381:1",
+      "pali": "Pāmojjabahulo bhikkhu,",
+      "start": 203.528
+    },
+    {
+      "end": 206.568,
+      "english": "",
+      "id": "dhp381:2",
+      "pali": "pasanno buddhasāsane;",
+      "start": 205.19
+    },
+    {
+      "end": 208.442,
+      "english": "could attain to the state of peace, happy in the stilling of (all) conditions.",
+      "id": "dhp381:3",
+      "pali": "Adhigacche padaṁ santaṁ,",
+      "start": 206.974
+    },
+    {
+      "end": 210.27,
+      "english": "",
+      "id": "dhp381:4",
+      "pali": "saṅkhārūpasamaṁ sukhaṁ.",
+      "start": 208.664
+    },
+    {
+      "end": 212.333,
+      "english": "",
+      "id": "dhp382:0",
+      "pali": "Sumanasāmaṇeravatthu",
+      "start": 210.812
+    },
+    {
+      "end": 214.416,
+      "english": "That young monastic who is devoted to the Buddha’s dispensation,",
+      "id": "dhp382:1",
+      "pali": "Yo have daharo bhikkhu,",
+      "start": 212.926
+    },
+    {
+      "end": 216.096,
+      "english": "",
+      "id": "dhp382:2",
+      "pali": "yuñjati buddhasāsane;",
+      "start": 214.653
+    },
+    {
+      "end": 218.117,
+      "english": "shines forth in this world, like the moon freed from a cloud.",
+      "id": "dhp382:3",
+      "pali": "Somaṁ lokaṁ pabhāseti,",
+      "start": 216.438
+    },
+    {
+      "end": 219.941,
+      "english": "",
+      "id": "dhp382:4",
+      "pali": "abbhā muttova candimā.",
+      "start": 218.394
+    },
+    {
+      "end": 222.136,
+      "english": "The Chapter about Monastics, the Twenty-Fifth",
+      "id": "dhp382:5",
+      "pali": "Bhikkhuvaggo pañcavīsatimo.",
+      "start": 220.321
+    }
+  ]
+}

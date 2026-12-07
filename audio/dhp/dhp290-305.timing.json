@@ -1,0 +1,763 @@
+{
+  "audio_duration": 167.558,
+  "screens": [
+    {
+      "end": 5.439,
+      "segments": [
+        "dhp290:0.1",
+        "dhp290:0.2",
+        "dhp290:0.3"
+      ],
+      "start": 0.0
+    },
+    {
+      "end": 16.587,
+      "segments": [
+        "dhp290:0.4",
+        "dhp290:1",
+        "dhp290:2",
+        "dhp290:3",
+        "dhp290:4"
+      ],
+      "start": 5.439
+    },
+    {
+      "end": 27.406,
+      "segments": [
+        "dhp291:0",
+        "dhp291:1",
+        "dhp291:2",
+        "dhp291:3",
+        "dhp291:4"
+      ],
+      "start": 16.587
+    },
+    {
+      "end": 38.448,
+      "segments": [
+        "dhp292:0",
+        "dhp292:1",
+        "dhp292:2",
+        "dhp292:3",
+        "dhp292:4"
+      ],
+      "start": 27.406
+    },
+    {
+      "end": 50.667,
+      "segments": [
+        "dhp293:1",
+        "dhp293:2",
+        "dhp293:3",
+        "dhp293:4",
+        "dhp293:5",
+        "dhp293:6"
+      ],
+      "start": 38.448
+    },
+    {
+      "end": 61.232,
+      "segments": [
+        "dhp294:0",
+        "dhp294:1",
+        "dhp294:2",
+        "dhp294:3",
+        "dhp294:4"
+      ],
+      "start": 50.667
+    },
+    {
+      "end": 69.399,
+      "segments": [
+        "dhp295:1",
+        "dhp295:2",
+        "dhp295:3",
+        "dhp295:4"
+      ],
+      "start": 61.232
+    },
+    {
+      "end": 79.984,
+      "segments": [
+        "dhp296:0",
+        "dhp296:1",
+        "dhp296:2",
+        "dhp296:3",
+        "dhp296:4"
+      ],
+      "start": 69.399
+    },
+    {
+      "end": 87.791,
+      "segments": [
+        "dhp297:1",
+        "dhp297:2",
+        "dhp297:3",
+        "dhp297:4"
+      ],
+      "start": 79.984
+    },
+    {
+      "end": 95.499,
+      "segments": [
+        "dhp298:1",
+        "dhp298:2",
+        "dhp298:3",
+        "dhp298:4"
+      ],
+      "start": 87.791
+    },
+    {
+      "end": 103.125,
+      "segments": [
+        "dhp299:1",
+        "dhp299:2",
+        "dhp299:3",
+        "dhp299:4"
+      ],
+      "start": 95.499
+    },
+    {
+      "end": 110.63,
+      "segments": [
+        "dhp300:1",
+        "dhp300:2",
+        "dhp300:3",
+        "dhp300:4"
+      ],
+      "start": 103.125
+    },
+    {
+      "end": 119.412,
+      "segments": [
+        "dhp301:1",
+        "dhp301:2",
+        "dhp301:3",
+        "dhp301:4"
+      ],
+      "start": 110.63
+    },
+    {
+      "end": 134.855,
+      "segments": [
+        "dhp302:0",
+        "dhp302:1",
+        "dhp302:2",
+        "dhp302:3",
+        "dhp302:4",
+        "dhp302:5",
+        "dhp302:6"
+      ],
+      "start": 119.412
+    },
+    {
+      "end": 145.125,
+      "segments": [
+        "dhp303:0",
+        "dhp303:1",
+        "dhp303:2",
+        "dhp303:3",
+        "dhp303:4"
+      ],
+      "start": 134.855
+    },
+    {
+      "end": 155.231,
+      "segments": [
+        "dhp304:0",
+        "dhp304:1",
+        "dhp304:2",
+        "dhp304:3",
+        "dhp304:4"
+      ],
+      "start": 145.125
+    },
+    {
+      "end": 164.822,
+      "segments": [
+        "dhp305:0",
+        "dhp305:1",
+        "dhp305:2",
+        "dhp305:3",
+        "dhp305:4"
+      ],
+      "start": 155.231
+    },
+    {
+      "end": 167.558,
+      "segments": [
+        "dhp305:5"
+      ],
+      "start": 164.822
+    }
+  ],
+  "segments": [
+    {
+      "end": 1.313,
+      "english": "",
+      "id": "dhp290:0.1",
+      "pali": "Khuddakanikāya",
+      "start": 0.135
+    },
+    {
+      "end": 2.866,
+      "english": "",
+      "id": "dhp290:0.2",
+      "pali": "Dhammapada",
+      "start": 2.138
+    },
+    {
+      "end": 4.951,
+      "english": "The Miscellaneous Chapter",
+      "id": "dhp290:0.3",
+      "pali": "Pakiṇṇakavagga",
+      "start": 3.859
+    },
+    {
+      "end": 7.808,
+      "english": "",
+      "id": "dhp290:0.4",
+      "pali": "Attanopubbakammavatthu",
+      "start": 5.926
+    },
+    {
+      "end": 10.264,
+      "english": "If, by renouncing a small good, he might see a good that is large,",
+      "id": "dhp290:1",
+      "pali": "Mattāsukhapariccāgā,",
+      "start": 8.709
+    },
+    {
+      "end": 12.086,
+      "english": "",
+      "id": "dhp290:2",
+      "pali": "passe ce vipulaṁ sukhaṁ;",
+      "start": 10.565
+    },
+    {
+      "end": 14.143,
+      "english": "the wise one should renounce that small good, seeing the good that is extensive.",
+      "id": "dhp290:3",
+      "pali": "Caje mattāsukhaṁ dhīro,",
+      "start": 12.587
+    },
+    {
+      "end": 16.122,
+      "english": "",
+      "id": "dhp290:4",
+      "pali": "sampassaṁ vipulaṁ sukhaṁ.",
+      "start": 14.399
+    },
+    {
+      "end": 18.788,
+      "english": "",
+      "id": "dhp291:0",
+      "pali": "Kukkuṭaṇḍakhādikāvatthu",
+      "start": 17.053
+    },
+    {
+      "end": 20.988,
+      "english": "One who desires happiness for oneself by causing suffering for another,",
+      "id": "dhp291:1",
+      "pali": "Paradukkhūpadhānena,",
+      "start": 19.634
+    },
+    {
+      "end": 22.683,
+      "english": "",
+      "id": "dhp291:2",
+      "pali": "attano sukhamicchati;",
+      "start": 21.304
+    },
+    {
+      "end": 24.892,
+      "english": "being associated thus with hatred, is not fully released from that hatred.",
+      "id": "dhp291:3",
+      "pali": "Verasaṁsaggasaṁsaṭṭho,",
+      "start": 23.191
+    },
+    {
+      "end": 26.976,
+      "english": "",
+      "id": "dhp291:4",
+      "pali": "verā so na parimuccati.",
+      "start": 25.17
+    },
+    {
+      "end": 29.821,
+      "english": "",
+      "id": "dhp292:0",
+      "pali": "Bhaddiyānaṁbhikkhūnaṁvatthu",
+      "start": 27.835
+    },
+    {
+      "end": 32.349,
+      "english": "That to be done is rejected, but what is not to be done is done,",
+      "id": "dhp292:1",
+      "pali": "Yañhi kiccaṁ apaviddhaṁ,",
+      "start": 30.598
+    },
+    {
+      "end": 34.14,
+      "english": "",
+      "id": "dhp292:2",
+      "pali": "akiccaṁ pana karīyati;",
+      "start": 32.671
+    },
+    {
+      "end": 36.207,
+      "english": "for the insolent, the heedless, their pollutants increase.",
+      "id": "dhp292:3",
+      "pali": "Unnaḷānaṁ pamattānaṁ,",
+      "start": 34.672
+    },
+    {
+      "end": 38.153,
+      "english": "",
+      "id": "dhp292:4",
+      "pali": "tesaṁ vaḍḍhanti āsavā.",
+      "start": 36.535
+    },
+    {
+      "end": 40.395,
+      "english": "But for those who always properly undertake mindfulness of the body",
+      "id": "dhp293:1",
+      "pali": "Yesañca susamāraddhā,",
+      "start": 38.742
+    },
+    {
+      "end": 42.259,
+      "english": "",
+      "id": "dhp293:2",
+      "pali": "niccaṁ kāyagatā sati;",
+      "start": 40.668
+    },
+    {
+      "end": 44.453,
+      "english": "who do not practice what is not to be done, persisting in what is to be done,",
+      "id": "dhp293:3",
+      "pali": "Akiccaṁ te na sevanti,",
+      "start": 42.766
+    },
+    {
+      "end": 46.317,
+      "english": "",
+      "id": "dhp293:4",
+      "pali": "kicce sātaccakārino;",
+      "start": 44.792
+    },
+    {
+      "end": 48.36,
+      "english": "for those mindful ones, those fully aware, the pollutants are laid to rest.",
+      "id": "dhp293:5",
+      "pali": "Satānaṁ sampajānānaṁ,",
+      "start": 46.76
+    },
+    {
+      "end": 50.359,
+      "english": "",
+      "id": "dhp293:6",
+      "pali": "atthaṁ gacchanti āsavā.",
+      "start": 48.693
+    },
+    {
+      "end": 52.675,
+      "english": "",
+      "id": "dhp294:0",
+      "pali": "Lakuṇḍakabhaddiyavatthu",
+      "start": 50.975
+    },
+    {
+      "end": 55.032,
+      "english": "Destroying mother and father, and (then) two noble kings,",
+      "id": "dhp294:1",
+      "pali": "Mātaraṁ pitaraṁ hantvā,",
+      "start": 53.365
+    },
+    {
+      "end": 57.005,
+      "english": "",
+      "id": "dhp294:2",
+      "pali": "rājāno dve ca khattiye;",
+      "start": 55.292
+    },
+    {
+      "end": 59.134,
+      "english": "destroying a kingdom and its followers, the brahmin proceeds untroubled.",
+      "id": "dhp294:3",
+      "pali": "Raṭṭhaṁ sānucaraṁ hantvā,",
+      "start": 57.471
+    },
+    {
+      "end": 60.91,
+      "english": "",
+      "id": "dhp294:4",
+      "pali": "anīgho yāti brāhmaṇo.",
+      "start": 59.451
+    },
+    {
+      "end": 63.22,
+      "english": "Destroying mother and father, and two prosperous kings,",
+      "id": "dhp295:1",
+      "pali": "Mātaraṁ pitaraṁ hantvā,",
+      "start": 61.554
+    },
+    {
+      "end": 65.212,
+      "english": "",
+      "id": "dhp295:2",
+      "pali": "rājāno dve ca sotthiye;",
+      "start": 63.464
+    },
+    {
+      "end": 67.305,
+      "english": "destroying a tiger as the fifth, the brahmin proceeds untroubled.",
+      "id": "dhp295:3",
+      "pali": "Veyagghapañcamaṁ hantvā,",
+      "start": 65.654
+    },
+    {
+      "end": 69.037,
+      "english": "",
+      "id": "dhp295:4",
+      "pali": "anīgho yāti brāhmaṇo.",
+      "start": 67.603
+    },
+    {
+      "end": 71.634,
+      "english": "",
+      "id": "dhp296:0",
+      "pali": "Dārusākaṭikaputtavatthu",
+      "start": 69.761
+    },
+    {
+      "end": 74.119,
+      "english": "Gotama’s disciples always awake to a good wakening,",
+      "id": "dhp296:1",
+      "pali": "Suppabuddhaṁ pabujjhanti,",
+      "start": 72.321
+    },
+    {
+      "end": 75.709,
+      "english": "",
+      "id": "dhp296:2",
+      "pali": "sadā gotamasāvakā;",
+      "start": 74.289
+    },
+    {
+      "end": 77.815,
+      "english": "those who day and night constantly have mindfulness of the Buddha.",
+      "id": "dhp296:3",
+      "pali": "Yesaṁ divā ca ratto ca,",
+      "start": 76.158
+    },
+    {
+      "end": 79.691,
+      "english": "",
+      "id": "dhp296:4",
+      "pali": "niccaṁ buddhagatā sati.",
+      "start": 78.072
+    },
+    {
+      "end": 82.072,
+      "english": "Gotama’s disciples always awake to a good wakening,",
+      "id": "dhp297:1",
+      "pali": "Suppabuddhaṁ pabujjhanti,",
+      "start": 80.276
+    },
+    {
+      "end": 83.622,
+      "english": "",
+      "id": "dhp297:2",
+      "pali": "sadā gotamasāvakā;",
+      "start": 82.213
+    },
+    {
+      "end": 85.677,
+      "english": "those who day and night constantly have mindfulness of the Dhamma.",
+      "id": "dhp297:3",
+      "pali": "Yesaṁ divā ca ratto ca,",
+      "start": 84.041
+    },
+    {
+      "end": 87.529,
+      "english": "",
+      "id": "dhp297:4",
+      "pali": "niccaṁ dhammagatā sati.",
+      "start": 85.915
+    },
+    {
+      "end": 89.846,
+      "english": "Gotama’s disciples always awake to a good wakening,",
+      "id": "dhp298:1",
+      "pali": "Suppabuddhaṁ pabujjhanti,",
+      "start": 88.054
+    },
+    {
+      "end": 91.35,
+      "english": "",
+      "id": "dhp298:2",
+      "pali": "sadā gotamasāvakā;",
+      "start": 89.846
+    },
+    {
+      "end": 93.398,
+      "english": "those who day and night constantly have mindfulness of the Saṅgha.",
+      "id": "dhp298:3",
+      "pali": "Yesaṁ divā ca ratto ca,",
+      "start": 91.774
+    },
+    {
+      "end": 95.235,
+      "english": "",
+      "id": "dhp298:4",
+      "pali": "niccaṁ saṅghagatā sati.",
+      "start": 93.635
+    },
+    {
+      "end": 97.541,
+      "english": "Gotama’s disciples always awake to a good wakening,",
+      "id": "dhp299:1",
+      "pali": "Suppabuddhaṁ pabujjhanti,",
+      "start": 95.763
+    },
+    {
+      "end": 99.033,
+      "english": "",
+      "id": "dhp299:2",
+      "pali": "sadā gotamasāvakā;",
+      "start": 97.541
+    },
+    {
+      "end": 101.077,
+      "english": "those who day and night constantly have mindfulness of the body.",
+      "id": "dhp299:3",
+      "pali": "Yesaṁ divā ca ratto ca,",
+      "start": 99.458
+    },
+    {
+      "end": 102.859,
+      "english": "",
+      "id": "dhp299:4",
+      "pali": "niccaṁ kāyagatā sati.",
+      "start": 101.317
+    },
+    {
+      "end": 105.167,
+      "english": "Gotama’s disciples always awake to a good wakening,",
+      "id": "dhp300:1",
+      "pali": "Suppabuddhaṁ pabujjhanti,",
+      "start": 103.392
+    },
+    {
+      "end": 106.659,
+      "english": "",
+      "id": "dhp300:2",
+      "pali": "sadā gotamasāvakā;",
+      "start": 105.167
+    },
+    {
+      "end": 108.698,
+      "english": "those who day and night have a mind that delights in non-violence.",
+      "id": "dhp300:3",
+      "pali": "Yesaṁ divā ca ratto ca,",
+      "start": 107.08
+    },
+    {
+      "end": 110.315,
+      "english": "",
+      "id": "dhp300:4",
+      "pali": "ahiṁsāya rato mano.",
+      "start": 108.98
+    },
+    {
+      "end": 113.066,
+      "english": "Gotama’s disciples always awake to a good wakening,",
+      "id": "dhp301:1",
+      "pali": "Suppabuddhaṁ pabujjhanti,",
+      "start": 110.945
+    },
+    {
+      "end": 114.943,
+      "english": "",
+      "id": "dhp301:2",
+      "pali": "sadā gotamasāvakā;",
+      "start": 113.403
+    },
+    {
+      "end": 117.314,
+      "english": "those who day and night have a mind that delights in cultivation.",
+      "id": "dhp301:3",
+      "pali": "Yesaṁ divā ca ratto ca,",
+      "start": 115.518
+    },
+    {
+      "end": 119.08,
+      "english": "",
+      "id": "dhp301:4",
+      "pali": "bhāvanāya rato mano.",
+      "start": 117.646
+    },
+    {
+      "end": 121.596,
+      "english": "",
+      "id": "dhp302:0",
+      "pali": "Vajjiputtakabhikkhuvatthu",
+      "start": 119.744
+    },
+    {
+      "end": 124.192,
+      "english": "The going forth is hard, it is hard to find delight (therein), (but) it is (also) hard to dwell in households that are suffering,",
+      "id": "dhp302:1",
+      "pali": "Duppabbajjaṁ durabhiramaṁ,",
+      "start": 122.312
+    },
+    {
+      "end": 126.109,
+      "english": "",
+      "id": "dhp302:2",
+      "pali": "Durāvāsā gharā dukhā;",
+      "start": 124.518
+    },
+    {
+      "end": 128.391,
+      "english": "dwelling together with those different is suffering, travellers (in the round of births) are affected by suffering,",
+      "id": "dhp302:3",
+      "pali": "Dukkhosamānasaṁvāso,",
+      "start": 126.69
+    },
+    {
+      "end": 130.199,
+      "english": "",
+      "id": "dhp302:4",
+      "pali": "Dukkhānupatitaddhagū;",
+      "start": 128.69
+    },
+    {
+      "end": 132.467,
+      "english": "therefore do not be a traveller, do not be affected by suffering.",
+      "id": "dhp302:5",
+      "pali": "Tasmā na caddhagū siyā,",
+      "start": 130.817
+    },
+    {
+      "end": 134.496,
+      "english": "",
+      "id": "dhp302:6",
+      "pali": "Na ca dukkhānupatito siyā.",
+      "start": 132.82
+    },
+    {
+      "end": 136.588,
+      "english": "",
+      "id": "dhp303:0",
+      "pali": "Cittagahapativatthu",
+      "start": 135.213
+    },
+    {
+      "end": 138.983,
+      "english": "The faithful one who is endowed with virtue, and has wealth and fame,",
+      "id": "dhp303:1",
+      "pali": "Saddho sīlena sampanno,",
+      "start": 137.147
+    },
+    {
+      "end": 140.782,
+      "english": "",
+      "id": "dhp303:2",
+      "pali": "yasobhogasamappito;",
+      "start": 139.308
+    },
+    {
+      "end": 142.959,
+      "english": "whatever district he resorts to, right there and then he is worshipped.",
+      "id": "dhp303:3",
+      "pali": "Yaṁ yaṁ padesaṁ bhajati,",
+      "start": 141.31
+    },
+    {
+      "end": 144.827,
+      "english": "",
+      "id": "dhp303:4",
+      "pali": "tattha tattheva pūjito.",
+      "start": 143.372
+    },
+    {
+      "end": 146.818,
+      "english": "",
+      "id": "dhp304:0",
+      "pali": "Cūḷasubhaddāvatthu",
+      "start": 145.422
+    },
+    {
+      "end": 149.157,
+      "english": "The good are visible from far, like a mountain covered in snow,",
+      "id": "dhp304:1",
+      "pali": "Dūre santo pakāsenti,",
+      "start": 147.318
+    },
+    {
+      "end": 150.836,
+      "english": "",
+      "id": "dhp304:2",
+      "pali": "himavantova pabbato;",
+      "start": 149.447
+    },
+    {
+      "end": 152.974,
+      "english": "(but) the wicked are not seen here, just like arrows shot in the night.",
+      "id": "dhp304:3",
+      "pali": "Asantettha na dissanti,",
+      "start": 151.357
+    },
+    {
+      "end": 154.96,
+      "english": "",
+      "id": "dhp304:4",
+      "pali": "rattiṁ khittā yathā sarā.",
+      "start": 153.277
+    },
+    {
+      "end": 157.217,
+      "english": "",
+      "id": "dhp305:0",
+      "pali": "Ekavihārittheravatthu",
+      "start": 155.502
+    },
+    {
+      "end": 159.321,
+      "english": "Sitting alone, lying down alone, walking alone, diligent,",
+      "id": "dhp305:1",
+      "pali": "Ekāsanaṁ ekaseyyaṁ,",
+      "start": 157.705
+    },
+    {
+      "end": 160.948,
+      "english": "",
+      "id": "dhp305:2",
+      "pali": "eko caramatandito;",
+      "start": 159.658
+    },
+    {
+      "end": 162.946,
+      "english": "the solitary one who trains himself will delight in the edge of a forest.",
+      "id": "dhp305:3",
+      "pali": "Eko damayamattānaṁ,",
+      "start": 161.508
+    },
+    {
+      "end": 164.538,
+      "english": "",
+      "id": "dhp305:4",
+      "pali": "vanante ramito siyā.",
+      "start": 163.185
+    },
+    {
+      "end": 167.203,
+      "english": "The Miscellaneous Chapter, the Twenty-First",
+      "id": "dhp305:5",
+      "pali": "Pakiṇṇakavaggo ekavīsatimo.",
+      "start": 165.106
+    }
+  ]
+}

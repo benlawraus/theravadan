@@ -1,0 +1,543 @@
+{
+  "audio_duration": 116.0,
+  "screens": [
+    {
+      "end": 4.549,
+      "segments": [
+        "dhp90:0.1",
+        "dhp90:0.2",
+        "dhp90:0.3"
+      ],
+      "start": 0.0
+    },
+    {
+      "end": 14.376,
+      "segments": [
+        "dhp90:0.4",
+        "dhp90:1",
+        "dhp90:2",
+        "dhp90:3",
+        "dhp90:4"
+      ],
+      "start": 4.549
+    },
+    {
+      "end": 24.384,
+      "segments": [
+        "dhp91:0",
+        "dhp91:1",
+        "dhp91:2",
+        "dhp91:3",
+        "dhp91:4"
+      ],
+      "start": 14.376
+    },
+    {
+      "end": 38.327,
+      "segments": [
+        "dhp92:0",
+        "dhp92:1",
+        "dhp92:2",
+        "dhp92:3",
+        "dhp92:4",
+        "dhp92:5",
+        "dhp92:6"
+      ],
+      "start": 24.384
+    },
+    {
+      "end": 51.507,
+      "segments": [
+        "dhp93:0",
+        "dhp93:1",
+        "dhp93:2",
+        "dhp93:3",
+        "dhp93:4",
+        "dhp93:5",
+        "dhp93:6"
+      ],
+      "start": 38.327
+    },
+    {
+      "end": 63.387,
+      "segments": [
+        "dhp94:0",
+        "dhp94:1",
+        "dhp94:2",
+        "dhp94:3",
+        "dhp94:4"
+      ],
+      "start": 51.507
+    },
+    {
+      "end": 74.049,
+      "segments": [
+        "dhp95:0",
+        "dhp95:1",
+        "dhp95:2",
+        "dhp95:3",
+        "dhp95:4"
+      ],
+      "start": 63.387
+    },
+    {
+      "end": 84.86,
+      "segments": [
+        "dhp96:0",
+        "dhp96:1",
+        "dhp96:2",
+        "dhp96:3",
+        "dhp96:4"
+      ],
+      "start": 74.049
+    },
+    {
+      "end": 94.81,
+      "segments": [
+        "dhp97:0",
+        "dhp97:1",
+        "dhp97:2",
+        "dhp97:3",
+        "dhp97:4"
+      ],
+      "start": 84.86
+    },
+    {
+      "end": 105.153,
+      "segments": [
+        "dhp98:0",
+        "dhp98:1",
+        "dhp98:2",
+        "dhp98:3",
+        "dhp98:4"
+      ],
+      "start": 94.81
+    },
+    {
+      "end": 113.937,
+      "segments": [
+        "dhp99:0",
+        "dhp99:1",
+        "dhp99:2",
+        "dhp99:3",
+        "dhp99:4"
+      ],
+      "start": 105.153
+    },
+    {
+      "end": 116.0,
+      "segments": [
+        "dhp99:5"
+      ],
+      "start": 113.937
+    }
+  ],
+  "segments": [
+    {
+      "end": 1.277,
+      "english": "",
+      "id": "dhp90:0.1",
+      "pali": "Khuddakanikāya",
+      "start": 0.137
+    },
+    {
+      "end": 2.652,
+      "english": "",
+      "id": "dhp90:0.2",
+      "pali": "Dhammapada",
+      "start": 1.882
+    },
+    {
+      "end": 4.281,
+      "english": "The Chapter about the Arahats",
+      "id": "dhp90:0.3",
+      "pali": "Arahantavagga",
+      "start": 3.289
+    },
+    {
+      "end": 6.22,
+      "english": "",
+      "id": "dhp90:0.4",
+      "pali": "Jīvakapañhavatthu",
+      "start": 4.816
+    },
+    {
+      "end": 8.446,
+      "english": "For the one who has reached his goal, who grieves not, being released on all sides,",
+      "id": "dhp90:1",
+      "pali": "Gataddhino visokassa,",
+      "start": 6.803
+    },
+    {
+      "end": 10.341,
+      "english": "",
+      "id": "dhp90:2",
+      "pali": "vippamuttassa sabbadhi;",
+      "start": 8.694
+    },
+    {
+      "end": 12.371,
+      "english": "who has abandoned all the knots, no consuming fever is found.",
+      "id": "dhp90:3",
+      "pali": "Sabbaganthappahīnassa,",
+      "start": 10.77
+    },
+    {
+      "end": 14.067,
+      "english": "",
+      "id": "dhp90:4",
+      "pali": "pariḷāho na vijjati.",
+      "start": 12.651
+    },
+    {
+      "end": 16.42,
+      "english": "",
+      "id": "dhp91:0",
+      "pali": "Mahākassapattheravatthu",
+      "start": 14.685
+    },
+    {
+      "end": 18.536,
+      "english": "The mindful ones who are striving do not delight in a dwelling,",
+      "id": "dhp91:1",
+      "pali": "Uyyuñjanti satīmanto,",
+      "start": 16.951
+    },
+    {
+      "end": 20.236,
+      "english": "",
+      "id": "dhp91:2",
+      "pali": "na nikete ramanti te;",
+      "start": 18.782
+    },
+    {
+      "end": 22.372,
+      "english": "like geese who abandon a lake, they abandon fondness for homes.",
+      "id": "dhp91:3",
+      "pali": "Haṁsāva pallalaṁ hitvā,",
+      "start": 20.682
+    },
+    {
+      "end": 24.111,
+      "english": "",
+      "id": "dhp91:4",
+      "pali": "okamokaṁ jahanti te.",
+      "start": 22.652
+    },
+    {
+      "end": 26.46,
+      "english": "",
+      "id": "dhp92:0",
+      "pali": "Belaṭṭhasīsattheravatthu",
+      "start": 24.656
+    },
+    {
+      "end": 28.718,
+      "english": "For those who have no stores, those who comprehend food aright,",
+      "id": "dhp92:1",
+      "pali": "Yesaṁ sannicayo natthi,",
+      "start": 26.954
+    },
+    {
+      "end": 30.416,
+      "english": "",
+      "id": "dhp92:2",
+      "pali": "ye pariññātabhojanā;",
+      "start": 28.95
+    },
+    {
+      "end": 32.424,
+      "english": "for those whose resort is the liberation that is empty or signless,",
+      "id": "dhp92:3",
+      "pali": "Suññato animitto ca,",
+      "start": 30.85
+    },
+    {
+      "end": 34.361,
+      "english": "",
+      "id": "dhp92:4",
+      "pali": "vimokkho yesaṁ gocaro;",
+      "start": 32.642
+    },
+    {
+      "end": 36.34,
+      "english": "like the birds in the sky, their track is hard to find.",
+      "id": "dhp92:5",
+      "pali": "Ākāseva sakuntānaṁ,",
+      "start": 34.802
+    },
+    {
+      "end": 38.049,
+      "english": "",
+      "id": "dhp92:6",
+      "pali": "gati tesaṁ durannayā.",
+      "start": 36.561
+    },
+    {
+      "end": 39.986,
+      "english": "",
+      "id": "dhp93:0",
+      "pali": "Anuruddhattheravatthu",
+      "start": 38.604
+    },
+    {
+      "end": 42.094,
+      "english": "For him whose pollutants are destroyed, who is not dependent on the foods,",
+      "id": "dhp93:1",
+      "pali": "Yassāsavā parikkhīṇā,",
+      "start": 40.48
+    },
+    {
+      "end": 43.79,
+      "english": "",
+      "id": "dhp93:2",
+      "pali": "āhāre ca anissito;",
+      "start": 42.365
+    },
+    {
+      "end": 45.775,
+      "english": "for him whose resort is the liberation that is empty or signless,",
+      "id": "dhp93:3",
+      "pali": "Suññato animitto ca,",
+      "start": 44.222
+    },
+    {
+      "end": 47.615,
+      "english": "",
+      "id": "dhp93:4",
+      "pali": "vimokkho yassa gocaro;",
+      "start": 46.009
+    },
+    {
+      "end": 49.578,
+      "english": "like the birds in the sky, his footprint is hard to find.",
+      "id": "dhp93:5",
+      "pali": "Ākāseva sakuntānaṁ,",
+      "start": 48.039
+    },
+    {
+      "end": 51.263,
+      "english": "",
+      "id": "dhp93:6",
+      "pali": "padaṁ tassa durannayaṁ.",
+      "start": 49.841
+    },
+    {
+      "end": 53.58,
+      "english": "",
+      "id": "dhp94:0",
+      "pali": "Mahākaccāyanattheravatthu",
+      "start": 51.751
+    },
+    {
+      "end": 56.096,
+      "english": "For the one whose senses are stilled,",
+      "id": "dhp94:1",
+      "pali": "Yassindriyāni samathaṅgatāni,",
+      "start": 54.078
+    },
+    {
+      "end": 58.486,
+      "english": "like horses well-trained by their charioteer,",
+      "id": "dhp94:2",
+      "pali": "Assā yathā sārathinā sudantā;",
+      "start": 56.402
+    },
+    {
+      "end": 60.764,
+      "english": "who has abandoned conceit, who is without pollutants –",
+      "id": "dhp94:3",
+      "pali": "Pahīnamānassa anāsavassa,",
+      "start": 58.961
+    },
+    {
+      "end": 63.157,
+      "english": "even the gods envy such a one.",
+      "id": "dhp94:4",
+      "pali": "Devāpi tassa pihayanti tādino.",
+      "start": 61.024
+    },
+    {
+      "end": 65.219,
+      "english": "",
+      "id": "dhp95:0",
+      "pali": "Sāriputtattheravatthu",
+      "start": 63.617
+    },
+    {
+      "end": 67.436,
+      "english": "One untroubled just like the earth,",
+      "id": "dhp95:1",
+      "pali": "Pathavisamo no virujjhati,",
+      "start": 65.764
+    },
+    {
+      "end": 69.66,
+      "english": "steadfast just like a city-post,",
+      "id": "dhp95:2",
+      "pali": "Indakhilupamo tādi subbato;",
+      "start": 67.751
+    },
+    {
+      "end": 71.732,
+      "english": "like a lake mud-free –",
+      "id": "dhp95:3",
+      "pali": "Rahadova apetakaddamo,",
+      "start": 70.083
+    },
+    {
+      "end": 73.811,
+      "english": "such a one continues not in births and deaths.",
+      "id": "dhp95:4",
+      "pali": "Saṁsārā na bhavanti tādino.",
+      "start": 71.97
+    },
+    {
+      "end": 76.945,
+      "english": "",
+      "id": "dhp96:0",
+      "pali": "Kosambivāsitissattherasāmaṇeravatthu",
+      "start": 74.287
+    },
+    {
+      "end": 79.112,
+      "english": "His mind is calm, his speech and his actions are also calm,",
+      "id": "dhp96:1",
+      "pali": "Santaṁ tassa manaṁ hoti,",
+      "start": 77.413
+    },
+    {
+      "end": 81.03,
+      "english": "",
+      "id": "dhp96:2",
+      "pali": "santā vācā ca kamma ca;",
+      "start": 79.332
+    },
+    {
+      "end": 83.01,
+      "english": "liberated by right knowledge, such a one is (truly) peaceful.",
+      "id": "dhp96:3",
+      "pali": "Sammadaññāvimuttassa,",
+      "start": 81.414
+    },
+    {
+      "end": 84.623,
+      "english": "",
+      "id": "dhp96:4",
+      "pali": "upasantassa tādino.",
+      "start": 83.261
+    },
+    {
+      "end": 86.7,
+      "english": "",
+      "id": "dhp97:0",
+      "pali": "Sāriputtattheravatthu",
+      "start": 85.097
+    },
+    {
+      "end": 88.838,
+      "english": "The person who is beyond (mere) faith, who knows that which is unmade, who has cut off (rebirth-)linking,",
+      "id": "dhp97:1",
+      "pali": "Assaddho akataññū ca,",
+      "start": 87.201
+    },
+    {
+      "end": 90.798,
+      "english": "",
+      "id": "dhp97:2",
+      "pali": "sandhicchedo ca yo naro;",
+      "start": 89.089
+    },
+    {
+      "end": 92.817,
+      "english": "who has destroyed the occasion, who has thrown out hope and desire, is surely the person supreme.",
+      "id": "dhp97:3",
+      "pali": "Hatāvakāso vantāso,",
+      "start": 91.19
+    },
+    {
+      "end": 94.574,
+      "english": "",
+      "id": "dhp97:4",
+      "pali": "sa ve uttamaporiso.",
+      "start": 93.035
+    },
+    {
+      "end": 97.023,
+      "english": "",
+      "id": "dhp98:0",
+      "pali": "Khadiravaniyarevatattheravatthu",
+      "start": 95.046
+    },
+    {
+      "end": 99.151,
+      "english": "Whether in the village or wilds, whether on low or on high ground,",
+      "id": "dhp98:1",
+      "pali": "Gāme vā yadi vāraññe,",
+      "start": 97.509
+    },
+    {
+      "end": 100.969,
+      "english": "",
+      "id": "dhp98:2",
+      "pali": "Ninne vā yadi vā thale;",
+      "start": 99.394
+    },
+    {
+      "end": 103.108,
+      "english": "wherever the Arahats live, that ground is (surely) delightful.",
+      "id": "dhp98:3",
+      "pali": "Yattha arahanto viharanti,",
+      "start": 101.332
+    },
+    {
+      "end": 104.913,
+      "english": "",
+      "id": "dhp98:4",
+      "pali": "Taṁ bhūmirāmaṇeyyakaṁ.",
+      "start": 103.369
+    },
+    {
+      "end": 106.607,
+      "english": "",
+      "id": "dhp99:0",
+      "pali": "Aññataraitthivatthu",
+      "start": 105.392
+    },
+    {
+      "end": 108.628,
+      "english": "The delightful wildernesses where the people do not delight,",
+      "id": "dhp99:1",
+      "pali": "Ramaṇīyāni araññāni,",
+      "start": 107.109
+    },
+    {
+      "end": 110.181,
+      "english": "",
+      "id": "dhp99:2",
+      "pali": "yattha na ramatī jano;",
+      "start": 108.836
+    },
+    {
+      "end": 112.092,
+      "english": "those without passion will take delight, (but) not those who seek sense pleasures.",
+      "id": "dhp99:3",
+      "pali": "Vītarāgā ramissanti,",
+      "start": 110.539
+    },
+    {
+      "end": 113.728,
+      "english": "",
+      "id": "dhp99:4",
+      "pali": "na te kāmagavesino.",
+      "start": 112.325
+    },
+    {
+      "end": 115.673,
+      "english": "The Chapter about Arahats, the Seventh",
+      "id": "dhp99:5",
+      "pali": "Arahantavaggo sattamo.",
+      "start": 114.145
+    }
+  ]
+}

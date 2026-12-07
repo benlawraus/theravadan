@@ -1,0 +1,803 @@
+{
+  "audio_duration": 177.964,
+  "screens": [
+    {
+      "end": 4.878,
+      "segments": [
+        "dhp100:0.1",
+        "dhp100:0.2",
+        "dhp100:0.3"
+      ],
+      "start": 0.0
+    },
+    {
+      "end": 15.976,
+      "segments": [
+        "dhp100:0.4",
+        "dhp100:1",
+        "dhp100:2",
+        "dhp100:3",
+        "dhp100:4"
+      ],
+      "start": 4.878
+    },
+    {
+      "end": 26.856,
+      "segments": [
+        "dhp101:0",
+        "dhp101:1",
+        "dhp101:2",
+        "dhp101:3",
+        "dhp101:4"
+      ],
+      "start": 15.976
+    },
+    {
+      "end": 37.139,
+      "segments": [
+        "dhp102:0",
+        "dhp102:1",
+        "dhp102:2",
+        "dhp102:3",
+        "dhp102:4"
+      ],
+      "start": 26.856
+    },
+    {
+      "end": 45.321,
+      "segments": [
+        "dhp103:1",
+        "dhp103:2",
+        "dhp103:3",
+        "dhp103:4"
+      ],
+      "start": 37.139
+    },
+    {
+      "end": 55.543,
+      "segments": [
+        "dhp104:0",
+        "dhp104:1",
+        "dhp104:2",
+        "dhp104:3",
+        "dhp104:4"
+      ],
+      "start": 45.321
+    },
+    {
+      "end": 63.166,
+      "segments": [
+        "dhp105:1",
+        "dhp105:2",
+        "dhp105:3",
+        "dhp105:4"
+      ],
+      "start": 55.543
+    },
+    {
+      "end": 78.229,
+      "segments": [
+        "dhp106:0",
+        "dhp106:1",
+        "dhp106:2",
+        "dhp106:3",
+        "dhp106:4",
+        "dhp106:5",
+        "dhp106:6"
+      ],
+      "start": 63.166
+    },
+    {
+      "end": 92.326,
+      "segments": [
+        "dhp107:0",
+        "dhp107:1",
+        "dhp107:2",
+        "dhp107:3",
+        "dhp107:4",
+        "dhp107:5",
+        "dhp107:6"
+      ],
+      "start": 78.229
+    },
+    {
+      "end": 105.96,
+      "segments": [
+        "dhp108:0",
+        "dhp108:1",
+        "dhp108:2",
+        "dhp108:3",
+        "dhp108:4"
+      ],
+      "start": 92.326
+    },
+    {
+      "end": 115.479,
+      "segments": [
+        "dhp109:0",
+        "dhp109:1",
+        "dhp109:2",
+        "dhp109:3",
+        "dhp109:4"
+      ],
+      "start": 105.96
+    },
+    {
+      "end": 126.599,
+      "segments": [
+        "dhp110:0",
+        "dhp110:1",
+        "dhp110:2",
+        "dhp110:3",
+        "dhp110:4"
+      ],
+      "start": 115.479
+    },
+    {
+      "end": 136.992,
+      "segments": [
+        "dhp111:0",
+        "dhp111:1",
+        "dhp111:2",
+        "dhp111:3",
+        "dhp111:4"
+      ],
+      "start": 126.599
+    },
+    {
+      "end": 146.908,
+      "segments": [
+        "dhp112:0",
+        "dhp112:1",
+        "dhp112:2",
+        "dhp112:3",
+        "dhp112:4"
+      ],
+      "start": 136.992
+    },
+    {
+      "end": 156.333,
+      "segments": [
+        "dhp113:0",
+        "dhp113:1",
+        "dhp113:2",
+        "dhp113:3",
+        "dhp113:4"
+      ],
+      "start": 146.908
+    },
+    {
+      "end": 165.603,
+      "segments": [
+        "dhp114:0",
+        "dhp114:1",
+        "dhp114:2",
+        "dhp114:3",
+        "dhp114:4"
+      ],
+      "start": 156.333
+    },
+    {
+      "end": 175.544,
+      "segments": [
+        "dhp115:0",
+        "dhp115:1",
+        "dhp115:2",
+        "dhp115:3",
+        "dhp115:4"
+      ],
+      "start": 165.603
+    },
+    {
+      "end": 177.964,
+      "segments": [
+        "dhp115:5"
+      ],
+      "start": 175.544
+    }
+  ],
+  "segments": [
+    {
+      "end": 1.214,
+      "english": "",
+      "id": "dhp100:0.1",
+      "pali": "Khuddakanikāya",
+      "start": 0.0
+    },
+    {
+      "end": 2.69,
+      "english": "",
+      "id": "dhp100:0.2",
+      "pali": "Dhammapada",
+      "start": 1.84
+    },
+    {
+      "end": 4.452,
+      "english": "The Chapter about the Thousands",
+      "id": "dhp100:0.3",
+      "pali": "Sahassavagga",
+      "start": 3.384
+    },
+    {
+      "end": 7.409,
+      "english": "",
+      "id": "dhp100:0.4",
+      "pali": "Tambadāṭhikacoraghātakavatthu",
+      "start": 5.304
+    },
+    {
+      "end": 9.806,
+      "english": "Though there are a thousand sayings consisting of useless words,",
+      "id": "dhp100:1",
+      "pali": "Sahassamapi ce vācā,",
+      "start": 8.25
+    },
+    {
+      "end": 11.383,
+      "english": "",
+      "id": "dhp100:2",
+      "pali": "anatthapadasaṁhitā;",
+      "start": 10.182
+    },
+    {
+      "end": 13.619,
+      "english": "better is one useful word hearing which one is brought to peace.",
+      "id": "dhp100:3",
+      "pali": "Ekaṁ atthapadaṁ seyyo,",
+      "start": 11.839
+    },
+    {
+      "end": 15.557,
+      "english": "",
+      "id": "dhp100:4",
+      "pali": "yaṁ sutvā upasammati.",
+      "start": 13.926
+    },
+    {
+      "end": 18.594,
+      "english": "",
+      "id": "dhp101:0",
+      "pali": "Bāhiyadārucīriyattheravatthu",
+      "start": 16.396
+    },
+    {
+      "end": 20.885,
+      "english": "Though there are a thousand verses consisting of useless words,",
+      "id": "dhp101:1",
+      "pali": "Sahassamapi ce gāthā,",
+      "start": 19.341
+    },
+    {
+      "end": 22.378,
+      "english": "",
+      "id": "dhp101:2",
+      "pali": "anatthapadasaṁhitā;",
+      "start": 21.225
+    },
+    {
+      "end": 24.554,
+      "english": "better is one word of a verse hearing which one is brought to peace.",
+      "id": "dhp101:3",
+      "pali": "Ekaṁ gāthāpadaṁ seyyo,",
+      "start": 22.911
+    },
+    {
+      "end": 26.431,
+      "english": "",
+      "id": "dhp101:4",
+      "pali": "yaṁ sutvā upasammati.",
+      "start": 24.84
+    },
+    {
+      "end": 28.944,
+      "english": "",
+      "id": "dhp102:0",
+      "pali": "Kuṇḍalakesitherīvatthu",
+      "start": 27.28
+    },
+    {
+      "end": 31.4,
+      "english": "One may speak a hundred verses consisting of useless words,",
+      "id": "dhp102:1",
+      "pali": "Yo ca gāthā sataṁ bhāse,",
+      "start": 29.574
+    },
+    {
+      "end": 32.855,
+      "english": "",
+      "id": "dhp102:2",
+      "pali": "anatthapadasaṁhitā;",
+      "start": 31.706
+    },
+    {
+      "end": 34.915,
+      "english": "better is one verse of Dhamma, hearing which one is brought to peace.",
+      "id": "dhp102:3",
+      "pali": "Ekaṁ dhammapadaṁ seyyo,",
+      "start": 33.316
+    },
+    {
+      "end": 36.754,
+      "english": "",
+      "id": "dhp102:4",
+      "pali": "yaṁ sutvā upasammati.",
+      "start": 35.168
+    },
+    {
+      "end": 39.365,
+      "english": "One may conquer a thousand men a thousand times in a battle,",
+      "id": "dhp103:1",
+      "pali": "Yo sahassaṁ sahassena,",
+      "start": 37.525
+    },
+    {
+      "end": 41.229,
+      "english": "",
+      "id": "dhp103:2",
+      "pali": "saṅgāme mānuse jine;",
+      "start": 39.635
+    },
+    {
+      "end": 43.206,
+      "english": "but having conquered one’s own self, one would surely be supreme in battle.",
+      "id": "dhp103:3",
+      "pali": "Ekañca jeyyamattānaṁ,",
+      "start": 41.666
+    },
+    {
+      "end": 44.986,
+      "english": "",
+      "id": "dhp103:4",
+      "pali": "sa ve saṅgāmajuttamo.",
+      "start": 43.417
+    },
+    {
+      "end": 47.536,
+      "english": "",
+      "id": "dhp104:0",
+      "pali": "Anatthapucchakabrāhmaṇavatthu",
+      "start": 45.656
+    },
+    {
+      "end": 49.698,
+      "english": "Conquest over self is better than that over other people,",
+      "id": "dhp104:1",
+      "pali": "Attā have jitaṁ seyyo,",
+      "start": 48.148
+    },
+    {
+      "end": 51.435,
+      "english": "",
+      "id": "dhp104:2",
+      "pali": "yā cāyaṁ itarā pajā;",
+      "start": 49.928
+    },
+    {
+      "end": 53.452,
+      "english": "for the person who conquers himself, who lives constantly well-restrained,",
+      "id": "dhp104:3",
+      "pali": "Attadantassa posassa,",
+      "start": 51.868
+    },
+    {
+      "end": 55.263,
+      "english": "",
+      "id": "dhp104:4",
+      "pali": "niccaṁ saññatacārino.",
+      "start": 53.691
+    },
+    {
+      "end": 57.614,
+      "english": "neither gods, nor gandhabbas, nor Māra together with Brahmās,",
+      "id": "dhp105:1",
+      "pali": "Neva devo na gandhabbo,",
+      "start": 55.824
+    },
+    {
+      "end": 59.251,
+      "english": "",
+      "id": "dhp105:2",
+      "pali": "na māro saha brahmunā;",
+      "start": 57.849
+    },
+    {
+      "end": 61.232,
+      "english": "can turn conquest into defeat for a person who is like this.",
+      "id": "dhp105:3",
+      "pali": "Jitaṁ apajitaṁ kayirā,",
+      "start": 59.609
+    },
+    {
+      "end": 62.932,
+      "english": "",
+      "id": "dhp105:4",
+      "pali": "tathārūpassa jantuno.",
+      "start": 61.516
+    },
+    {
+      "end": 66.662,
+      "english": "",
+      "id": "dhp106:0",
+      "pali": "Sāriputtattherassa mātulabrāhmaṇavatthu",
+      "start": 63.401
+    },
+    {
+      "end": 69.042,
+      "english": "One might give alms impartially with a thousand (coins of money) month by month for a hundred (years);",
+      "id": "dhp106:1",
+      "pali": "Māse māse sahassena,",
+      "start": 67.248
+    },
+    {
+      "end": 70.823,
+      "english": "",
+      "id": "dhp106:2",
+      "pali": "yo yajetha sataṁ samaṁ;",
+      "start": 69.285
+    },
+    {
+      "end": 72.723,
+      "english": "and one might worship someone with developed self for a second –",
+      "id": "dhp106:3",
+      "pali": "Ekañca bhāvitattānaṁ,",
+      "start": 71.186
+    },
+    {
+      "end": 74.267,
+      "english": "",
+      "id": "dhp106:4",
+      "pali": "muhuttamapi pūjaye;",
+      "start": 72.97
+    },
+    {
+      "end": 76.098,
+      "english": "that worship is surely better than the hundred-year sacrifice.",
+      "id": "dhp106:5",
+      "pali": "Sāyeva pūjanā seyyo,",
+      "start": 74.512
+    },
+    {
+      "end": 78.004,
+      "english": "",
+      "id": "dhp106:6",
+      "pali": "yañce vassasataṁ hutaṁ.",
+      "start": 76.328
+    },
+    {
+      "end": 81.3,
+      "english": "",
+      "id": "dhp107:0",
+      "pali": "Sāriputtattherassa bhāgineyyavatthu",
+      "start": 78.454
+    },
+    {
+      "end": 83.417,
+      "english": "One person might care for the fire in the woods for a hundred years;",
+      "id": "dhp107:1",
+      "pali": "Yo ca vassasataṁ jantu,",
+      "start": 81.753
+    },
+    {
+      "end": 85.0,
+      "english": "",
+      "id": "dhp107:2",
+      "pali": "aggiṁ paricare vane;",
+      "start": 83.705
+    },
+    {
+      "end": 86.885,
+      "english": "and one might worship someone with developed self for a second –",
+      "id": "dhp107:3",
+      "pali": "Ekañca bhāvitattānaṁ,",
+      "start": 85.354
+    },
+    {
+      "end": 88.406,
+      "english": "",
+      "id": "dhp107:4",
+      "pali": "muhuttamapi pūjaye;",
+      "start": 87.122
+    },
+    {
+      "end": 90.232,
+      "english": "that worship is surely better than the hundred-year sacrifice.",
+      "id": "dhp107:5",
+      "pali": "Sāyeva pūjanā seyyo,",
+      "start": 88.665
+    },
+    {
+      "end": 92.118,
+      "english": "",
+      "id": "dhp107:6",
+      "pali": "yañce vassasataṁ hutaṁ.",
+      "start": 90.472
+    },
+    {
+      "end": 95.734,
+      "english": "",
+      "id": "dhp108:0",
+      "pali": "Sāriputtatherassa sahāyakabrāhmaṇavatthu",
+      "start": 92.534
+    },
+    {
+      "end": 98.515,
+      "english": "Whatever the alms or the sacrifice in the world",
+      "id": "dhp108:1",
+      "pali": "Yaṁ kiñci yiṭṭhaṁ va hutaṁ va loke,",
+      "start": 96.138
+    },
+    {
+      "end": 100.975,
+      "english": "the one seeking merit may give for a year,",
+      "id": "dhp108:2",
+      "pali": "Saṁvaccharaṁ yajetha puññapekkho;",
+      "start": 98.735
+    },
+    {
+      "end": 103.377,
+      "english": "all that comes not to a quarter (of the merit) –",
+      "id": "dhp108:3",
+      "pali": "Sabbampi taṁ na catubhāgameti,",
+      "start": 101.3
+    },
+    {
+      "end": 105.726,
+      "english": "better is the worship of the upright.",
+      "id": "dhp108:4",
+      "pali": "Abhivādanā ujjugatesu seyyo.",
+      "start": 103.666
+    },
+    {
+      "end": 107.828,
+      "english": "",
+      "id": "dhp109:0",
+      "pali": "Āyuvaḍḍhanakumāravatthu",
+      "start": 106.195
+    },
+    {
+      "end": 109.554,
+      "english": "For the one who is constantly worshipping honourable elders,",
+      "id": "dhp109:1",
+      "pali": "Abhivādanasīlissa,",
+      "start": 108.184
+    },
+    {
+      "end": 111.357,
+      "english": "",
+      "id": "dhp109:2",
+      "pali": "niccaṁ vuḍḍhāpacāyino;",
+      "start": 109.803
+    },
+    {
+      "end": 113.379,
+      "english": "four things increase: the length of life, beauty, happiness, and strength.",
+      "id": "dhp109:3",
+      "pali": "Cattāro dhammā vaḍḍhanti,",
+      "start": 111.704
+    },
+    {
+      "end": 115.274,
+      "english": "",
+      "id": "dhp109:4",
+      "pali": "āyu vaṇṇo sukhaṁ balaṁ.",
+      "start": 113.684
+    },
+    {
+      "end": 117.678,
+      "english": "",
+      "id": "dhp110:0",
+      "pali": "Saṅkiccasāmaṇeravatthu",
+      "start": 115.685
+    },
+    {
+      "end": 120.192,
+      "english": "One might live for a hundred years, unvirtuous and uncomposed,",
+      "id": "dhp110:1",
+      "pali": "Yo ca vassasataṁ jīve,",
+      "start": 118.466
+    },
+    {
+      "end": 122.134,
+      "english": "",
+      "id": "dhp110:2",
+      "pali": "dussīlo asamāhito;",
+      "start": 120.543
+    },
+    {
+      "end": 124.262,
+      "english": "(but) a life of one day is better, for one with virtue and meditation.",
+      "id": "dhp110:3",
+      "pali": "Ekāhaṁ jīvitaṁ seyyo,",
+      "start": 122.608
+    },
+    {
+      "end": 126.131,
+      "english": "",
+      "id": "dhp110:4",
+      "pali": "sīlavantassa jhāyino.",
+      "start": 124.569
+    },
+    {
+      "end": 128.863,
+      "english": "",
+      "id": "dhp111:0",
+      "pali": "Khāṇukoṇḍaññattheravatthu",
+      "start": 127.068
+    },
+    {
+      "end": 131.037,
+      "english": "One might live for a hundred years, lacking in wisdom and uncomposed,",
+      "id": "dhp111:1",
+      "pali": "Yo ca vassasataṁ jīve,",
+      "start": 129.455
+    },
+    {
+      "end": 132.891,
+      "english": "",
+      "id": "dhp111:2",
+      "pali": "duppañño asamāhito;",
+      "start": 131.325
+    },
+    {
+      "end": 134.89,
+      "english": "(but) a life of one day is better, for one endowed with wisdom and meditation.",
+      "id": "dhp111:3",
+      "pali": "Ekāhaṁ jīvitaṁ seyyo,",
+      "start": 133.329
+    },
+    {
+      "end": 136.699,
+      "english": "",
+      "id": "dhp111:4",
+      "pali": "paññavantassa jhāyino.",
+      "start": 135.253
+    },
+    {
+      "end": 138.93,
+      "english": "",
+      "id": "dhp112:0",
+      "pali": "Sabbadāsattheravatthu",
+      "start": 137.285
+    },
+    {
+      "end": 141.052,
+      "english": "One might live for a hundred years, indolent, with less energy,",
+      "id": "dhp112:1",
+      "pali": "Yo ca vassasataṁ jīve,",
+      "start": 139.459
+    },
+    {
+      "end": 142.744,
+      "english": "",
+      "id": "dhp112:2",
+      "pali": "kusīto hīnavīriyo;",
+      "start": 141.398
+    },
+    {
+      "end": 144.776,
+      "english": "(but) a life of one day is better, for one with energy set up and firm.",
+      "id": "dhp112:3",
+      "pali": "Ekāhaṁ jīvitaṁ seyyo,",
+      "start": 143.215
+    },
+    {
+      "end": 146.63,
+      "english": "",
+      "id": "dhp112:4",
+      "pali": "vīriyamārabhato daḷhaṁ.",
+      "start": 145.047
+    },
+    {
+      "end": 148.66,
+      "english": "",
+      "id": "dhp113:0",
+      "pali": "Paṭācārātherīvatthu",
+      "start": 147.186
+    },
+    {
+      "end": 150.705,
+      "english": "One might live for a hundred years without seeing rise and fall,",
+      "id": "dhp113:1",
+      "pali": "Yo ca vassasataṁ jīve,",
+      "start": 149.13
+    },
+    {
+      "end": 152.426,
+      "english": "",
+      "id": "dhp113:2",
+      "pali": "apassaṁ udayabbayaṁ;",
+      "start": 151.034
+    },
+    {
+      "end": 154.404,
+      "english": "(but) a life of one day is better (for the one) seeing rise and fall.",
+      "id": "dhp113:3",
+      "pali": "Ekāhaṁ jīvitaṁ seyyo,",
+      "start": 152.852
+    },
+    {
+      "end": 156.104,
+      "english": "",
+      "id": "dhp113:4",
+      "pali": "passato udayabbayaṁ.",
+      "start": 154.739
+    },
+    {
+      "end": 157.85,
+      "english": "",
+      "id": "dhp114:0",
+      "pali": "Kisāgotamīvatthu",
+      "start": 156.562
+    },
+    {
+      "end": 159.878,
+      "english": "One might live for a hundred years without seeing the deathless state,",
+      "id": "dhp114:1",
+      "pali": "Yo ca vassasataṁ jīve,",
+      "start": 158.285
+    },
+    {
+      "end": 161.685,
+      "english": "",
+      "id": "dhp114:2",
+      "pali": "apassaṁ amataṁ padaṁ;",
+      "start": 160.233
+    },
+    {
+      "end": 163.666,
+      "english": "(but) a life of one day is better (for one) seeing the deathless state.",
+      "id": "dhp114:3",
+      "pali": "Ekāhaṁ jīvitaṁ seyyo,",
+      "start": 162.122
+    },
+    {
+      "end": 165.4,
+      "english": "",
+      "id": "dhp114:4",
+      "pali": "passato amataṁ padaṁ.",
+      "start": 163.991
+    },
+    {
+      "end": 167.451,
+      "english": "",
+      "id": "dhp115:0",
+      "pali": "Bahuputtikattherīvatthu",
+      "start": 165.806
+    },
+    {
+      "end": 169.479,
+      "english": "One might live for a hundred years without seeing the supreme state,",
+      "id": "dhp115:1",
+      "pali": "Yo ca vassasataṁ jīve,",
+      "start": 167.884
+    },
+    {
+      "end": 171.349,
+      "english": "",
+      "id": "dhp115:2",
+      "pali": "apassaṁ dhammamuttamaṁ;",
+      "start": 169.828
+    },
+    {
+      "end": 173.324,
+      "english": "(but) a life of one day is better (for one) seeing the supreme state.",
+      "id": "dhp115:3",
+      "pali": "Ekāhaṁ jīvitaṁ seyyo,",
+      "start": 171.787
+    },
+    {
+      "end": 175.116,
+      "english": "",
+      "id": "dhp115:4",
+      "pali": "passato dhammamuttamaṁ.",
+      "start": 173.649
+    },
+    {
+      "end": 177.593,
+      "english": "The Chapter about the Thousands, the Eighth",
+      "id": "dhp115:5",
+      "pali": "Sahassavaggo aṭṭhamo.",
+      "start": 175.973
+    }
+  ]
+}

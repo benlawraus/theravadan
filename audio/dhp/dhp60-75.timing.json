@@ -1,0 +1,811 @@
+{
+  "audio_duration": 169.151,
+  "screens": [
+    {
+      "end": 4.612,
+      "segments": [
+        "dhp60:0.1",
+        "dhp60:0.2",
+        "dhp60:0.3"
+      ],
+      "start": 0.0
+    },
+    {
+      "end": 15.118,
+      "segments": [
+        "dhp60:0.4",
+        "dhp60:1",
+        "dhp60:2",
+        "dhp60:3",
+        "dhp60:4"
+      ],
+      "start": 4.612
+    },
+    {
+      "end": 25.73,
+      "segments": [
+        "dhp61:0",
+        "dhp61:1",
+        "dhp61:2",
+        "dhp61:3",
+        "dhp61:4"
+      ],
+      "start": 15.118
+    },
+    {
+      "end": 35.203,
+      "segments": [
+        "dhp62:0",
+        "dhp62:1",
+        "dhp62:2",
+        "dhp62:3",
+        "dhp62:4"
+      ],
+      "start": 25.73
+    },
+    {
+      "end": 44.946,
+      "segments": [
+        "dhp63:0",
+        "dhp63:1",
+        "dhp63:2",
+        "dhp63:3",
+        "dhp63:4"
+      ],
+      "start": 35.203
+    },
+    {
+      "end": 54.234,
+      "segments": [
+        "dhp64:0",
+        "dhp64:1",
+        "dhp64:2",
+        "dhp64:3",
+        "dhp64:4"
+      ],
+      "start": 44.946
+    },
+    {
+      "end": 63.941,
+      "segments": [
+        "dhp65:0",
+        "dhp65:1",
+        "dhp65:2",
+        "dhp65:3",
+        "dhp65:4"
+      ],
+      "start": 54.234
+    },
+    {
+      "end": 73.434,
+      "segments": [
+        "dhp66:0",
+        "dhp66:1",
+        "dhp66:2",
+        "dhp66:3",
+        "dhp66:4"
+      ],
+      "start": 63.941
+    },
+    {
+      "end": 82.248,
+      "segments": [
+        "dhp67:0",
+        "dhp67:1",
+        "dhp67:2",
+        "dhp67:3",
+        "dhp67:4"
+      ],
+      "start": 73.434
+    },
+    {
+      "end": 91.326,
+      "segments": [
+        "dhp68:0",
+        "dhp68:1",
+        "dhp68:2",
+        "dhp68:3",
+        "dhp68:4"
+      ],
+      "start": 82.248
+    },
+    {
+      "end": 100.376,
+      "segments": [
+        "dhp69:0",
+        "dhp69:1",
+        "dhp69:2",
+        "dhp69:3",
+        "dhp69:4"
+      ],
+      "start": 91.326
+    },
+    {
+      "end": 109.731,
+      "segments": [
+        "dhp70:0",
+        "dhp70:1",
+        "dhp70:2",
+        "dhp70:3",
+        "dhp70:4"
+      ],
+      "start": 100.376
+    },
+    {
+      "end": 120.406,
+      "segments": [
+        "dhp71:0",
+        "dhp71:1",
+        "dhp71:2",
+        "dhp71:3",
+        "dhp71:4"
+      ],
+      "start": 109.731
+    },
+    {
+      "end": 130.995,
+      "segments": [
+        "dhp72:0",
+        "dhp72:1",
+        "dhp72:2",
+        "dhp72:3",
+        "dhp72:4"
+      ],
+      "start": 120.406
+    },
+    {
+      "end": 141.039,
+      "segments": [
+        "dhp73:0",
+        "dhp73:1",
+        "dhp73:2",
+        "dhp73:3",
+        "dhp73:4"
+      ],
+      "start": 130.995
+    },
+    {
+      "end": 152.602,
+      "segments": [
+        "dhp74:1",
+        "dhp74:2",
+        "dhp74:3",
+        "dhp74:4",
+        "dhp74:5",
+        "dhp74:6"
+      ],
+      "start": 141.039
+    },
+    {
+      "end": 167.066,
+      "segments": [
+        "dhp75:0",
+        "dhp75:1",
+        "dhp75:2",
+        "dhp75:3",
+        "dhp75:4",
+        "dhp75:5",
+        "dhp75:6"
+      ],
+      "start": 152.602
+    },
+    {
+      "end": 169.151,
+      "segments": [
+        "dhp75:7"
+      ],
+      "start": 167.066
+    }
+  ],
+  "segments": [
+    {
+      "end": 1.368,
+      "english": "",
+      "id": "dhp60:0.1",
+      "pali": "Khuddakanikāya",
+      "start": 0.0
+    },
+    {
+      "end": 2.819,
+      "english": "",
+      "id": "dhp60:0.2",
+      "pali": "Dhammapada",
+      "start": 1.919
+    },
+    {
+      "end": 4.333,
+      "english": "The Chapter about Fools",
+      "id": "dhp60:0.3",
+      "pali": "Bālavagga",
+      "start": 3.356
+    },
+    {
+      "end": 6.366,
+      "english": "",
+      "id": "dhp60:0.4",
+      "pali": "Aññatarapurisavatthu",
+      "start": 4.891
+    },
+    {
+      "end": 8.637,
+      "english": "Long is the night for one awake, long is a league for one tired,",
+      "id": "dhp60:1",
+      "pali": "Dīghā jāgarato ratti,",
+      "start": 6.959
+    },
+    {
+      "end": 10.754,
+      "english": "",
+      "id": "dhp60:2",
+      "pali": "dīghaṁ santassa yojanaṁ;",
+      "start": 8.961
+    },
+    {
+      "end": 12.861,
+      "english": "long is the round of births and deaths for fools who know not True Dhamma.",
+      "id": "dhp60:3",
+      "pali": "Dīgho bālāna saṁsāro,",
+      "start": 11.2
+    },
+    {
+      "end": 14.802,
+      "english": "",
+      "id": "dhp60:4",
+      "pali": "saddhammaṁ avijānataṁ.",
+      "start": 13.153
+    },
+    {
+      "end": 17.704,
+      "english": "",
+      "id": "dhp61:0",
+      "pali": "Mahākassapasaddhivihārikavatthu",
+      "start": 15.434
+    },
+    {
+      "end": 19.798,
+      "english": "If while roaming one cannot find one better or the same as oneself,",
+      "id": "dhp61:1",
+      "pali": "Carañce nādhigaccheyya,",
+      "start": 18.154
+    },
+    {
+      "end": 21.575,
+      "english": "",
+      "id": "dhp61:2",
+      "pali": "Seyyaṁ sadisamattano;",
+      "start": 20.083
+    },
+    {
+      "end": 23.698,
+      "english": "one should resolve to go alone: there is no friendship with fools.",
+      "id": "dhp61:3",
+      "pali": "Ekacariyaṁ daḷhaṁ kayirā,",
+      "start": 22.04
+    },
+    {
+      "end": 25.457,
+      "english": "",
+      "id": "dhp61:4",
+      "pali": "Natthi bāle sahāyatā.",
+      "start": 23.991
+    },
+    {
+      "end": 27.328,
+      "english": "",
+      "id": "dhp62:0",
+      "pali": "Ānandaseṭṭhivatthu",
+      "start": 26.004
+    },
+    {
+      "end": 29.497,
+      "english": "“Sons are mine, riches are mine,” so the fool suffers vexation,",
+      "id": "dhp62:1",
+      "pali": "Puttā matthi dhanaṁ matthi,",
+      "start": 27.805
+    },
+    {
+      "end": 31.104,
+      "english": "",
+      "id": "dhp62:2",
+      "pali": "iti bālo vihaññati;",
+      "start": 29.812
+    },
+    {
+      "end": 33.124,
+      "english": "when even self is not his own, how then sons, how then riches?",
+      "id": "dhp62:3",
+      "pali": "Attā hi attano natthi,",
+      "start": 31.554
+    },
+    {
+      "end": 35.007,
+      "english": "",
+      "id": "dhp62:4",
+      "pali": "kuto puttā kuto dhanaṁ.",
+      "start": 33.421
+    },
+    {
+      "end": 37.085,
+      "english": "",
+      "id": "dhp63:0",
+      "pali": "Gaṇṭhibhedakacoravatthu",
+      "start": 35.4
+    },
+    {
+      "end": 39.285,
+      "english": "The fool who knows (his) foolishness, is at least wise in that (matter),",
+      "id": "dhp63:1",
+      "pali": "Yo bālo maññati bālyaṁ,",
+      "start": 37.559
+    },
+    {
+      "end": 41.05,
+      "english": "",
+      "id": "dhp63:2",
+      "pali": "paṇḍito vāpi tena so;",
+      "start": 39.581
+    },
+    {
+      "end": 42.893,
+      "english": "the fool who is proud of his wisdom, he is said to be a fool indeed.",
+      "id": "dhp63:3",
+      "pali": "Bālo ca paṇḍitamānī,",
+      "start": 41.457
+    },
+    {
+      "end": 44.703,
+      "english": "",
+      "id": "dhp63:4",
+      "pali": "sa ve “bālo”ti vuccati.",
+      "start": 43.113
+    },
+    {
+      "end": 46.452,
+      "english": "",
+      "id": "dhp64:0",
+      "pali": "Udāyittheravatthu",
+      "start": 45.19
+    },
+    {
+      "end": 48.478,
+      "english": "Even if a fool attends on a wise man for his whole life long,",
+      "id": "dhp64:1",
+      "pali": "Yāvajīvampi ce bālo,",
+      "start": 46.926
+    },
+    {
+      "end": 50.214,
+      "english": "",
+      "id": "dhp64:2",
+      "pali": "paṇḍitaṁ payirupāsati;",
+      "start": 48.776
+    },
+    {
+      "end": 52.243,
+      "english": "he does not learn Dhamma, just as spoon learns not the taste of curry.",
+      "id": "dhp64:3",
+      "pali": "Na so dhammaṁ vijānāti,",
+      "start": 50.635
+    },
+    {
+      "end": 54.019,
+      "english": "",
+      "id": "dhp64:4",
+      "pali": "dabbī sūparasaṁ yathā.",
+      "start": 52.498
+    },
+    {
+      "end": 56.282,
+      "english": "",
+      "id": "dhp65:0",
+      "pali": "Tiṁsapāveyyakabhikkhuvatthu",
+      "start": 54.448
+    },
+    {
+      "end": 58.134,
+      "english": "If a perceptive man attends on a wise man even for a second,",
+      "id": "dhp65:1",
+      "pali": "Muhuttamapi ce viññū,",
+      "start": 56.707
+    },
+    {
+      "end": 59.873,
+      "english": "",
+      "id": "dhp65:2",
+      "pali": "paṇḍitaṁ payirupāsati;",
+      "start": 58.436
+    },
+    {
+      "end": 61.975,
+      "english": "he quickly learns Dhamma, just as the tongue (learns) the taste of curry.",
+      "id": "dhp65:3",
+      "pali": "Khippaṁ dhammaṁ vijānāti,",
+      "start": 60.28
+    },
+    {
+      "end": 63.752,
+      "english": "",
+      "id": "dhp65:4",
+      "pali": "jivhā sūparasaṁ yathā.",
+      "start": 62.185
+    },
+    {
+      "end": 65.738,
+      "english": "",
+      "id": "dhp66:0",
+      "pali": "Suppabuddhakuṭṭhivatthu",
+      "start": 64.13
+    },
+    {
+      "end": 67.73,
+      "english": "Stupid fools live having themselves as their own foes,",
+      "id": "dhp66:1",
+      "pali": "Caranti bālā dummedhā,",
+      "start": 66.176
+    },
+    {
+      "end": 69.416,
+      "english": "",
+      "id": "dhp66:2",
+      "pali": "amitteneva attanā;",
+      "start": 68.034
+    },
+    {
+      "end": 71.429,
+      "english": "committing wicked deeds, which produce bitter fruit.",
+      "id": "dhp66:3",
+      "pali": "Karontā pāpakaṁ kammaṁ,",
+      "start": 69.809
+    },
+    {
+      "end": 73.226,
+      "english": "",
+      "id": "dhp66:4",
+      "pali": "yaṁ hoti kaṭukapphalaṁ.",
+      "start": 71.656
+    },
+    {
+      "end": 74.54,
+      "english": "",
+      "id": "dhp67:0",
+      "pali": "Kassakavatthu",
+      "start": 73.642
+    },
+    {
+      "end": 76.702,
+      "english": "That deed is not well done, which, having done, one has regret,",
+      "id": "dhp67:1",
+      "pali": "Na taṁ kammaṁ kataṁ sādhu,",
+      "start": 74.954
+    },
+    {
+      "end": 78.486,
+      "english": "",
+      "id": "dhp67:2",
+      "pali": "yaṁ katvā anutappati;",
+      "start": 76.956
+    },
+    {
+      "end": 80.454,
+      "english": "for which he has tears on his face, as the result follows him round.",
+      "id": "dhp67:3",
+      "pali": "Yassa assumukho rodaṁ,",
+      "start": 78.881
+    },
+    {
+      "end": 82.043,
+      "english": "",
+      "id": "dhp67:4",
+      "pali": "vipākaṁ paṭisevati.",
+      "start": 80.646
+    },
+    {
+      "end": 83.981,
+      "english": "",
+      "id": "dhp68:0",
+      "pali": "Sumanamālākāravatthu",
+      "start": 82.453
+    },
+    {
+      "end": 86.008,
+      "english": "But that deed is well done, which, having done, one has no regret,",
+      "id": "dhp68:1",
+      "pali": "Tañca kammaṁ kataṁ sādhu,",
+      "start": 84.424
+    },
+    {
+      "end": 87.822,
+      "english": "",
+      "id": "dhp68:2",
+      "pali": "yaṁ katvā nānutappati;",
+      "start": 86.242
+    },
+    {
+      "end": 89.557,
+      "english": "for which he is pleased and happy, as the result follows him round.",
+      "id": "dhp68:3",
+      "pali": "Yassa patīto sumano,",
+      "start": 88.16
+    },
+    {
+      "end": 91.129,
+      "english": "",
+      "id": "dhp68:4",
+      "pali": "vipākaṁ paṭisevati.",
+      "start": 89.768
+    },
+    {
+      "end": 93.142,
+      "english": "",
+      "id": "dhp69:0",
+      "pali": "Uppalavaṇṇattherīvatthu",
+      "start": 91.522
+    },
+    {
+      "end": 95.043,
+      "english": "The fool thinks it sweet, as long as the wicked deed does not ripen,",
+      "id": "dhp69:1",
+      "pali": "Madhuṁvā maññati bālo,",
+      "start": 93.516
+    },
+    {
+      "end": 96.832,
+      "english": "",
+      "id": "dhp69:2",
+      "pali": "yāva pāpaṁ na paccati;",
+      "start": 95.252
+    },
+    {
+      "end": 98.599,
+      "english": "but when the wicked deed ripens, the fool undergoes suffering.",
+      "id": "dhp69:3",
+      "pali": "Yadā ca paccati pāpaṁ,",
+      "start": 97.195
+    },
+    {
+      "end": 100.19,
+      "english": "",
+      "id": "dhp69:4",
+      "pali": "atha dukkhaṁ nigacchati.",
+      "start": 98.837
+    },
+    {
+      "end": 101.948,
+      "english": "",
+      "id": "dhp70:0",
+      "pali": "Jambukattheravatthu",
+      "start": 100.562
+    },
+    {
+      "end": 104.013,
+      "english": "From month to month the fool may eat food with the tip of kusa-grass,",
+      "id": "dhp70:1",
+      "pali": "Māse māse kusaggena,",
+      "start": 102.311
+    },
+    {
+      "end": 105.89,
+      "english": "",
+      "id": "dhp70:2",
+      "pali": "bālo bhuñjeyya bhojanaṁ;",
+      "start": 104.267
+    },
+    {
+      "end": 107.889,
+      "english": "(but) he is not worth a sixteenth part of those who have mastered Dhamma.",
+      "id": "dhp70:3",
+      "pali": "Na so saṅkhātadhammānaṁ,",
+      "start": 106.257
+    },
+    {
+      "end": 109.576,
+      "english": "",
+      "id": "dhp70:4",
+      "pali": "kalaṁ agghati soḷasiṁ.",
+      "start": 108.136
+    },
+    {
+      "end": 111.195,
+      "english": "",
+      "id": "dhp71:0",
+      "pali": "Ahipetavatthu",
+      "start": 109.886
+    },
+    {
+      "end": 113.844,
+      "english": "A wicked deed that has been done, like milk, does not turn all at once,",
+      "id": "dhp71:1",
+      "pali": "Na hi pāpaṁ kataṁ kammaṁ,",
+      "start": 111.904
+    },
+    {
+      "end": 115.855,
+      "english": "",
+      "id": "dhp71:2",
+      "pali": "Sajjukhīraṁva muccati;",
+      "start": 114.181
+    },
+    {
+      "end": 117.972,
+      "english": "smouldering, it follows the fool, like a fire covered with ashes.",
+      "id": "dhp71:3",
+      "pali": "Ḍahantaṁ bālamanveti,",
+      "start": 116.361
+    },
+    {
+      "end": 120.005,
+      "english": "",
+      "id": "dhp71:4",
+      "pali": "Bhasmacchannova pāvako.",
+      "start": 118.289
+    },
+    {
+      "end": 122.504,
+      "english": "",
+      "id": "dhp72:0",
+      "pali": "Saṭṭhikūṭapetavatthu",
+      "start": 120.807
+    },
+    {
+      "end": 124.741,
+      "english": "As far as learning arises for a fool, it is only to his disadvantage,",
+      "id": "dhp72:1",
+      "pali": "Yāvadeva anatthāya,",
+      "start": 123.125
+    },
+    {
+      "end": 126.718,
+      "english": "",
+      "id": "dhp72:2",
+      "pali": "ñattaṁ bālassa jāyati;",
+      "start": 125.07
+    },
+    {
+      "end": 128.916,
+      "english": "it destroys the fool’s good fortune, and it will destroy his head.",
+      "id": "dhp72:3",
+      "pali": "Hanti bālassa sukkaṁsaṁ,",
+      "start": 127.25
+    },
+    {
+      "end": 130.714,
+      "english": "",
+      "id": "dhp72:4",
+      "pali": "muddhamassa vipātayaṁ.",
+      "start": 129.241
+    },
+    {
+      "end": 132.669,
+      "english": "",
+      "id": "dhp73:0",
+      "pali": "Cittagahapativatthu",
+      "start": 131.276
+    },
+    {
+      "end": 135.004,
+      "english": "He may wish for the respect that is lacking, and status amongst the monastics,",
+      "id": "dhp73:1",
+      "pali": "Asantaṁ bhāvanamiccheyya,",
+      "start": 133.208
+    },
+    {
+      "end": 136.856,
+      "english": "",
+      "id": "dhp73:2",
+      "pali": "Purekkhārañca bhikkhusu;",
+      "start": 135.336
+    },
+    {
+      "end": 139.035,
+      "english": "for control in the living quarters, and worship amongst good families:",
+      "id": "dhp73:3",
+      "pali": "Āvāsesu ca issariyaṁ,",
+      "start": 137.446
+    },
+    {
+      "end": 140.758,
+      "english": "",
+      "id": "dhp73:4",
+      "pali": "Pūjaṁ parakulesu ca.",
+      "start": 139.368
+    },
+    {
+      "end": 142.788,
+      "english": "“Householders and renunciants should both think this was done by me,",
+      "id": "dhp74:1",
+      "pali": "Mameva kata maññantu,",
+      "start": 141.32
+    },
+    {
+      "end": 144.633,
+      "english": "",
+      "id": "dhp74:2",
+      "pali": "gihī pabbajitā ubho;",
+      "start": 143.05
+    },
+    {
+      "end": 146.548,
+      "english": "let them (all) be under my sway, in all to be done and not done”,",
+      "id": "dhp74:3",
+      "pali": "Mamevātivasā assu,",
+      "start": 145.085
+    },
+    {
+      "end": 148.528,
+      "english": "",
+      "id": "dhp74:4",
+      "pali": "kiccākiccesu kismici;",
+      "start": 146.87
+    },
+    {
+      "end": 150.509,
+      "english": "so does the fool think, (meanwhile) his desires and conceit increase.",
+      "id": "dhp74:5",
+      "pali": "Iti bālassa saṅkappo,",
+      "start": 149.059
+    },
+    {
+      "end": 152.382,
+      "english": "",
+      "id": "dhp74:6",
+      "pali": "icchā māno ca vaḍḍhati.",
+      "start": 150.836
+    },
+    {
+      "end": 154.99,
+      "english": "",
+      "id": "dhp75:0",
+      "pali": "Vanavāsitissasāmaṇeravatthu",
+      "start": 152.822
+    },
+    {
+      "end": 157.117,
+      "english": "For the means to gains is one thing, the (path) going to Nibbāna another,",
+      "id": "dhp75:1",
+      "pali": "Aññā hi lābhūpanisā,",
+      "start": 155.503
+    },
+    {
+      "end": 158.971,
+      "english": "",
+      "id": "dhp75:2",
+      "pali": "aññā nibbānagāminī;",
+      "start": 157.446
+    },
+    {
+      "end": 161.034,
+      "english": "thus knowing this the monastic disciple of the Buddha",
+      "id": "dhp75:3",
+      "pali": "Evametaṁ abhiññāya,",
+      "start": 159.506
+    },
+    {
+      "end": 162.958,
+      "english": "",
+      "id": "dhp75:4",
+      "pali": "bhikkhu buddhassa sāvako;",
+      "start": 161.328
+    },
+    {
+      "end": 165.17,
+      "english": "should not delight in honours, (but) practise in solitude.",
+      "id": "dhp75:5",
+      "pali": "Sakkāraṁ nābhinandeyya,",
+      "start": 163.451
+    },
+    {
+      "end": 166.807,
+      "english": "",
+      "id": "dhp75:6",
+      "pali": "vivekamanubrūhaye.",
+      "start": 165.458
+    },
+    {
+      "end": 168.711,
+      "english": "The Chapter about Fools, the Fifth",
+      "id": "dhp75:7",
+      "pali": "Bālavaggo pañcamo.",
+      "start": 167.325
+    }
+  ]
+}

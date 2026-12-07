@@ -1,0 +1,671 @@
+{
+  "audio_duration": 148.434,
+  "screens": [
+    {
+      "end": 4.715,
+      "segments": [
+        "dhp306:0.1",
+        "dhp306:0.2",
+        "dhp306:0.3"
+      ],
+      "start": 0.0
+    },
+    {
+      "end": 17.613,
+      "segments": [
+        "dhp306:0.4",
+        "dhp306:1",
+        "dhp306:2",
+        "dhp306:3",
+        "dhp306:4"
+      ],
+      "start": 4.715
+    },
+    {
+      "end": 28.007,
+      "segments": [
+        "dhp307:0",
+        "dhp307:1",
+        "dhp307:2",
+        "dhp307:3",
+        "dhp307:4"
+      ],
+      "start": 17.613
+    },
+    {
+      "end": 38.506,
+      "segments": [
+        "dhp308:0",
+        "dhp308:1",
+        "dhp308:2",
+        "dhp308:3",
+        "dhp308:4"
+      ],
+      "start": 28.007
+    },
+    {
+      "end": 50.385,
+      "segments": [
+        "dhp309:0",
+        "dhp309:1",
+        "dhp309:2",
+        "dhp309:3",
+        "dhp309:4"
+      ],
+      "start": 38.506
+    },
+    {
+      "end": 60.593,
+      "segments": [
+        "dhp310:1",
+        "dhp310:2",
+        "dhp310:3",
+        "dhp310:4"
+      ],
+      "start": 50.385
+    },
+    {
+      "end": 69.65,
+      "segments": [
+        "dhp311:0",
+        "dhp311:1",
+        "dhp311:2",
+        "dhp311:3",
+        "dhp311:4"
+      ],
+      "start": 60.593
+    },
+    {
+      "end": 77.424,
+      "segments": [
+        "dhp312:1",
+        "dhp312:2",
+        "dhp312:3",
+        "dhp312:4"
+      ],
+      "start": 69.65
+    },
+    {
+      "end": 84.71,
+      "segments": [
+        "dhp313:1",
+        "dhp313:2",
+        "dhp313:3",
+        "dhp313:4"
+      ],
+      "start": 77.424
+    },
+    {
+      "end": 94.122,
+      "segments": [
+        "dhp314:0",
+        "dhp314:1",
+        "dhp314:2",
+        "dhp314:3",
+        "dhp314:4"
+      ],
+      "start": 84.71
+    },
+    {
+      "end": 107.055,
+      "segments": [
+        "dhp315:0",
+        "dhp315:1",
+        "dhp315:2",
+        "dhp315:3",
+        "dhp315:4",
+        "dhp315:5",
+        "dhp315:6"
+      ],
+      "start": 94.122
+    },
+    {
+      "end": 116.002,
+      "segments": [
+        "dhp316:0",
+        "dhp316:1",
+        "dhp316:2",
+        "dhp316:3",
+        "dhp316:4"
+      ],
+      "start": 107.055
+    },
+    {
+      "end": 125.077,
+      "segments": [
+        "dhp317:1",
+        "dhp317:2",
+        "dhp317:3",
+        "dhp317:4"
+      ],
+      "start": 116.002
+    },
+    {
+      "end": 136.424,
+      "segments": [
+        "dhp318:0",
+        "dhp318:1",
+        "dhp318:2",
+        "dhp318:3",
+        "dhp318:4"
+      ],
+      "start": 125.077
+    },
+    {
+      "end": 145.113,
+      "segments": [
+        "dhp319:1",
+        "dhp319:2",
+        "dhp319:3",
+        "dhp319:4"
+      ],
+      "start": 136.424
+    },
+    {
+      "end": 148.434,
+      "segments": [
+        "dhp319:5"
+      ],
+      "start": 145.113
+    }
+  ],
+  "segments": [
+    {
+      "end": 1.354,
+      "english": "",
+      "id": "dhp306:0.1",
+      "pali": "Khuddakanikāya",
+      "start": 0.0
+    },
+    {
+      "end": 2.828,
+      "english": "",
+      "id": "dhp306:0.2",
+      "pali": "Dhammapada",
+      "start": 1.928
+    },
+    {
+      "end": 4.418,
+      "english": "The Chapter about the Underworld",
+      "id": "dhp306:0.3",
+      "pali": "Nirayavagga",
+      "start": 3.421
+    },
+    {
+      "end": 7.139,
+      "english": "",
+      "id": "dhp306:0.4",
+      "pali": "Sundarīparibbājikāvatthu",
+      "start": 5.013
+    },
+    {
+      "end": 9.764,
+      "english": "The one who speaks falsely goes to the underworld,",
+      "id": "dhp306:1",
+      "pali": "Abhūtavādī nirayaṁ upeti,",
+      "start": 7.685
+    },
+    {
+      "end": 12.437,
+      "english": "and he who says: ‘I do not do’ what he has done,",
+      "id": "dhp306:2",
+      "pali": "Yo vāpi katvā na karomi cāha;",
+      "start": 10.082
+    },
+    {
+      "end": 14.987,
+      "english": "both of these are just the same when they have gone",
+      "id": "dhp306:3",
+      "pali": "Ubhopi te pecca samā bhavanti,",
+      "start": 12.919
+    },
+    {
+      "end": 17.331,
+      "english": "to the hereafter, (they are) humans who did base deeds.",
+      "id": "dhp306:4",
+      "pali": "Nihīnakammā manujā parattha.",
+      "start": 15.315
+    },
+    {
+      "end": 19.944,
+      "english": "",
+      "id": "dhp307:0",
+      "pali": "Duccaritaphalapīḷitavatthu",
+      "start": 17.894
+    },
+    {
+      "end": 21.956,
+      "english": "Many wearing the monastic robe around their necks are wicked, unrestrained,",
+      "id": "dhp307:1",
+      "pali": "Kāsāvakaṇṭhā bahavo,",
+      "start": 20.477
+    },
+    {
+      "end": 23.707,
+      "english": "",
+      "id": "dhp307:2",
+      "pali": "pāpadhammā asaññatā;",
+      "start": 22.28
+    },
+    {
+      "end": 25.848,
+      "english": "the wicked through their wicked deeds re-arise in the underworld.",
+      "id": "dhp307:3",
+      "pali": "Pāpā pāpehi kammehi,",
+      "start": 24.213
+    },
+    {
+      "end": 27.77,
+      "english": "",
+      "id": "dhp307:4",
+      "pali": "nirayaṁ te upapajjare.",
+      "start": 26.153
+    },
+    {
+      "end": 30.313,
+      "english": "",
+      "id": "dhp308:0",
+      "pali": "Vaggumudātīriyabhikkhuvatthu",
+      "start": 28.244
+    },
+    {
+      "end": 32.548,
+      "english": "It’s better to have eaten a glowing iron ball, like a flame of fire,",
+      "id": "dhp308:1",
+      "pali": "Seyyo ayoguḷo bhutto,",
+      "start": 30.711
+    },
+    {
+      "end": 34.379,
+      "english": "",
+      "id": "dhp308:2",
+      "pali": "tatto aggisikhūpamo;",
+      "start": 32.857
+    },
+    {
+      "end": 36.614,
+      "english": "than that (the monastic) who is unrestrained and unvirtuous should enjoy the country’s almsfood.",
+      "id": "dhp308:3",
+      "pali": "Yañce bhuñjeyya dussīlo,",
+      "start": 34.804
+    },
+    {
+      "end": 38.285,
+      "english": "",
+      "id": "dhp308:4",
+      "pali": "raṭṭhapiṇḍamasaññato.",
+      "start": 36.867
+    },
+    {
+      "end": 40.497,
+      "english": "",
+      "id": "dhp309:0",
+      "pali": "Khemakaseṭṭhiputtavatthu",
+      "start": 38.727
+    },
+    {
+      "end": 43.034,
+      "english": "There are four states the man who is heedless,",
+      "id": "dhp309:1",
+      "pali": "Cattāri ṭhānāni naro pamatto,",
+      "start": 40.863
+    },
+    {
+      "end": 45.253,
+      "english": "the man who consorts with other man’s wives, undergoes:",
+      "id": "dhp309:2",
+      "pali": "Āpajjati paradārūpasevī;",
+      "start": 43.389
+    },
+    {
+      "end": 47.677,
+      "english": "he gains demerit, an uncomfortable bed,",
+      "id": "dhp309:3",
+      "pali": "Apuññalābhaṁ na nikāmaseyyaṁ,",
+      "start": 45.711
+    },
+    {
+      "end": 50.207,
+      "english": "blame as third, and (rebirth in) the underworld as fourth.",
+      "id": "dhp309:4",
+      "pali": "Nindaṁ tatīyaṁ nirayaṁ catutthaṁ.",
+      "start": 47.96
+    },
+    {
+      "end": 52.803,
+      "english": "Gaining demerit and a bad destiny,",
+      "id": "dhp310:1",
+      "pali": "Apuññalābho ca gatī ca pāpikā,",
+      "start": 50.562
+    },
+    {
+      "end": 55.495,
+      "english": "and (only) the small delight of a scared man with a scared woman,",
+      "id": "dhp310:2",
+      "pali": "Bhītassa bhītāya ratī ca thokikā;",
+      "start": 53.097
+    },
+    {
+      "end": 58.046,
+      "english": "and kings who apply heavy punishment,",
+      "id": "dhp310:3",
+      "pali": "Rājā ca daṇḍaṁ garukaṁ paṇeti,",
+      "start": 55.93
+    },
+    {
+      "end": 60.385,
+      "english": "a man therefore should not consort with another’s wife.",
+      "id": "dhp310:4",
+      "pali": "Tasmā naro paradāraṁ na seve.",
+      "start": 58.388
+    },
+    {
+      "end": 62.183,
+      "english": "",
+      "id": "dhp311:0",
+      "pali": "Dubbacabhikkhuvatthu",
+      "start": 60.802
+    },
+    {
+      "end": 64.154,
+      "english": "As jagged grass, wrongly grasped, cuts into the hand,",
+      "id": "dhp311:1",
+      "pali": "Kuso yathā duggahito,",
+      "start": 62.653
+    },
+    {
+      "end": 65.857,
+      "english": "",
+      "id": "dhp311:2",
+      "pali": "hatthamevānukantati;",
+      "start": 64.418
+    },
+    {
+      "end": 67.922,
+      "english": "so does the ascetic life, wrongly grasped, drag one down to the underworld.",
+      "id": "dhp311:3",
+      "pali": "Sāmaññaṁ dupparāmaṭṭhaṁ,",
+      "start": 66.205
+    },
+    {
+      "end": 69.458,
+      "english": "",
+      "id": "dhp311:4",
+      "pali": "nirayāyupakaḍḍhati.",
+      "start": 68.178
+    },
+    {
+      "end": 71.567,
+      "english": "Whatever lax deed there is and that vow which is defiled,",
+      "id": "dhp312:1",
+      "pali": "Yaṁ kiñci sithilaṁ kammaṁ,",
+      "start": 69.842
+    },
+    {
+      "end": 73.426,
+      "english": "",
+      "id": "dhp312:2",
+      "pali": "saṅkiliṭṭhañca yaṁ vataṁ;",
+      "start": 71.797
+    },
+    {
+      "end": 75.427,
+      "english": "(know that) a holy life that is doubtful does not have great fruit for that one.",
+      "id": "dhp312:3",
+      "pali": "Saṅkassaraṁ brahmacariyaṁ,",
+      "start": 73.774
+    },
+    {
+      "end": 77.239,
+      "english": "",
+      "id": "dhp312:4",
+      "pali": "na taṁ hoti mahapphalaṁ.",
+      "start": 75.696
+    },
+    {
+      "end": 79.179,
+      "english": "If he would do what should be done, he should be firm in his effort,",
+      "id": "dhp313:1",
+      "pali": "Kayirā ce kayirāthenaṁ,",
+      "start": 77.608
+    },
+    {
+      "end": 80.901,
+      "english": "",
+      "id": "dhp313:2",
+      "pali": "daḷhamenaṁ parakkame;",
+      "start": 79.441
+    },
+    {
+      "end": 82.638,
+      "english": "for the wanderer who is lax spreads a lot of impurity.",
+      "id": "dhp313:3",
+      "pali": "Sithilo hi paribbājo,",
+      "start": 81.241
+    },
+    {
+      "end": 84.531,
+      "english": "",
+      "id": "dhp313:4",
+      "pali": "bhiyyo ākirate rajaṁ.",
+      "start": 82.891
+    },
+    {
+      "end": 86.474,
+      "english": "",
+      "id": "dhp314:0",
+      "pali": "Issāpakataitthivatthu",
+      "start": 84.889
+    },
+    {
+      "end": 88.416,
+      "english": "Better undone is a wrong-doing, a wrong-doing one later regrets,",
+      "id": "dhp314:1",
+      "pali": "Akataṁ dukkaṭaṁ seyyo,",
+      "start": 86.886
+    },
+    {
+      "end": 90.299,
+      "english": "",
+      "id": "dhp314:2",
+      "pali": "pacchā tappati dukkaṭaṁ;",
+      "start": 88.726
+    },
+    {
+      "end": 92.108,
+      "english": "better done is what is well-done, which, when done, one does not regret.",
+      "id": "dhp314:3",
+      "pali": "Katañca sukataṁ seyyo,",
+      "start": 90.718
+    },
+    {
+      "end": 93.944,
+      "english": "",
+      "id": "dhp314:4",
+      "pali": "yaṁ katvā nānutappati.",
+      "start": 92.354
+    },
+    {
+      "end": 95.812,
+      "english": "",
+      "id": "dhp315:0",
+      "pali": "Sambahulabhikkhuvatthu",
+      "start": 94.3
+    },
+    {
+      "end": 97.826,
+      "english": "As a border town is guarded on the inside and the outside,",
+      "id": "dhp315:1",
+      "pali": "Nagaraṁ yathā paccantaṁ,",
+      "start": 96.201
+    },
+    {
+      "end": 99.564,
+      "english": "",
+      "id": "dhp315:2",
+      "pali": "guttaṁ santarabāhiraṁ;",
+      "start": 98.076
+    },
+    {
+      "end": 101.563,
+      "english": "so one should watch over oneself, and you should not let the moment pass,",
+      "id": "dhp315:3",
+      "pali": "Evaṁ gopetha attānaṁ,",
+      "start": 99.974
+    },
+    {
+      "end": 103.362,
+      "english": "",
+      "id": "dhp315:4",
+      "pali": "khaṇo vo mā upaccagā;",
+      "start": 101.832
+    },
+    {
+      "end": 105.248,
+      "english": "for when the chance has passed they grieve when consigned to the underworld.",
+      "id": "dhp315:5",
+      "pali": "Khaṇātītā hi socanti,",
+      "start": 103.743
+    },
+    {
+      "end": 106.869,
+      "english": "",
+      "id": "dhp315:6",
+      "pali": "nirayamhi samappitā.",
+      "start": 105.506
+    },
+    {
+      "end": 108.269,
+      "english": "",
+      "id": "dhp316:0",
+      "pali": "Nigaṇṭhavatthu",
+      "start": 107.24
+    },
+    {
+      "end": 110.16,
+      "english": "They are ashamed of what is not shameful, not ashamed of what is shameful,",
+      "id": "dhp316:1",
+      "pali": "Alajjitāye lajjanti,",
+      "start": 108.641
+    },
+    {
+      "end": 111.9,
+      "english": "",
+      "id": "dhp316:2",
+      "pali": "lajjitāye na lajjare;",
+      "start": 110.412
+    },
+    {
+      "end": 113.826,
+      "english": "undertaking wrong views, beings go to a bad destiny.",
+      "id": "dhp316:3",
+      "pali": "Micchādiṭṭhisamādānā,",
+      "start": 112.274
+    },
+    {
+      "end": 115.799,
+      "english": "",
+      "id": "dhp316:4",
+      "pali": "sattā gacchanti duggatiṁ.",
+      "start": 114.032
+    },
+    {
+      "end": 117.731,
+      "english": "Seeing fear in what is not fearful, not seeing fear in what is fearful,",
+      "id": "dhp317:1",
+      "pali": "Abhaye bhayadassino,",
+      "start": 116.204
+    },
+    {
+      "end": 119.937,
+      "english": "",
+      "id": "dhp317:2",
+      "pali": "bhaye cābhayadassino;",
+      "start": 118.271
+    },
+    {
+      "end": 122.344,
+      "english": "undertaking wrong views, beings go to a bad destiny.",
+      "id": "dhp317:3",
+      "pali": "Micchādiṭṭhisamādānā,",
+      "start": 120.575
+    },
+    {
+      "end": 124.607,
+      "english": "",
+      "id": "dhp317:4",
+      "pali": "sattā gacchanti duggatiṁ.",
+      "start": 122.769
+    },
+    {
+      "end": 126.9,
+      "english": "",
+      "id": "dhp318:0",
+      "pali": "Titthiyasāvakavatthu",
+      "start": 125.546
+    },
+    {
+      "end": 129.499,
+      "english": "Finding blame in what is blameless, not seeing blame in what is blameable,",
+      "id": "dhp318:1",
+      "pali": "Avajje vajjamatino,",
+      "start": 127.951
+    },
+    {
+      "end": 131.599,
+      "english": "",
+      "id": "dhp318:2",
+      "pali": "vajje cāvajjadassino;",
+      "start": 129.954
+    },
+    {
+      "end": 133.857,
+      "english": "undertaking wrong views, beings go to a bad destiny.",
+      "id": "dhp318:3",
+      "pali": "Micchādiṭṭhisamādānā,",
+      "start": 132.21
+    },
+    {
+      "end": 135.948,
+      "english": "",
+      "id": "dhp318:4",
+      "pali": "sattā gacchanti duggatiṁ.",
+      "start": 134.211
+    },
+    {
+      "end": 138.7,
+      "english": "Knowing blame in what is blameable, and no blame in what is blameless,",
+      "id": "dhp319:1",
+      "pali": "Vajjañca vajjato ñatvā,",
+      "start": 136.899
+    },
+    {
+      "end": 140.498,
+      "english": "",
+      "id": "dhp319:2",
+      "pali": "avajjañca avajjato;",
+      "start": 139.124
+    },
+    {
+      "end": 142.708,
+      "english": "undertaking right views, beings go to a good destiny.",
+      "id": "dhp319:3",
+      "pali": "Sammādiṭṭhisamādānā,",
+      "start": 141.119
+    },
+    {
+      "end": 144.799,
+      "english": "",
+      "id": "dhp319:4",
+      "pali": "sattā gacchanti suggatiṁ.",
+      "start": 143.06
+    },
+    {
+      "end": 147.2,
+      "english": "The Chapter about the Underworld, the Twenty-Second",
+      "id": "dhp319:5",
+      "pali": "Nirayavaggo dvāvīsatimo.",
+      "start": 145.427
+    }
+  ]
+}

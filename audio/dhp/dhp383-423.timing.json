@@ -1,0 +1,2509 @@
+{
+  "audio_duration": 574.242,
+  "screens": [
+    {
+      "end": 4.98,
+      "segments": [
+        "dhp383:0.1",
+        "dhp383:0.2",
+        "dhp383:0.3"
+      ],
+      "start": 0.0
+    },
+    {
+      "end": 15.753,
+      "segments": [
+        "dhp383:0.4",
+        "dhp383:1",
+        "dhp383:2",
+        "dhp383:3",
+        "dhp383:4"
+      ],
+      "start": 4.98
+    },
+    {
+      "end": 26.259,
+      "segments": [
+        "dhp384:0",
+        "dhp384:1",
+        "dhp384:2",
+        "dhp384:3",
+        "dhp384:4"
+      ],
+      "start": 15.753
+    },
+    {
+      "end": 35.797,
+      "segments": [
+        "dhp385:0",
+        "dhp385:1",
+        "dhp385:2",
+        "dhp385:3",
+        "dhp385:4"
+      ],
+      "start": 26.259
+    },
+    {
+      "end": 45.341,
+      "segments": [
+        "dhp386:0",
+        "dhp386:1",
+        "dhp386:2",
+        "dhp386:3",
+        "dhp386:4"
+      ],
+      "start": 35.797
+    },
+    {
+      "end": 58.75,
+      "segments": [
+        "dhp387:0",
+        "dhp387:1",
+        "dhp387:2",
+        "dhp387:3",
+        "dhp387:4",
+        "dhp387:5",
+        "dhp387:6"
+      ],
+      "start": 45.341
+    },
+    {
+      "end": 70.036,
+      "segments": [
+        "dhp388:0",
+        "dhp388:1",
+        "dhp388:2",
+        "dhp388:3",
+        "dhp388:4"
+      ],
+      "start": 58.75
+    },
+    {
+      "end": 79.991,
+      "segments": [
+        "dhp389:0",
+        "dhp389:1",
+        "dhp389:2",
+        "dhp389:3",
+        "dhp389:4"
+      ],
+      "start": 70.036
+    },
+    {
+      "end": 89.623,
+      "segments": [
+        "dhp390:1",
+        "dhp390:2",
+        "dhp390:3",
+        "dhp390:4"
+      ],
+      "start": 79.991
+    },
+    {
+      "end": 99.73,
+      "segments": [
+        "dhp391:0",
+        "dhp391:1",
+        "dhp391:2",
+        "dhp391:3",
+        "dhp391:4"
+      ],
+      "start": 89.623
+    },
+    {
+      "end": 109.967,
+      "segments": [
+        "dhp392:0",
+        "dhp392:1",
+        "dhp392:2",
+        "dhp392:3",
+        "dhp392:4"
+      ],
+      "start": 99.73
+    },
+    {
+      "end": 119.936,
+      "segments": [
+        "dhp393:0",
+        "dhp393:1",
+        "dhp393:2",
+        "dhp393:3",
+        "dhp393:4"
+      ],
+      "start": 109.967
+    },
+    {
+      "end": 129.784,
+      "segments": [
+        "dhp394:0",
+        "dhp394:1",
+        "dhp394:2",
+        "dhp394:3",
+        "dhp394:4"
+      ],
+      "start": 119.936
+    },
+    {
+      "end": 139.237,
+      "segments": [
+        "dhp395:0",
+        "dhp395:1",
+        "dhp395:2",
+        "dhp395:3",
+        "dhp395:4"
+      ],
+      "start": 129.784
+    },
+    {
+      "end": 152.274,
+      "segments": [
+        "dhp396:0",
+        "dhp396:1",
+        "dhp396:2",
+        "dhp396:3",
+        "dhp396:4",
+        "dhp396:5",
+        "dhp396:6"
+      ],
+      "start": 139.237
+    },
+    {
+      "end": 161.932,
+      "segments": [
+        "dhp397:0",
+        "dhp397:1",
+        "dhp397:2",
+        "dhp397:3",
+        "dhp397:4"
+      ],
+      "start": 152.274
+    },
+    {
+      "end": 171.093,
+      "segments": [
+        "dhp398:0",
+        "dhp398:1",
+        "dhp398:2",
+        "dhp398:3",
+        "dhp398:4"
+      ],
+      "start": 161.932
+    },
+    {
+      "end": 180.552,
+      "segments": [
+        "dhp399:0",
+        "dhp399:1",
+        "dhp399:2",
+        "dhp399:3",
+        "dhp399:4"
+      ],
+      "start": 171.093
+    },
+    {
+      "end": 189.672,
+      "segments": [
+        "dhp400:0",
+        "dhp400:1",
+        "dhp400:2",
+        "dhp400:3",
+        "dhp400:4"
+      ],
+      "start": 180.552
+    },
+    {
+      "end": 199.085,
+      "segments": [
+        "dhp401:0",
+        "dhp401:1",
+        "dhp401:2",
+        "dhp401:3",
+        "dhp401:4"
+      ],
+      "start": 189.672
+    },
+    {
+      "end": 208.135,
+      "segments": [
+        "dhp402:0",
+        "dhp402:1",
+        "dhp402:2",
+        "dhp402:3",
+        "dhp402:4"
+      ],
+      "start": 199.085
+    },
+    {
+      "end": 217.327,
+      "segments": [
+        "dhp403:0",
+        "dhp403:1",
+        "dhp403:2",
+        "dhp403:3",
+        "dhp403:4"
+      ],
+      "start": 208.135
+    },
+    {
+      "end": 226.755,
+      "segments": [
+        "dhp404:0",
+        "dhp404:1",
+        "dhp404:2",
+        "dhp404:3",
+        "dhp404:4"
+      ],
+      "start": 217.327
+    },
+    {
+      "end": 235.959,
+      "segments": [
+        "dhp405:0",
+        "dhp405:1",
+        "dhp405:2",
+        "dhp405:3",
+        "dhp405:4"
+      ],
+      "start": 226.755
+    },
+    {
+      "end": 247.118,
+      "segments": [
+        "dhp406:0",
+        "dhp406:1",
+        "dhp406:2",
+        "dhp406:3",
+        "dhp406:4"
+      ],
+      "start": 235.959
+    },
+    {
+      "end": 258.065,
+      "segments": [
+        "dhp407:0",
+        "dhp407:1",
+        "dhp407:2",
+        "dhp407:3",
+        "dhp407:4"
+      ],
+      "start": 247.118
+    },
+    {
+      "end": 268.205,
+      "segments": [
+        "dhp408:0",
+        "dhp408:1",
+        "dhp408:2",
+        "dhp408:3",
+        "dhp408:4"
+      ],
+      "start": 258.065
+    },
+    {
+      "end": 278.633,
+      "segments": [
+        "dhp409:0",
+        "dhp409:1",
+        "dhp409:2",
+        "dhp409:3",
+        "dhp409:4"
+      ],
+      "start": 268.205
+    },
+    {
+      "end": 288.976,
+      "segments": [
+        "dhp410:0",
+        "dhp410:1",
+        "dhp410:2",
+        "dhp410:3",
+        "dhp410:4"
+      ],
+      "start": 278.633
+    },
+    {
+      "end": 299.257,
+      "segments": [
+        "dhp411:0",
+        "dhp411:1",
+        "dhp411:2",
+        "dhp411:3",
+        "dhp411:4"
+      ],
+      "start": 288.976
+    },
+    {
+      "end": 308.871,
+      "segments": [
+        "dhp412:0",
+        "dhp412:1",
+        "dhp412:2",
+        "dhp412:3",
+        "dhp412:4"
+      ],
+      "start": 299.257
+    },
+    {
+      "end": 318.13,
+      "segments": [
+        "dhp413:0",
+        "dhp413:1",
+        "dhp413:2",
+        "dhp413:3",
+        "dhp413:4"
+      ],
+      "start": 308.871
+    },
+    {
+      "end": 330.997,
+      "segments": [
+        "dhp414:0",
+        "dhp414:1",
+        "dhp414:2",
+        "dhp414:3",
+        "dhp414:4",
+        "dhp414:5",
+        "dhp414:6"
+      ],
+      "start": 318.13
+    },
+    {
+      "end": 340.475,
+      "segments": [
+        "dhp415:0",
+        "dhp415:1",
+        "dhp415:2",
+        "dhp415:3",
+        "dhp415:4"
+      ],
+      "start": 330.997
+    },
+    {
+      "end": 349.42,
+      "segments": [
+        "dhp416:0",
+        "dhp416:1",
+        "dhp416:2",
+        "dhp416:3",
+        "dhp416:4"
+      ],
+      "start": 340.475
+    },
+    {
+      "end": 358.553,
+      "segments": [
+        "dhp416:5.0",
+        "dhp416:5.1",
+        "dhp416:6",
+        "dhp416:7",
+        "dhp416:8"
+      ],
+      "start": 349.42
+    },
+    {
+      "end": 370.386,
+      "segments": [
+        "dhp417:0",
+        "dhp417:1",
+        "dhp417:2",
+        "dhp417:3",
+        "dhp417:4"
+      ],
+      "start": 358.553
+    },
+    {
+      "end": 381.535,
+      "segments": [
+        "dhp418:0",
+        "dhp418:1",
+        "dhp418:2",
+        "dhp418:3",
+        "dhp418:4"
+      ],
+      "start": 370.386
+    },
+    {
+      "end": 392.182,
+      "segments": [
+        "dhp419:0",
+        "dhp419:1",
+        "dhp419:2",
+        "dhp419:3",
+        "dhp419:4"
+      ],
+      "start": 381.535
+    },
+    {
+      "end": 400.42,
+      "segments": [
+        "dhp420:1",
+        "dhp420:2",
+        "dhp420:3",
+        "dhp420:4"
+      ],
+      "start": 392.182
+    },
+    {
+      "end": 410.903,
+      "segments": [
+        "dhp421:0",
+        "dhp421:1",
+        "dhp421:2",
+        "dhp421:3",
+        "dhp421:4"
+      ],
+      "start": 400.42
+    },
+    {
+      "end": 421.06,
+      "segments": [
+        "dhp422:0",
+        "dhp422:1",
+        "dhp422:2",
+        "dhp422:3",
+        "dhp422:4"
+      ],
+      "start": 410.903
+    },
+    {
+      "end": 435.549,
+      "segments": [
+        "dhp423:0",
+        "dhp423:1",
+        "dhp423:2",
+        "dhp423:3",
+        "dhp423:4",
+        "dhp423:5",
+        "dhp423:6"
+      ],
+      "start": 421.06
+    },
+    {
+      "end": 437.864,
+      "segments": [
+        "dhp423:7"
+      ],
+      "start": 435.549
+    },
+    {
+      "end": 477.606,
+      "segments": [
+        "dhp423:8"
+      ],
+      "start": 437.864
+    },
+    {
+      "end": 486.822,
+      "segments": [
+        "dhp423:9",
+        "dhp423:10",
+        "dhp423:11",
+        "dhp423:12"
+      ],
+      "start": 477.606
+    },
+    {
+      "end": 498.193,
+      "segments": [
+        "dhp423:13",
+        "dhp423:14",
+        "dhp423:15",
+        "dhp423:16",
+        "dhp423:17"
+      ],
+      "start": 486.822
+    },
+    {
+      "end": 505.877,
+      "segments": [
+        "dhp423:18",
+        "dhp423:19",
+        "dhp423:20",
+        "dhp423:21"
+      ],
+      "start": 498.193
+    },
+    {
+      "end": 512.875,
+      "segments": [
+        "dhp423:22",
+        "dhp423:23",
+        "dhp423:24",
+        "dhp423:25"
+      ],
+      "start": 505.877
+    },
+    {
+      "end": 522.811,
+      "segments": [
+        "dhp423:26",
+        "dhp423:27",
+        "dhp423:28",
+        "dhp423:29",
+        "dhp423:30"
+      ],
+      "start": 512.875
+    },
+    {
+      "end": 529.732,
+      "segments": [
+        "dhp423:31",
+        "dhp423:32",
+        "dhp423:33",
+        "dhp423:34"
+      ],
+      "start": 522.811
+    },
+    {
+      "end": 537.248,
+      "segments": [
+        "dhp423:35",
+        "dhp423:36",
+        "dhp423:37",
+        "dhp423:38"
+      ],
+      "start": 529.732
+    },
+    {
+      "end": 545.648,
+      "segments": [
+        "dhp423:39",
+        "dhp423:40",
+        "dhp423:41",
+        "dhp423:42"
+      ],
+      "start": 537.248
+    },
+    {
+      "end": 553.04,
+      "segments": [
+        "dhp423:43",
+        "dhp423:44",
+        "dhp423:45",
+        "dhp423:46"
+      ],
+      "start": 545.648
+    },
+    {
+      "end": 560.923,
+      "segments": [
+        "dhp423:47",
+        "dhp423:48",
+        "dhp423:49",
+        "dhp423:50"
+      ],
+      "start": 553.04
+    },
+    {
+      "end": 571.91,
+      "segments": [
+        "dhp423:51",
+        "dhp423:52",
+        "dhp423:53",
+        "dhp423:54",
+        "dhp423:55",
+        "dhp423:56"
+      ],
+      "start": 560.923
+    },
+    {
+      "end": 574.242,
+      "segments": [
+        "dhp423:57"
+      ],
+      "start": 571.91
+    }
+  ],
+  "segments": [
+    {
+      "end": 1.412,
+      "english": "",
+      "id": "dhp383:0.1",
+      "pali": "Khuddakanikāya",
+      "start": 0.0
+    },
+    {
+      "end": 2.888,
+      "english": "",
+      "id": "dhp383:0.2",
+      "pali": "Dhammapada",
+      "start": 1.941
+    },
+    {
+      "end": 4.636,
+      "english": "The Chapter about Brahmins",
+      "id": "dhp383:0.3",
+      "pali": "Brāhmaṇavagga",
+      "start": 3.454
+    },
+    {
+      "end": 7.301,
+      "english": "",
+      "id": "dhp383:0.4",
+      "pali": "Pasādabahulabrāhmaṇavatthu",
+      "start": 5.324
+    },
+    {
+      "end": 9.683,
+      "english": "Strive and cut off the stream, remove desire, brahmin,",
+      "id": "dhp383:1",
+      "pali": "Chinda sotaṁ parakkamma,",
+      "start": 7.906
+    },
+    {
+      "end": 11.456,
+      "english": "",
+      "id": "dhp383:2",
+      "pali": "kāme panuda brāhmaṇa;",
+      "start": 10.024
+    },
+    {
+      "end": 13.648,
+      "english": "knowing the destruction of the conditioned, be one who knows that which is not made, brahmin.",
+      "id": "dhp383:3",
+      "pali": "Saṅkhārānaṁ khayaṁ ñatvā,",
+      "start": 11.831
+    },
+    {
+      "end": 15.363,
+      "english": "",
+      "id": "dhp383:4",
+      "pali": "akataññūsi brāhmaṇa.",
+      "start": 13.969
+    },
+    {
+      "end": 17.747,
+      "english": "",
+      "id": "dhp384:0",
+      "pali": "Sambahulabhikkhuvatthu",
+      "start": 16.143
+    },
+    {
+      "end": 20.057,
+      "english": "When a brahmin has, through two things, crossed over,",
+      "id": "dhp384:1",
+      "pali": "Yadā dvayesu dhammesu,",
+      "start": 18.314
+    },
+    {
+      "end": 21.893,
+      "english": "",
+      "id": "dhp384:2",
+      "pali": "pāragū hoti brāhmaṇo;",
+      "start": 20.36
+    },
+    {
+      "end": 23.919,
+      "english": "then, for one who knows, all the fetters are laid to rest.",
+      "id": "dhp384:3",
+      "pali": "Athassa sabbe saṁyogā,",
+      "start": 22.291
+    },
+    {
+      "end": 25.875,
+      "english": "",
+      "id": "dhp384:4",
+      "pali": "atthaṁ gacchanti jānato.",
+      "start": 24.221
+    },
+    {
+      "end": 27.517,
+      "english": "",
+      "id": "dhp385:0",
+      "pali": "Māravatthu",
+      "start": 26.642
+    },
+    {
+      "end": 29.884,
+      "english": "For whom the near shore, the far shore or both do not exist,",
+      "id": "dhp385:1",
+      "pali": "Yassa pāraṁ apāraṁ vā,",
+      "start": 28.132
+    },
+    {
+      "end": 31.663,
+      "english": "",
+      "id": "dhp385:2",
+      "pali": "pārāpāraṁ na vijjati;",
+      "start": 30.175
+    },
+    {
+      "end": 33.623,
+      "english": "free of anxiety, being detached, that one I say is a brahmin.",
+      "id": "dhp385:3",
+      "pali": "Vītaddaraṁ visaṁyuttaṁ,",
+      "start": 32.002
+    },
+    {
+      "end": 35.435,
+      "english": "",
+      "id": "dhp385:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 33.897
+    },
+    {
+      "end": 37.694,
+      "english": "",
+      "id": "dhp386:0",
+      "pali": "Aññatarabrāhmaṇavatthu",
+      "start": 36.16
+    },
+    {
+      "end": 39.805,
+      "english": "The meditator sitting down, the one who is dustless, who has done his duty, without pollutants,",
+      "id": "dhp386:1",
+      "pali": "Jhāyiṁ virajamāsīnaṁ,",
+      "start": 38.242
+    },
+    {
+      "end": 41.336,
+      "english": "",
+      "id": "dhp386:2",
+      "pali": "katakiccamanāsavaṁ;",
+      "start": 40.07
+    },
+    {
+      "end": 43.208,
+      "english": "who has reached the ultimate good, that one I say is a brahmin.",
+      "id": "dhp386:3",
+      "pali": "Uttamatthamanuppattaṁ,",
+      "start": 41.715
+    },
+    {
+      "end": 44.995,
+      "english": "",
+      "id": "dhp386:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 43.481
+    },
+    {
+      "end": 47.123,
+      "english": "",
+      "id": "dhp387:0",
+      "pali": "Ānandattheravatthu",
+      "start": 45.687
+    },
+    {
+      "end": 49.245,
+      "english": "The sun is radiant by day, the moon shines by night,",
+      "id": "dhp387:1",
+      "pali": "Divā tapati ādicco,",
+      "start": 47.681
+    },
+    {
+      "end": 51.058,
+      "english": "",
+      "id": "dhp387:2",
+      "pali": "rattimābhāti candimā;",
+      "start": 49.493
+    },
+    {
+      "end": 53.195,
+      "english": "the accoutred noble is radiant, the meditating brahmin is radiant,",
+      "id": "dhp387:3",
+      "pali": "Sannaddho khattiyo tapati,",
+      "start": 51.38
+    },
+    {
+      "end": 54.911,
+      "english": "",
+      "id": "dhp387:4",
+      "pali": "jhāyī tapati brāhmaṇo;",
+      "start": 53.418
+    },
+    {
+      "end": 56.656,
+      "english": "yet every day and night the Buddha is radiant through his power.",
+      "id": "dhp387:5",
+      "pali": "Atha sabbamahorattiṁ,",
+      "start": 55.258
+    },
+    {
+      "end": 58.425,
+      "english": "",
+      "id": "dhp387:6",
+      "pali": "buddho tapati tejasā.",
+      "start": 56.871
+    },
+    {
+      "end": 61.252,
+      "english": "",
+      "id": "dhp388:0",
+      "pali": "Aññatarabrāhmaṇapabbajitavatthu",
+      "start": 59.075
+    },
+    {
+      "end": 63.485,
+      "english": "Warding off wickedness one is called a brahmin,",
+      "id": "dhp388:1",
+      "pali": "Bāhitapāpoti brāhmaṇo,",
+      "start": 61.761
+    },
+    {
+      "end": 65.657,
+      "english": "one living austerely is said to be an ascetic,",
+      "id": "dhp388:2",
+      "pali": "Samacariyā samaṇoti vuccati;",
+      "start": 63.716
+    },
+    {
+      "end": 67.609,
+      "english": "* because of driving forth (all) stain from oneself",
+      "id": "dhp388:3",
+      "pali": "Pabbājayamattano malaṁ,",
+      "start": 66.046
+    },
+    {
+      "end": 69.75,
+      "english": "one is said to be one who has gone forth.",
+      "id": "dhp388:4",
+      "pali": "Tasmā “pabbajito”ti vuccati.",
+      "start": 67.871
+    },
+    {
+      "end": 72.043,
+      "english": "",
+      "id": "dhp389:0",
+      "pali": "Sāriputtattheravatthu",
+      "start": 70.321
+    },
+    {
+      "end": 74.134,
+      "english": "A brahmin should not hit a brahmin, nor should he abandon him,",
+      "id": "dhp389:1",
+      "pali": "Na brāhmaṇassa pahareyya,",
+      "start": 72.56
+    },
+    {
+      "end": 76.03,
+      "english": "",
+      "id": "dhp389:2",
+      "pali": "nāssa muñcetha brāhmaṇo;",
+      "start": 74.39
+    },
+    {
+      "end": 77.992,
+      "english": "woe to one who strikes a brahmin, further: woe to one who lets fly.",
+      "id": "dhp389:3",
+      "pali": "Dhī brāhmaṇassa hantāraṁ,",
+      "start": 76.351
+    },
+    {
+      "end": 79.735,
+      "english": "",
+      "id": "dhp389:4",
+      "pali": "tato dhī yassa muñcati.",
+      "start": 78.263
+    },
+    {
+      "end": 82.329,
+      "english": "It is no little good for the brahmin:",
+      "id": "dhp390:1",
+      "pali": "Na brāhmaṇassetadakiñci seyyo,",
+      "start": 80.248
+    },
+    {
+      "end": 84.543,
+      "english": "when the mind is held back from what is dear,",
+      "id": "dhp390:2",
+      "pali": "Yadā nisedho manaso piyehi;",
+      "start": 82.558
+    },
+    {
+      "end": 86.986,
+      "english": "whenever his mind turns back from violence,",
+      "id": "dhp390:3",
+      "pali": "Yato yato hiṁsamano nivattati,",
+      "start": 84.879
+    },
+    {
+      "end": 89.366,
+      "english": "then there is a calming of suffering.",
+      "id": "dhp390:4",
+      "pali": "Tato tato sammatimeva dukkhaṁ.",
+      "start": 87.29
+    },
+    {
+      "end": 91.846,
+      "english": "",
+      "id": "dhp391:0",
+      "pali": "Mahāpajāpatigotamīvatthu",
+      "start": 89.88
+    },
+    {
+      "end": 93.969,
+      "english": "For whom there is no wrong-doing bodily, verbally or mentally,",
+      "id": "dhp391:1",
+      "pali": "Yassa kāyena vācāya,",
+      "start": 92.402
+    },
+    {
+      "end": 95.7,
+      "english": "",
+      "id": "dhp391:2",
+      "pali": "manasā natthi dukkaṭaṁ;",
+      "start": 94.174
+    },
+    {
+      "end": 97.693,
+      "english": "being restrained in (these) three things, that one I say is a brahmin.",
+      "id": "dhp391:3",
+      "pali": "Saṁvutaṁ tīhi ṭhānehi,",
+      "start": 96.018
+    },
+    {
+      "end": 99.454,
+      "english": "",
+      "id": "dhp391:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 97.969
+    },
+    {
+      "end": 101.688,
+      "english": "",
+      "id": "dhp392:0",
+      "pali": "Sāriputtattheravatthu",
+      "start": 100.006
+    },
+    {
+      "end": 103.957,
+      "english": "That one from whom one learned Dhamma taught by the Perfect Sambuddha,",
+      "id": "dhp392:1",
+      "pali": "Yamhā dhammaṁ vijāneyya,",
+      "start": 102.174
+    },
+    {
+      "end": 105.837,
+      "english": "",
+      "id": "dhp392:2",
+      "pali": "sammāsambuddhadesitaṁ;",
+      "start": 104.155
+    },
+    {
+      "end": 107.896,
+      "english": "with respect bow down to him, like a brahmin (bows) at fire-sacrifice.",
+      "id": "dhp392:3",
+      "pali": "Sakkaccaṁ taṁ namasseyya,",
+      "start": 106.134
+    },
+    {
+      "end": 109.693,
+      "english": "",
+      "id": "dhp392:4",
+      "pali": "aggihuttaṁva brāhmaṇo.",
+      "start": 108.169
+    },
+    {
+      "end": 111.651,
+      "english": "",
+      "id": "dhp393:0",
+      "pali": "Jaṭilabrāhmaṇavatthu",
+      "start": 110.24
+    },
+    {
+      "end": 113.848,
+      "english": "Not because of matted hair, family or birth is one a true brahmin,",
+      "id": "dhp393:1",
+      "pali": "Na jaṭāhi na gottena,",
+      "start": 112.191
+    },
+    {
+      "end": 115.687,
+      "english": "",
+      "id": "dhp393:2",
+      "pali": "na jaccā hoti brāhmaṇo;",
+      "start": 114.062
+    },
+    {
+      "end": 117.753,
+      "english": "in whom there is truth and Dhamma, that one is pure, that one is surely a brahmin.",
+      "id": "dhp393:3",
+      "pali": "Yamhi saccañca dhammo ca,",
+      "start": 116.015
+    },
+    {
+      "end": 119.662,
+      "english": "",
+      "id": "dhp393:4",
+      "pali": "so sucī so ca brāhmaṇo.",
+      "start": 117.979
+    },
+    {
+      "end": 121.826,
+      "english": "",
+      "id": "dhp394:0",
+      "pali": "Kuhakabrāhmaṇavatthu",
+      "start": 120.21
+    },
+    {
+      "end": 124.209,
+      "english": "Why do you have your hair matted, stupid one, and why your deer-skin?",
+      "id": "dhp394:1",
+      "pali": "Kiṁ te jaṭāhi dummedha,",
+      "start": 122.504
+    },
+    {
+      "end": 125.888,
+      "english": "",
+      "id": "dhp394:2",
+      "pali": "kiṁ te ajinasāṭiyā;",
+      "start": 124.502
+    },
+    {
+      "end": 127.768,
+      "english": "Within you there is a jungle, you (only) polish the outside.",
+      "id": "dhp394:3",
+      "pali": "Abbhantaraṁ te gahanaṁ,",
+      "start": 126.328
+    },
+    {
+      "end": 129.483,
+      "english": "",
+      "id": "dhp394:4",
+      "pali": "bāhiraṁ parimajjasi.",
+      "start": 128.038
+    },
+    {
+      "end": 131.454,
+      "english": "",
+      "id": "dhp395:0",
+      "pali": "Kisāgotamīvatthu",
+      "start": 130.085
+    },
+    {
+      "end": 133.561,
+      "english": "That one who wears discarded clothes, who is lean with protruding veins,",
+      "id": "dhp395:1",
+      "pali": "Paṁsukūladharaṁ jantuṁ,",
+      "start": 132.045
+    },
+    {
+      "end": 135.144,
+      "english": "",
+      "id": "dhp395:2",
+      "pali": "kisaṁ dhamanisanthataṁ;",
+      "start": 133.848
+    },
+    {
+      "end": 137.219,
+      "english": "who meditates alone in the forest, that one I say is a brahmin.",
+      "id": "dhp395:3",
+      "pali": "Ekaṁ vanasmiṁ jhāyantaṁ,",
+      "start": 135.555
+    },
+    {
+      "end": 138.952,
+      "english": "",
+      "id": "dhp395:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 137.539
+    },
+    {
+      "end": 140.888,
+      "english": "",
+      "id": "dhp396:0",
+      "pali": "Ekabrāhmaṇavatthu",
+      "start": 139.522
+    },
+    {
+      "end": 143.108,
+      "english": "I do not call one a brahmin simply because of being born from a (certain) womb,",
+      "id": "dhp396:1",
+      "pali": "Na cāhaṁ brāhmaṇaṁ brūmi,",
+      "start": 141.398
+    },
+    {
+      "end": 144.896,
+      "english": "",
+      "id": "dhp396:2",
+      "pali": "yonijaṁ mattisambhavaṁ;",
+      "start": 143.393
+    },
+    {
+      "end": 146.942,
+      "english": "that one is just one who says ‘bho’ if he is attached;",
+      "id": "dhp396:3",
+      "pali": "Bhovādi nāma so hoti,",
+      "start": 145.312
+    },
+    {
+      "end": 148.585,
+      "english": "",
+      "id": "dhp396:4",
+      "pali": "sace hoti sakiñcano;",
+      "start": 147.171
+    },
+    {
+      "end": 150.316,
+      "english": "having nothing and unattached, that one I say is a brahmin.",
+      "id": "dhp396:5",
+      "pali": "Akiñcanaṁ anādānaṁ,",
+      "start": 148.952
+    },
+    {
+      "end": 151.985,
+      "english": "",
+      "id": "dhp396:6",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 150.582
+    },
+    {
+      "end": 154.395,
+      "english": "",
+      "id": "dhp397:0",
+      "pali": "Uggasenaseṭṭhiputtavatthu",
+      "start": 152.563
+    },
+    {
+      "end": 156.491,
+      "english": "Whoever has cut off all the fetters surely does not tremble,",
+      "id": "dhp397:1",
+      "pali": "Sabbasaṁyojanaṁ chetvā,",
+      "start": 154.864
+    },
+    {
+      "end": 158.166,
+      "english": "",
+      "id": "dhp397:2",
+      "pali": "yo ve na paritassati;",
+      "start": 156.705
+    },
+    {
+      "end": 160.039,
+      "english": "surmounting attachments, detached, that one I say is a brahmin.",
+      "id": "dhp397:3",
+      "pali": "Saṅgātigaṁ visaṁyuttaṁ,",
+      "start": 158.496
+    },
+    {
+      "end": 161.705,
+      "english": "",
+      "id": "dhp397:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 160.314
+    },
+    {
+      "end": 163.465,
+      "english": "",
+      "id": "dhp398:0",
+      "pali": "Dvebrāhmaṇavatthu",
+      "start": 162.159
+    },
+    {
+      "end": 165.668,
+      "english": "(Whoever) has cut off the thong, the strap, the rope, together with the bridle,",
+      "id": "dhp398:1",
+      "pali": "Chetvā naddhiṁ varattañca,",
+      "start": 163.894
+    },
+    {
+      "end": 167.384,
+      "english": "",
+      "id": "dhp398:2",
+      "pali": "sandānaṁ sahanukkamaṁ;",
+      "start": 165.906
+    },
+    {
+      "end": 169.189,
+      "english": "who has thrown off the obstacle and is awakened, that one I say is a brahmin.",
+      "id": "dhp398:3",
+      "pali": "Ukkhittapalighaṁ buddhaṁ,",
+      "start": 167.763
+    },
+    {
+      "end": 170.868,
+      "english": "",
+      "id": "dhp398:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 169.457
+    },
+    {
+      "end": 173.188,
+      "english": "",
+      "id": "dhp399:0",
+      "pali": "Akkosakabhāradvājavatthu",
+      "start": 171.319
+    },
+    {
+      "end": 175.212,
+      "english": "Whoever, being pure, forbears with punishment, bondage and abuse,",
+      "id": "dhp399:1",
+      "pali": "Akkosaṁ vadhabandhañca,",
+      "start": 173.636
+    },
+    {
+      "end": 176.969,
+      "english": "",
+      "id": "dhp399:2",
+      "pali": "aduṭṭho yo titikkhati;",
+      "start": 175.505
+    },
+    {
+      "end": 178.724,
+      "english": "having the strength of endurance, having an army of strengths, that one I say is a brahmin.",
+      "id": "dhp399:3",
+      "pali": "Khantībalaṁ balānīkaṁ,",
+      "start": 177.351
+    },
+    {
+      "end": 180.379,
+      "english": "",
+      "id": "dhp399:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 179.004
+    },
+    {
+      "end": 182.406,
+      "english": "",
+      "id": "dhp400:0",
+      "pali": "Sāriputtattheravatthu",
+      "start": 180.725
+    },
+    {
+      "end": 184.254,
+      "english": "(Whoever is) controlled of mind, dutiful, virtuous, taint-free,",
+      "id": "dhp400:1",
+      "pali": "Akkodhanaṁ vatavantaṁ,",
+      "start": 182.837
+    },
+    {
+      "end": 185.941,
+      "english": "",
+      "id": "dhp400:2",
+      "pali": "sīlavantaṁ anussadaṁ;",
+      "start": 184.47
+    },
+    {
+      "end": 187.816,
+      "english": "well-trained and in his last body, that one I say is a brahmin.",
+      "id": "dhp400:3",
+      "pali": "Dantaṁ antimasārīraṁ,",
+      "start": 186.262
+    },
+    {
+      "end": 189.457,
+      "english": "",
+      "id": "dhp400:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 188.076
+    },
+    {
+      "end": 191.671,
+      "english": "",
+      "id": "dhp401:0",
+      "pali": "Uppalavaṇṇāttherīvatthu",
+      "start": 189.886
+    },
+    {
+      "end": 193.656,
+      "english": "Like water on the lotus leaf, like a mustard seed on a needle,",
+      "id": "dhp401:1",
+      "pali": "Vāri pokkharapatteva,",
+      "start": 192.114
+    },
+    {
+      "end": 195.305,
+      "english": "",
+      "id": "dhp401:2",
+      "pali": "āraggeriva sāsapo;",
+      "start": 193.946
+    },
+    {
+      "end": 197.2,
+      "english": "he who is unsmeared by desires, that one I say is a brahmin.",
+      "id": "dhp401:3",
+      "pali": "Yo na limpati kāmesu,",
+      "start": 195.673
+    },
+    {
+      "end": 198.877,
+      "english": "",
+      "id": "dhp401:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 197.476
+    },
+    {
+      "end": 200.842,
+      "english": "",
+      "id": "dhp402:0",
+      "pali": "Aññatarabrāhmaṇavatthu",
+      "start": 199.293
+    },
+    {
+      "end": 202.9,
+      "english": "Whoever knows right here the destruction of his suffering,",
+      "id": "dhp402:1",
+      "pali": "Yo dukkhassa pajānāti,",
+      "start": 201.28
+    },
+    {
+      "end": 204.372,
+      "english": "",
+      "id": "dhp402:2",
+      "pali": "idheva khayamattano;",
+      "start": 203.155
+    },
+    {
+      "end": 206.279,
+      "english": "putting down the burden, detached, that one I say is a brahmin.",
+      "id": "dhp402:3",
+      "pali": "Pannabhāraṁ visaṁyuttaṁ,",
+      "start": 204.796
+    },
+    {
+      "end": 207.942,
+      "english": "",
+      "id": "dhp402:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 206.555
+    },
+    {
+      "end": 209.768,
+      "english": "",
+      "id": "dhp403:0",
+      "pali": "Khemābhikkhunīvatthu",
+      "start": 208.327
+    },
+    {
+      "end": 211.852,
+      "english": "The deeply wise sagacious one, skilled in what is path and not path,",
+      "id": "dhp403:1",
+      "pali": "Gambhīrapaññaṁ medhāviṁ,",
+      "start": 210.179
+    },
+    {
+      "end": 213.701,
+      "english": "",
+      "id": "dhp403:2",
+      "pali": "maggāmaggassa kovidaṁ;",
+      "start": 212.095
+    },
+    {
+      "end": 215.491,
+      "english": "who has reached the ultimate good, that one I say is a brahmin.",
+      "id": "dhp403:3",
+      "pali": "Uttamatthamanuppattaṁ,",
+      "start": 214.05
+    },
+    {
+      "end": 217.137,
+      "english": "",
+      "id": "dhp403:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 215.758
+    },
+    {
+      "end": 219.603,
+      "english": "",
+      "id": "dhp404:0",
+      "pali": "Pabbhāravāsitissattheravatthu",
+      "start": 217.517
+    },
+    {
+      "end": 221.521,
+      "english": "(Whoever) doesn’t mix with either householders or the houseless,",
+      "id": "dhp404:1",
+      "pali": "Asaṁsaṭṭhaṁ gahaṭṭhehi,",
+      "start": 220.008
+    },
+    {
+      "end": 223.147,
+      "english": "",
+      "id": "dhp404:2",
+      "pali": "anāgārehi cūbhayaṁ;",
+      "start": 221.783
+    },
+    {
+      "end": 224.892,
+      "english": "wandering homeless, with few desires, that one I say is a brahmin.",
+      "id": "dhp404:3",
+      "pali": "Anokasārimappicchaṁ,",
+      "start": 223.512
+    },
+    {
+      "end": 226.553,
+      "english": "",
+      "id": "dhp404:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 225.166
+    },
+    {
+      "end": 228.393,
+      "english": "",
+      "id": "dhp405:0",
+      "pali": "Aññatarabhikkhuvatthu",
+      "start": 226.958
+    },
+    {
+      "end": 230.447,
+      "english": "* Whoever has laid down the stick (used) against fearful and fearless beings,",
+      "id": "dhp405:1",
+      "pali": "Nidhāya daṇḍaṁ bhūtesu,",
+      "start": 228.812
+    },
+    {
+      "end": 232.124,
+      "english": "",
+      "id": "dhp405:2",
+      "pali": "tasesu thāvaresu ca;",
+      "start": 230.732
+    },
+    {
+      "end": 234.174,
+      "english": "who neither hurts nor kills, that one I say is a brahmin.",
+      "id": "dhp405:3",
+      "pali": "Yo na hanti na ghāteti,",
+      "start": 232.473
+    },
+    {
+      "end": 235.828,
+      "english": "",
+      "id": "dhp405:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 234.445
+    },
+    {
+      "end": 237.803,
+      "english": "",
+      "id": "dhp406:0",
+      "pali": "Sāmaṇerānaṁvatthu",
+      "start": 236.091
+    },
+    {
+      "end": 240.348,
+      "english": "Being friendly with the hostile, calm amongst those holding a stick,",
+      "id": "dhp406:1",
+      "pali": "Aviruddhaṁ viruddhesu,",
+      "start": 238.648
+    },
+    {
+      "end": 242.457,
+      "english": "",
+      "id": "dhp406:2",
+      "pali": "attadaṇḍesu nibbutaṁ;",
+      "start": 240.764
+    },
+    {
+      "end": 244.717,
+      "english": "not attached amongst those attached, that one I say is a brahmin.",
+      "id": "dhp406:3",
+      "pali": "Sādānesu anādānaṁ,",
+      "start": 242.89
+    },
+    {
+      "end": 246.734,
+      "english": "",
+      "id": "dhp406:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 245.094
+    },
+    {
+      "end": 249.391,
+      "english": "",
+      "id": "dhp407:0",
+      "pali": "Mahāpanthakattheravatthu",
+      "start": 247.501
+    },
+    {
+      "end": 251.844,
+      "english": "Whoever has dropped off passion and hatred, conceit and anger,",
+      "id": "dhp407:1",
+      "pali": "Yassa rāgo ca doso ca,",
+      "start": 249.982
+    },
+    {
+      "end": 253.814,
+      "english": "",
+      "id": "dhp407:2",
+      "pali": "māno makkho ca pātito;",
+      "start": 252.198
+    },
+    {
+      "end": 255.797,
+      "english": "like a mustard seed from a needle, that one I say is a brahmin.",
+      "id": "dhp407:3",
+      "pali": "Sāsaporiva āraggā,",
+      "start": 254.187
+    },
+    {
+      "end": 257.735,
+      "english": "",
+      "id": "dhp407:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 256.132
+    },
+    {
+      "end": 260.076,
+      "english": "",
+      "id": "dhp408:0",
+      "pali": "Pilindavacchattheravatthu",
+      "start": 258.395
+    },
+    {
+      "end": 262.218,
+      "english": "(Whoever) speaks a word of truth that is informed and is not coarse,",
+      "id": "dhp408:1",
+      "pali": "Akakkasaṁ viññāpaniṁ,",
+      "start": 260.66
+    },
+    {
+      "end": 263.975,
+      "english": "",
+      "id": "dhp408:2",
+      "pali": "giraṁ saccamudīraye;",
+      "start": 262.492
+    },
+    {
+      "end": 265.973,
+      "english": "through which no one would be angry, that one I say is a brahmin.",
+      "id": "dhp408:3",
+      "pali": "Yāya nābhisaje kañci,",
+      "start": 264.365
+    },
+    {
+      "end": 267.935,
+      "english": "",
+      "id": "dhp408:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 266.288
+    },
+    {
+      "end": 269.929,
+      "english": "",
+      "id": "dhp409:0",
+      "pali": "Aññatarattheravatthu",
+      "start": 268.475
+    },
+    {
+      "end": 272.197,
+      "english": "* Whoever in the world does not take what is not given, long, short,",
+      "id": "dhp409:1",
+      "pali": "Yodha dīghaṁ va rassaṁ vā,",
+      "start": 270.391
+    },
+    {
+      "end": 274.219,
+      "english": "",
+      "id": "dhp409:2",
+      "pali": "aṇuṁ thūlaṁ subhāsubhaṁ;",
+      "start": 272.564
+    },
+    {
+      "end": 276.427,
+      "english": "small, large, attractive or unattractive, that one I say is a brahmin.",
+      "id": "dhp409:3",
+      "pali": "Loke adinnaṁ nādiyati,",
+      "start": 274.594
+    },
+    {
+      "end": 278.412,
+      "english": "",
+      "id": "dhp409:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 276.756
+    },
+    {
+      "end": 280.539,
+      "english": "",
+      "id": "dhp410:0",
+      "pali": "Sāriputtattheravatthu",
+      "start": 278.854
+    },
+    {
+      "end": 282.788,
+      "english": "For the one who has no longings in this world or in the next world,",
+      "id": "dhp410:1",
+      "pali": "Āsā yassa na vijjanti,",
+      "start": 281.025
+    },
+    {
+      "end": 284.765,
+      "english": "",
+      "id": "dhp410:2",
+      "pali": "asmiṁ loke paramhi ca;",
+      "start": 283.123
+    },
+    {
+      "end": 286.821,
+      "english": "being without longings, detached, that one I say is a brahmin.",
+      "id": "dhp410:3",
+      "pali": "Nirāsāsaṁ visaṁyuttaṁ,",
+      "start": 285.177
+    },
+    {
+      "end": 288.763,
+      "english": "",
+      "id": "dhp410:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 287.132
+    },
+    {
+      "end": 291.288,
+      "english": "",
+      "id": "dhp411:0",
+      "pali": "Mahāmoggallānattheravatthu",
+      "start": 289.19
+    },
+    {
+      "end": 293.49,
+      "english": "For the one who has no desires, who, through knowledge, is without doubt,",
+      "id": "dhp411:1",
+      "pali": "Yassālayā na vijjanti,",
+      "start": 291.67
+    },
+    {
+      "end": 295.216,
+      "english": "",
+      "id": "dhp411:2",
+      "pali": "aññāya akathaṅkathī;",
+      "start": 293.8
+    },
+    {
+      "end": 297.14,
+      "english": "who has reached immersion in the deathless, that one I say is a brahmin.",
+      "id": "dhp411:3",
+      "pali": "Amatogadhamanuppattaṁ,",
+      "start": 295.62
+    },
+    {
+      "end": 299.081,
+      "english": "",
+      "id": "dhp411:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 297.451
+    },
+    {
+      "end": 300.812,
+      "english": "",
+      "id": "dhp412:0",
+      "pali": "Revatattheravatthu",
+      "start": 299.433
+    },
+    {
+      "end": 303.075,
+      "english": "Whoever here has overcome clinging to both merit and demerit,",
+      "id": "dhp412:1",
+      "pali": "Yodha puññañca pāpañca,",
+      "start": 301.175
+    },
+    {
+      "end": 304.792,
+      "english": "",
+      "id": "dhp412:2",
+      "pali": "ubho saṅgamupaccagā;",
+      "start": 303.372
+    },
+    {
+      "end": 306.746,
+      "english": "who is griefless, dustless and pure, that one I say is a brahmin.",
+      "id": "dhp412:3",
+      "pali": "Asokaṁ virajaṁ suddhaṁ,",
+      "start": 305.166
+    },
+    {
+      "end": 308.666,
+      "english": "",
+      "id": "dhp412:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 307.029
+    },
+    {
+      "end": 310.488,
+      "english": "",
+      "id": "dhp413:0",
+      "pali": "Candābhattheravatthu",
+      "start": 309.076
+    },
+    {
+      "end": 312.523,
+      "english": "(Whoever) just like the moon is stainless, pure, clear and undisturbed,",
+      "id": "dhp413:1",
+      "pali": "Candaṁva vimalaṁ suddhaṁ,",
+      "start": 310.848
+    },
+    {
+      "end": 314.223,
+      "english": "",
+      "id": "dhp413:2",
+      "pali": "vippasannamanāvilaṁ;",
+      "start": 312.762
+    },
+    {
+      "end": 316.009,
+      "english": "has destroyed joy in existence, that one I say is a brahmin.",
+      "id": "dhp413:3",
+      "pali": "Nandībhavaparikkhīṇaṁ,",
+      "start": 314.546
+    },
+    {
+      "end": 317.963,
+      "english": "",
+      "id": "dhp413:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 316.308
+    },
+    {
+      "end": 319.682,
+      "english": "",
+      "id": "dhp414:0",
+      "pali": "Sīvalittheravatthu",
+      "start": 318.297
+    },
+    {
+      "end": 321.741,
+      "english": "He who has crossed the difficult and dangerous path through births and deaths and delusion,",
+      "id": "dhp414:1",
+      "pali": "Yomaṁ palipathaṁ duggaṁ,",
+      "start": 320.036
+    },
+    {
+      "end": 323.561,
+      "english": "",
+      "id": "dhp414:2",
+      "pali": "saṁsāraṁ mohamaccagā;",
+      "start": 321.953
+    },
+    {
+      "end": 325.517,
+      "english": "the meditator who has crossed over to the further shore, free of lust and free of doubt,",
+      "id": "dhp414:3",
+      "pali": "Tiṇṇo pāraṅgato jhāyī,",
+      "start": 323.978
+    },
+    {
+      "end": 327.195,
+      "english": "",
+      "id": "dhp414:4",
+      "pali": "anejo akathaṅkathī;",
+      "start": 325.82
+    },
+    {
+      "end": 328.908,
+      "english": "unattached and cooled down, that one I say is a brahmin.",
+      "id": "dhp414:5",
+      "pali": "Anupādāya nibbuto,",
+      "start": 327.54
+    },
+    {
+      "end": 330.844,
+      "english": "",
+      "id": "dhp414:6",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 329.217
+    },
+    {
+      "end": 332.966,
+      "english": "",
+      "id": "dhp415:0",
+      "pali": "Sundarasamuddattheravatthu",
+      "start": 331.15
+    },
+    {
+      "end": 335.053,
+      "english": "Whoever, giving up sensual desires, would wander homeless here,",
+      "id": "dhp415:1",
+      "pali": "Yodha kāme pahantvāna,",
+      "start": 333.313
+    },
+    {
+      "end": 336.717,
+      "english": "",
+      "id": "dhp415:2",
+      "pali": "anāgāro paribbaje;",
+      "start": 335.36
+    },
+    {
+      "end": 338.405,
+      "english": "destroying desires and existence, that one I say is a brahmin.",
+      "id": "dhp415:3",
+      "pali": "Kāmabhavaparikkhīṇaṁ,",
+      "start": 337.09
+    },
+    {
+      "end": 340.334,
+      "english": "",
+      "id": "dhp415:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 338.693
+    },
+    {
+      "end": 341.917,
+      "english": "",
+      "id": "dhp416:0",
+      "pali": "Jaṭilattheravatthu",
+      "start": 340.616
+    },
+    {
+      "end": 344.018,
+      "english": "Whoever, giving up craving, would wander homeless here,",
+      "id": "dhp416:1",
+      "pali": "Yodha taṇhaṁ pahantvāna,",
+      "start": 342.276
+    },
+    {
+      "end": 345.636,
+      "english": "",
+      "id": "dhp416:2",
+      "pali": "anāgāro paribbaje;",
+      "start": 344.316
+    },
+    {
+      "end": 347.361,
+      "english": "destroying craving and existence, that one I say is a brahmin.",
+      "id": "dhp416:3",
+      "pali": "Taṇhābhavaparikkhīṇaṁ,",
+      "start": 345.998
+    },
+    {
+      "end": 349.293,
+      "english": "",
+      "id": "dhp416:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 347.653
+    },
+    {
+      "end": 350.939,
+      "english": "",
+      "id": "dhp416:5.0",
+      "pali": "Jotikattheravatthu",
+      "start": 349.547
+    },
+    {
+      "end": 352.972,
+      "english": "Whoever, giving up craving, would wander homeless here,",
+      "id": "dhp416:5.1",
+      "pali": "Yodha taṇhaṁ pahantvāna,",
+      "start": 351.236
+    },
+    {
+      "end": 354.592,
+      "english": "",
+      "id": "dhp416:6",
+      "pali": "anāgāro paribbaje;",
+      "start": 353.279
+    },
+    {
+      "end": 356.32,
+      "english": "destroying craving and existence, that one I say is a brahmin.",
+      "id": "dhp416:7",
+      "pali": "Taṇhābhavaparikkhīṇaṁ,",
+      "start": 354.966
+    },
+    {
+      "end": 358.25,
+      "english": "",
+      "id": "dhp416:8",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 356.616
+    },
+    {
+      "end": 360.873,
+      "english": "",
+      "id": "dhp417:0",
+      "pali": "Naṭaputtakattheravatthu",
+      "start": 358.856
+    },
+    {
+      "end": 363.846,
+      "english": "Abandoning the human yoke, overcoming the divine yoke,",
+      "id": "dhp417:1",
+      "pali": "Hitvā mānusakaṁ yogaṁ,",
+      "start": 362.01
+    },
+    {
+      "end": 366.025,
+      "english": "",
+      "id": "dhp417:2",
+      "pali": "dibbaṁ yogaṁ upaccagā;",
+      "start": 364.173
+    },
+    {
+      "end": 368.107,
+      "english": "being unattached to all yokes, that one I say is a brahmin.",
+      "id": "dhp417:3",
+      "pali": "Sabbayogavisaṁyuttaṁ,",
+      "start": 366.486
+    },
+    {
+      "end": 369.99,
+      "english": "",
+      "id": "dhp417:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 368.398
+    },
+    {
+      "end": 372.651,
+      "english": "",
+      "id": "dhp418:0",
+      "pali": "Naṭaputtakattheravatthu",
+      "start": 370.781
+    },
+    {
+      "end": 375.361,
+      "english": "Abandoning delight and aversion, cooled off and free from cleaving,",
+      "id": "dhp418:1",
+      "pali": "Hitvā ratiñca aratiñca,",
+      "start": 373.48
+    },
+    {
+      "end": 377.24,
+      "english": "",
+      "id": "dhp418:2",
+      "pali": "sītibhūtaṁ nirūpadhiṁ;",
+      "start": 375.606
+    },
+    {
+      "end": 379.318,
+      "english": "a hero who vanquished the whole world, that one I say is a brahmin.",
+      "id": "dhp418:3",
+      "pali": "Sabbalokābhibhuṁ vīraṁ,",
+      "start": 377.658
+    },
+    {
+      "end": 381.137,
+      "english": "",
+      "id": "dhp418:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 379.618
+    },
+    {
+      "end": 383.508,
+      "english": "",
+      "id": "dhp419:0",
+      "pali": "Vaṅgīsattheravatthu",
+      "start": 381.933
+    },
+    {
+      "end": 386.12,
+      "english": "Whoever knows in every way beings’ passing and their rebirth,",
+      "id": "dhp419:1",
+      "pali": "Cutiṁ yo vedi sattānaṁ,",
+      "start": 384.308
+    },
+    {
+      "end": 387.829,
+      "english": "",
+      "id": "dhp419:2",
+      "pali": "upapattiñca sabbaso;",
+      "start": 386.404
+    },
+    {
+      "end": 390.017,
+      "english": "unattached, fortunate, awake, that one I say is a brahmin.",
+      "id": "dhp419:3",
+      "pali": "Asattaṁ sugataṁ buddhaṁ,",
+      "start": 388.375
+    },
+    {
+      "end": 391.816,
+      "english": "",
+      "id": "dhp419:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 390.311
+    },
+    {
+      "end": 394.291,
+      "english": "For the one whose destiny is unknown to gods, gandhabbas and men –",
+      "id": "dhp420:1",
+      "pali": "Yassa gatiṁ na jānanti,",
+      "start": 392.549
+    },
+    {
+      "end": 396.204,
+      "english": "",
+      "id": "dhp420:2",
+      "pali": "devā gandhabbamānusā;",
+      "start": 394.514
+    },
+    {
+      "end": 398.317,
+      "english": "being pollutant-free, an Arahat, that one I say is a brahmin.",
+      "id": "dhp420:3",
+      "pali": "Khīṇāsavaṁ arahantaṁ,",
+      "start": 396.728
+    },
+    {
+      "end": 400.095,
+      "english": "",
+      "id": "dhp420:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 398.619
+    },
+    {
+      "end": 402.626,
+      "english": "",
+      "id": "dhp421:0",
+      "pali": "Dhammadinnāttherīvatthu",
+      "start": 400.745
+    },
+    {
+      "end": 404.974,
+      "english": "For whom there is nothing in the past, the future or the present,",
+      "id": "dhp421:1",
+      "pali": "Yassa pure ca pacchā ca,",
+      "start": 403.227
+    },
+    {
+      "end": 406.871,
+      "english": "",
+      "id": "dhp421:2",
+      "pali": "majjhe ca natthi kiñcanaṁ;",
+      "start": 405.249
+    },
+    {
+      "end": 408.816,
+      "english": "having nothing and unattached, that one I say is a brahmin.",
+      "id": "dhp421:3",
+      "pali": "Akiñcanaṁ anādānaṁ,",
+      "start": 407.318
+    },
+    {
+      "end": 410.579,
+      "english": "",
+      "id": "dhp421:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 409.1
+    },
+    {
+      "end": 412.888,
+      "english": "",
+      "id": "dhp422:0",
+      "pali": "Aṅgulimālattheravatthu",
+      "start": 411.227
+    },
+    {
+      "end": 415.083,
+      "english": "A noble leader, heroic, a great seer, victorious,",
+      "id": "dhp422:1",
+      "pali": "Usabhaṁ pavaraṁ vīraṁ,",
+      "start": 413.542
+    },
+    {
+      "end": 416.817,
+      "english": "",
+      "id": "dhp422:2",
+      "pali": "mahesiṁ vijitāvinaṁ;",
+      "start": 415.328
+    },
+    {
+      "end": 419.029,
+      "english": "free of lust, cleansed and awakened, that one I say is a brahmin.",
+      "id": "dhp422:3",
+      "pali": "Anejaṁ nhātakaṁ buddhaṁ,",
+      "start": 417.261
+    },
+    {
+      "end": 420.806,
+      "english": "",
+      "id": "dhp422:4",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 419.331
+    },
+    {
+      "end": 423.299,
+      "english": "",
+      "id": "dhp423:0",
+      "pali": "Devahitabrāhmaṇavatthu",
+      "start": 421.314
+    },
+    {
+      "end": 425.751,
+      "english": "Whoever knows their former lives, and sees heaven and the downfall,",
+      "id": "dhp423:1",
+      "pali": "Pubbenivāsaṁ yo vedi,",
+      "start": 423.997
+    },
+    {
+      "end": 427.639,
+      "english": "",
+      "id": "dhp423:2",
+      "pali": "saggāpāyañca passati;",
+      "start": 426.048
+    },
+    {
+      "end": 429.857,
+      "english": "and has attained birth’s destruction, the sage, accomplished in deep knowledge,",
+      "id": "dhp423:3",
+      "pali": "Atho jātikkhayaṁ patto,",
+      "start": 428.191
+    },
+    {
+      "end": 431.515,
+      "english": "",
+      "id": "dhp423:4",
+      "pali": "abhiññāvosito muni;",
+      "start": 430.197
+    },
+    {
+      "end": 433.492,
+      "english": "who is accomplished in all accomplishments, that one I say is a brahmin.",
+      "id": "dhp423:5",
+      "pali": "Sabbavositavosānaṁ,",
+      "start": 432.041
+    },
+    {
+      "end": 435.299,
+      "english": "",
+      "id": "dhp423:6",
+      "pali": "tamahaṁ brūmi brāhmaṇaṁ.",
+      "start": 433.81
+    },
+    {
+      "end": 437.592,
+      "english": "The Chapter about Brahmins, the Twenty-Sixth",
+      "id": "dhp423:7",
+      "pali": "Brāhmaṇavaggo chabbīsatimo.",
+      "start": 435.8
+    },
+    {
+      "end": 477.48,
+      "english": "",
+      "id": "dhp423:8",
+      "pali": "Ettāvatā sabbapaṭhame yamakavagge cuddasa vatthūni, appamādavagge nava, cittavagge nava, pupphavagge dvādasa, bālavagge pannarasa, paṇḍitavagge ekādasa, arahantavagge dasa, sahassavagge cuddasa, pāpavagge dvādasa, daṇḍavagge ekādasa, jarāvagge nava, attavagge dasa, lokavagge ekādasa, buddhavagge nava, sukhavagge aṭṭha, piyavagge nava, kodhavagge aṭṭha, malavagge dvādasa, dhammaṭṭhavagge dasa, maggavagge dvādasa, pakiṇṇakavagge nava, nirayavagge nava, nāgavagge aṭṭha, taṇhāvagge dvādasa, bhikkhuvagge dvādasa, brāhmaṇavagge cattālīsāti pañcādhikāni tīṇi vatthusatāni.",
+      "start": 438.137
+    },
+    {
+      "end": 479.111,
+      "english": "",
+      "id": "dhp423:9",
+      "pali": "Satevīsacatussatā,",
+      "start": 477.732
+    },
+    {
+      "end": 480.413,
+      "english": "",
+      "id": "dhp423:10",
+      "pali": "catusaccavibhāvinā;",
+      "start": 479.35
+    },
+    {
+      "end": 483.301,
+      "english": "",
+      "id": "dhp423:11",
+      "pali": "Satattayañca vatthūnaṁ,",
+      "start": 480.539
+    },
+    {
+      "end": 486.626,
+      "english": "",
+      "id": "dhp423:12",
+      "pali": "pañcādhikaṁ samuṭṭhitāti.",
+      "start": 483.732
+    },
+    {
+      "end": 490.295,
+      "english": "",
+      "id": "dhp423:13",
+      "pali": "Dhammapade vaggānamuddānaṁ",
+      "start": 487.017
+    },
+    {
+      "end": 492.811,
+      "english": "",
+      "id": "dhp423:14",
+      "pali": "Yamakappamādo cittaṁ,",
+      "start": 490.851
+    },
+    {
+      "end": 494.451,
+      "english": "",
+      "id": "dhp423:15",
+      "pali": "pupphaṁ bālena paṇḍito;",
+      "start": 492.979
+    },
+    {
+      "end": 496.268,
+      "english": "",
+      "id": "dhp423:16",
+      "pali": "Arahanto sahassañca,",
+      "start": 494.749
+    },
+    {
+      "end": 498.05,
+      "english": "",
+      "id": "dhp423:17",
+      "pali": "pāpaṁ daṇḍena te dasa.",
+      "start": 496.651
+    },
+    {
+      "end": 499.898,
+      "english": "",
+      "id": "dhp423:18",
+      "pali": "Jarā attā ca loko ca,",
+      "start": 498.337
+    },
+    {
+      "end": 501.946,
+      "english": "",
+      "id": "dhp423:19",
+      "pali": "buddho sukhaṁ piyena ca;",
+      "start": 500.298
+    },
+    {
+      "end": 503.824,
+      "english": "",
+      "id": "dhp423:20",
+      "pali": "Kodho malañca dhammaṭṭho,",
+      "start": 502.206
+    },
+    {
+      "end": 505.767,
+      "english": "",
+      "id": "dhp423:21",
+      "pali": "maggavaggena vīsati.",
+      "start": 504.256
+    },
+    {
+      "end": 507.377,
+      "english": "",
+      "id": "dhp423:22",
+      "pali": "Pakiṇṇaṁ nirayo nāgo,",
+      "start": 505.988
+    },
+    {
+      "end": 509.215,
+      "english": "",
+      "id": "dhp423:23",
+      "pali": "taṇhā bhikkhu ca brāhmaṇo;",
+      "start": 507.813
+    },
+    {
+      "end": 510.965,
+      "english": "",
+      "id": "dhp423:24",
+      "pali": "Ete chabbīsati vaggā,",
+      "start": 509.47
+    },
+    {
+      "end": 512.751,
+      "english": "",
+      "id": "dhp423:25",
+      "pali": "desitādiccabandhunā.",
+      "start": 511.237
+    },
+    {
+      "end": 514.408,
+      "english": "",
+      "id": "dhp423:26",
+      "pali": "Gāthānamuddānaṁ",
+      "start": 512.999
+    },
+    {
+      "end": 517.56,
+      "english": "",
+      "id": "dhp423:27",
+      "pali": "Yamake vīsati gāthā,",
+      "start": 514.865
+    },
+    {
+      "end": 519.245,
+      "english": "",
+      "id": "dhp423:28",
+      "pali": "appamādamhi dvādasa;",
+      "start": 517.838
+    },
+    {
+      "end": 520.948,
+      "english": "",
+      "id": "dhp423:29",
+      "pali": "Ekādasa cittavagge,",
+      "start": 519.612
+    },
+    {
+      "end": 522.636,
+      "english": "",
+      "id": "dhp423:30",
+      "pali": "pupphavaggamhi soḷasa.",
+      "start": 521.23
+    },
+    {
+      "end": 524.478,
+      "english": "",
+      "id": "dhp423:31",
+      "pali": "Bāle ca soḷasa gāthā,",
+      "start": 522.986
+    },
+    {
+      "end": 526.059,
+      "english": "",
+      "id": "dhp423:32",
+      "pali": "paṇḍitamhi catuddasa;",
+      "start": 524.741
+    },
+    {
+      "end": 527.73,
+      "english": "",
+      "id": "dhp423:33",
+      "pali": "Arahante dasa gāthā,",
+      "start": 526.416
+    },
+    {
+      "end": 529.527,
+      "english": "",
+      "id": "dhp423:34",
+      "pali": "sahasse honti soḷasa.",
+      "start": 527.96
+    },
+    {
+      "end": 531.281,
+      "english": "",
+      "id": "dhp423:35",
+      "pali": "Terasa pāpavaggamhi,",
+      "start": 529.937
+    },
+    {
+      "end": 533.011,
+      "english": "",
+      "id": "dhp423:36",
+      "pali": "daṇḍamhi dasa satta ca;",
+      "start": 531.509
+    },
+    {
+      "end": 534.715,
+      "english": "",
+      "id": "dhp423:37",
+      "pali": "Ekādasa jarā vagge,",
+      "start": 533.362
+    },
+    {
+      "end": 536.99,
+      "english": "",
+      "id": "dhp423:38",
+      "pali": "attavaggamhi tā dasa.",
+      "start": 535.011
+    },
+    {
+      "end": 539.185,
+      "english": "",
+      "id": "dhp423:39",
+      "pali": "Dvādasa lokavaggamhi,",
+      "start": 537.506
+    },
+    {
+      "end": 541.175,
+      "english": "",
+      "id": "dhp423:40",
+      "pali": "buddhavaggamhi ṭhārasa;",
+      "start": 539.514
+    },
+    {
+      "end": 543.247,
+      "english": "",
+      "id": "dhp423:41",
+      "pali": "Sukhe ca piyavagge ca,",
+      "start": 541.679
+    },
+    {
+      "end": 545.311,
+      "english": "",
+      "id": "dhp423:42",
+      "pali": "gāthāyo honti dvādasa.",
+      "start": 543.56
+    },
+    {
+      "end": 547.482,
+      "english": "",
+      "id": "dhp423:43",
+      "pali": "Cuddasa kodhavaggamhi,",
+      "start": 545.985
+    },
+    {
+      "end": 549.079,
+      "english": "",
+      "id": "dhp423:44",
+      "pali": "malavaggekavīsati;",
+      "start": 547.755
+    },
+    {
+      "end": 551.006,
+      "english": "",
+      "id": "dhp423:45",
+      "pali": "Sattarasa ca dhammaṭṭhe,",
+      "start": 549.544
+    },
+    {
+      "end": 552.74,
+      "english": "",
+      "id": "dhp423:46",
+      "pali": "maggavagge sattarasa.",
+      "start": 551.275
+    },
+    {
+      "end": 554.825,
+      "english": "",
+      "id": "dhp423:47",
+      "pali": "Pakiṇṇe soḷasa gāthā,",
+      "start": 553.34
+    },
+    {
+      "end": 556.749,
+      "english": "",
+      "id": "dhp423:48",
+      "pali": "niraye nāge ca cuddasa;",
+      "start": 555.103
+    },
+    {
+      "end": 558.893,
+      "english": "",
+      "id": "dhp423:49",
+      "pali": "Chabbīsa taṇhāvaggamhi,",
+      "start": 557.286
+    },
+    {
+      "end": 560.618,
+      "english": "",
+      "id": "dhp423:50",
+      "pali": "tevīsa bhikkhuvaggikā.",
+      "start": 559.252
+    },
+    {
+      "end": 562.497,
+      "english": "",
+      "id": "dhp423:51",
+      "pali": "Ekatālīsagāthāyo,",
+      "start": 561.228
+    },
+    {
+      "end": 564.177,
+      "english": "",
+      "id": "dhp423:52",
+      "pali": "brāhmaṇe vaggamuttame;",
+      "start": 562.761
+    },
+    {
+      "end": 566.22,
+      "english": "",
+      "id": "dhp423:53",
+      "pali": "Gāthāsatāni cattāri,",
+      "start": 564.678
+    },
+    {
+      "end": 567.754,
+      "english": "",
+      "id": "dhp423:54",
+      "pali": "tevīsa ca punāpare;",
+      "start": 566.559
+    },
+    {
+      "end": 569.713,
+      "english": "",
+      "id": "dhp423:55",
+      "pali": "Dhammapade nipātamhi,",
+      "start": 568.244
+    },
+    {
+      "end": 571.625,
+      "english": "",
+      "id": "dhp423:56",
+      "pali": "desitādiccabandhunāti.",
+      "start": 569.973
+    },
+    {
+      "end": 573.771,
+      "english": "Dhamma Verses is Finished",
+      "id": "dhp423:57",
+      "pali": "Dhammapadapāḷi samattā.",
+      "start": 572.196
+    }
+  ]
+}

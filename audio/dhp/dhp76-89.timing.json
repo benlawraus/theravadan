@@ -1,0 +1,703 @@
+{
+  "audio_duration": 159.964,
+  "screens": [
+    {
+      "end": 4.625,
+      "segments": [
+        "dhp76:0.1",
+        "dhp76:0.2",
+        "dhp76:0.3"
+      ],
+      "start": 0.0
+    },
+    {
+      "end": 18.946,
+      "segments": [
+        "dhp76:0.4",
+        "dhp76:1",
+        "dhp76:2",
+        "dhp76:3",
+        "dhp76:4",
+        "dhp76:5",
+        "dhp76:6"
+      ],
+      "start": 4.625
+    },
+    {
+      "end": 29.11,
+      "segments": [
+        "dhp77:0",
+        "dhp77:1",
+        "dhp77:2",
+        "dhp77:3",
+        "dhp77:4"
+      ],
+      "start": 18.946
+    },
+    {
+      "end": 38.628,
+      "segments": [
+        "dhp78:0",
+        "dhp78:1",
+        "dhp78:2",
+        "dhp78:3",
+        "dhp78:4"
+      ],
+      "start": 29.11
+    },
+    {
+      "end": 48.561,
+      "segments": [
+        "dhp79:0",
+        "dhp79:1",
+        "dhp79:2",
+        "dhp79:3",
+        "dhp79:4"
+      ],
+      "start": 38.628
+    },
+    {
+      "end": 59.436,
+      "segments": [
+        "dhp80:0",
+        "dhp80:1",
+        "dhp80:2",
+        "dhp80:3",
+        "dhp80:4"
+      ],
+      "start": 48.561
+    },
+    {
+      "end": 69.802,
+      "segments": [
+        "dhp81:0",
+        "dhp81:1",
+        "dhp81:2",
+        "dhp81:3",
+        "dhp81:4"
+      ],
+      "start": 59.436
+    },
+    {
+      "end": 79.325,
+      "segments": [
+        "dhp82:0",
+        "dhp82:1",
+        "dhp82:2",
+        "dhp82:3",
+        "dhp82:4"
+      ],
+      "start": 69.802
+    },
+    {
+      "end": 91.74,
+      "segments": [
+        "dhp83:0",
+        "dhp83:1",
+        "dhp83:2",
+        "dhp83:3",
+        "dhp83:4"
+      ],
+      "start": 79.325
+    },
+    {
+      "end": 104.846,
+      "segments": [
+        "dhp84:0",
+        "dhp84:1",
+        "dhp84:2",
+        "dhp84:3",
+        "dhp84:4"
+      ],
+      "start": 91.74
+    },
+    {
+      "end": 114.165,
+      "segments": [
+        "dhp85:0",
+        "dhp85:1",
+        "dhp85:2",
+        "dhp85:3",
+        "dhp85:4"
+      ],
+      "start": 104.846
+    },
+    {
+      "end": 124.006,
+      "segments": [
+        "dhp86:1",
+        "dhp86:2",
+        "dhp86:3",
+        "dhp86:4"
+      ],
+      "start": 114.165
+    },
+    {
+      "end": 136.238,
+      "segments": [
+        "dhp87:0",
+        "dhp87:1",
+        "dhp87:2",
+        "dhp87:3",
+        "dhp87:4"
+      ],
+      "start": 124.006
+    },
+    {
+      "end": 144.925,
+      "segments": [
+        "dhp88:1",
+        "dhp88:2",
+        "dhp88:3",
+        "dhp88:4"
+      ],
+      "start": 136.238
+    },
+    {
+      "end": 157.282,
+      "segments": [
+        "dhp89:1",
+        "dhp89:2",
+        "dhp89:3",
+        "dhp89:4",
+        "dhp89:5",
+        "dhp89:6"
+      ],
+      "start": 144.925
+    },
+    {
+      "end": 159.964,
+      "segments": [
+        "dhp89:7"
+      ],
+      "start": 157.282
+    }
+  ],
+  "segments": [
+    {
+      "end": 1.321,
+      "english": "",
+      "id": "dhp76:0.1",
+      "pali": "Khuddakanikāya",
+      "start": 0.0
+    },
+    {
+      "end": 2.726,
+      "english": "",
+      "id": "dhp76:0.2",
+      "pali": "Dhammapada",
+      "start": 1.911
+    },
+    {
+      "end": 4.316,
+      "english": "The Chapter about the Wise",
+      "id": "dhp76:0.3",
+      "pali": "Paṇḍitavagga",
+      "start": 3.38
+    },
+    {
+      "end": 6.296,
+      "english": "",
+      "id": "dhp76:0.4",
+      "pali": "Rādhattheravatthu",
+      "start": 4.934
+    },
+    {
+      "end": 8.623,
+      "english": "One should regard someone who shows your faults just like one who points out hidden treasure,",
+      "id": "dhp76:1",
+      "pali": "Nidhīnaṁva pavattāraṁ,",
+      "start": 6.951
+    },
+    {
+      "end": 10.619,
+      "english": "",
+      "id": "dhp76:2",
+      "pali": "yaṁ passe vajjadassinaṁ;",
+      "start": 8.943
+    },
+    {
+      "end": 12.914,
+      "english": "one should keep company with such a sagacious, learned person who reproves you;",
+      "id": "dhp76:3",
+      "pali": "Niggayhavādiṁ medhāviṁ,",
+      "start": 11.126
+    },
+    {
+      "end": 14.753,
+      "english": "",
+      "id": "dhp76:4",
+      "pali": "tādisaṁ paṇḍitaṁ bhaje;",
+      "start": 13.243
+    },
+    {
+      "end": 16.57,
+      "english": "keeping company with such is (surely) better for you, not worse.",
+      "id": "dhp76:5",
+      "pali": "Tādisaṁ bhajamānassa,",
+      "start": 15.178
+    },
+    {
+      "end": 18.463,
+      "english": "",
+      "id": "dhp76:6",
+      "pali": "seyyo hoti na pāpiyo.",
+      "start": 16.837
+    },
+    {
+      "end": 21.174,
+      "english": "",
+      "id": "dhp77:0",
+      "pali": "Assajipunabbasukavatthu",
+      "start": 19.429
+    },
+    {
+      "end": 23.36,
+      "english": "One should advise and instruct, and forbid whatever is vile,",
+      "id": "dhp77:1",
+      "pali": "Ovadeyyānusāseyya,",
+      "start": 21.769
+    },
+    {
+      "end": 24.984,
+      "english": "",
+      "id": "dhp77:2",
+      "pali": "asabbhā ca nivāraye;",
+      "start": 23.68
+    },
+    {
+      "end": 26.997,
+      "english": "for he is dear to the good, (but) he is not dear to the bad.",
+      "id": "dhp77:3",
+      "pali": "Satañhi so piyo hoti,",
+      "start": 25.417
+    },
+    {
+      "end": 28.683,
+      "english": "",
+      "id": "dhp77:4",
+      "pali": "asataṁ hoti appiyo.",
+      "start": 27.306
+    },
+    {
+      "end": 30.787,
+      "english": "",
+      "id": "dhp78:0",
+      "pali": "Channattheravatthu",
+      "start": 29.537
+    },
+    {
+      "end": 32.961,
+      "english": "One should not keep company with wicked friends, one should not keep company with the ignoble,",
+      "id": "dhp78:1",
+      "pali": "Na bhaje pāpake mitte,",
+      "start": 31.346
+    },
+    {
+      "end": 34.597,
+      "english": "",
+      "id": "dhp78:2",
+      "pali": "na bhaje purisādhame;",
+      "start": 33.246
+    },
+    {
+      "end": 36.579,
+      "english": "you should keep company with spiritual friends, you should keep company with superior people.",
+      "id": "dhp78:3",
+      "pali": "Bhajetha mitte kalyāṇe,",
+      "start": 35.025
+    },
+    {
+      "end": 38.179,
+      "english": "",
+      "id": "dhp78:4",
+      "pali": "bhajetha purisuttame.",
+      "start": 36.828
+    },
+    {
+      "end": 40.761,
+      "english": "",
+      "id": "dhp79:0",
+      "pali": "Mahākappinattheravatthu",
+      "start": 39.077
+    },
+    {
+      "end": 42.955,
+      "english": "The one who drinks Dhamma lives well, with a clear mind,",
+      "id": "dhp79:1",
+      "pali": "Dhammapīti sukhaṁ seti,",
+      "start": 41.296
+    },
+    {
+      "end": 44.621,
+      "english": "",
+      "id": "dhp79:2",
+      "pali": "vippasannena cetasā;",
+      "start": 43.198
+    },
+    {
+      "end": 46.625,
+      "english": "the wise one will always delight in the Dhamma that is made known by the Noble.",
+      "id": "dhp79:3",
+      "pali": "Ariyappavedite dhamme,",
+      "start": 45.087
+    },
+    {
+      "end": 48.099,
+      "english": "",
+      "id": "dhp79:4",
+      "pali": "sadā ramati paṇḍito.",
+      "start": 46.841
+    },
+    {
+      "end": 50.462,
+      "english": "",
+      "id": "dhp80:0",
+      "pali": "Paṇḍitasāmaṇeravatthu",
+      "start": 49.023
+    },
+    {
+      "end": 52.711,
+      "english": "Course-makers lead water,",
+      "id": "dhp80:1",
+      "pali": "Udakañhi nayanti nettikā,",
+      "start": 50.976
+    },
+    {
+      "end": 54.866,
+      "english": "fletchers straighten arrows,",
+      "id": "dhp80:2",
+      "pali": "Usukārā namayanti tejanaṁ;",
+      "start": 53.03
+    },
+    {
+      "end": 56.95,
+      "english": "carpenters straighten wood,",
+      "id": "dhp80:3",
+      "pali": "Dāruṁ namayanti tacchakā,",
+      "start": 55.237
+    },
+    {
+      "end": 59.009,
+      "english": "the wise master themselves.",
+      "id": "dhp80:4",
+      "pali": "Attānaṁ damayanti paṇḍitā.",
+      "start": 57.239
+    },
+    {
+      "end": 61.882,
+      "english": "",
+      "id": "dhp81:0",
+      "pali": "Lakuṇḍakabhaddiyattheravatthu",
+      "start": 59.864
+    },
+    {
+      "end": 63.964,
+      "english": "Just as solid rock is not shaken by the wind,",
+      "id": "dhp81:1",
+      "pali": "Selo yathā ekaghano,",
+      "start": 62.353
+    },
+    {
+      "end": 65.628,
+      "english": "",
+      "id": "dhp81:2",
+      "pali": "vātena na samīrati;",
+      "start": 64.197
+    },
+    {
+      "end": 67.662,
+      "english": "so the wise are not moved by blame or praise.",
+      "id": "dhp81:3",
+      "pali": "Evaṁ nindāpasaṁsāsu,",
+      "start": 66.048
+    },
+    {
+      "end": 69.369,
+      "english": "",
+      "id": "dhp81:4",
+      "pali": "na samiñjanti paṇḍitā.",
+      "start": 67.912
+    },
+    {
+      "end": 71.371,
+      "english": "",
+      "id": "dhp82:0",
+      "pali": "Kāṇamātāvatthu",
+      "start": 70.235
+    },
+    {
+      "end": 73.527,
+      "english": "Like a lake that is deep, clear and unruffled,",
+      "id": "dhp82:1",
+      "pali": "Yathāpi rahado gambhīro,",
+      "start": 71.842
+    },
+    {
+      "end": 75.24,
+      "english": "",
+      "id": "dhp82:2",
+      "pali": "vippasanno anāvilo;",
+      "start": 73.79
+    },
+    {
+      "end": 77.217,
+      "english": "just so the wise are confident after listening to Dhamma.",
+      "id": "dhp82:3",
+      "pali": "Evaṁ dhammāni sutvāna,",
+      "start": 75.644
+    },
+    {
+      "end": 78.919,
+      "english": "",
+      "id": "dhp82:4",
+      "pali": "vippasīdanti paṇḍitā.",
+      "start": 77.444
+    },
+    {
+      "end": 81.161,
+      "english": "",
+      "id": "dhp83:0",
+      "pali": "Pañcasatabhikkhuvatthu",
+      "start": 79.731
+    },
+    {
+      "end": 83.848,
+      "english": "True people surely everywhere renounce,",
+      "id": "dhp83:1",
+      "pali": "Sabbattha ve sappurisā cajanti,",
+      "start": 81.618
+    },
+    {
+      "end": 86.18,
+      "english": "the good do not talk of desiring sense-pleasures;",
+      "id": "dhp83:2",
+      "pali": "Na kāmakāmā lapayanti santo;",
+      "start": 84.13
+    },
+    {
+      "end": 88.679,
+      "english": "when touched by pleasure or by suffering,",
+      "id": "dhp83:3",
+      "pali": "Sukhena phuṭṭhā atha vā dukhena,",
+      "start": 86.561
+    },
+    {
+      "end": 91.309,
+      "english": "the wise show neither elation or depression.",
+      "id": "dhp83:4",
+      "pali": "Na uccāvacaṁ paṇḍitā dassayanti.",
+      "start": 88.965
+    },
+    {
+      "end": 93.568,
+      "english": "",
+      "id": "dhp84:0",
+      "pali": "Dhammikattheravatthu",
+      "start": 92.171
+    },
+    {
+      "end": 96.219,
+      "english": "Not for one’s own sake and not for another’s sake,",
+      "id": "dhp84:1",
+      "pali": "Na attahetu na parassa hetu,",
+      "start": 94.047
+    },
+    {
+      "end": 98.856,
+      "english": "not desiring a child, riches, or a kingdom –",
+      "id": "dhp84:2",
+      "pali": "Na puttamicche na dhanaṁ na raṭṭhaṁ;",
+      "start": 96.508
+    },
+    {
+      "end": 101.838,
+      "english": "he should not desire his success through corruption;",
+      "id": "dhp84:3",
+      "pali": "Na iccheyya adhammena samiddhimattano,",
+      "start": 99.243
+    },
+    {
+      "end": 104.408,
+      "english": "he should be both virtuous and wise and righteous.",
+      "id": "dhp84:4",
+      "pali": "Sa sīlavā paññavā dhammiko siyā.",
+      "start": 102.117
+    },
+    {
+      "end": 106.977,
+      "english": "",
+      "id": "dhp85:0",
+      "pali": "Dhammassavanattheravatthu",
+      "start": 105.285
+    },
+    {
+      "end": 109.055,
+      "english": "Amongst humans few people go beyond,",
+      "id": "dhp85:1",
+      "pali": "Appakā te manussesu,",
+      "start": 107.519
+    },
+    {
+      "end": 110.695,
+      "english": "",
+      "id": "dhp85:2",
+      "pali": "ye janā pāragāmino;",
+      "start": 109.282
+    },
+    {
+      "end": 112.462,
+      "english": "the rest of the people run down the bank,",
+      "id": "dhp85:3",
+      "pali": "Athāyaṁ itarā pajā,",
+      "start": 111.1
+    },
+    {
+      "end": 114.01,
+      "english": "",
+      "id": "dhp85:4",
+      "pali": "tīramevānudhāvati.",
+      "start": 112.741
+    },
+    {
+      "end": 116.676,
+      "english": "but those who live righteously, conforming with this well-taught Dhamma,",
+      "id": "dhp86:1",
+      "pali": "Ye ca kho sammadakkhāte,",
+      "start": 114.319
+    },
+    {
+      "end": 119.049,
+      "english": "",
+      "id": "dhp86:2",
+      "pali": "dhamme dhammānuvattino;",
+      "start": 117.18
+    },
+    {
+      "end": 121.506,
+      "english": "those folk will go beyond the realm of death, which is very hard to cross.",
+      "id": "dhp86:3",
+      "pali": "Te janā pāramessanti,",
+      "start": 119.802
+    },
+    {
+      "end": 123.623,
+      "english": "",
+      "id": "dhp86:4",
+      "pali": "maccudheyyaṁ suduttaraṁ.",
+      "start": 121.956
+    },
+    {
+      "end": 126.573,
+      "english": "",
+      "id": "dhp87:0",
+      "pali": "Pañcasataāgantukabhikkhuvatthu",
+      "start": 124.389
+    },
+    {
+      "end": 129.394,
+      "english": "Having abandoned the dark state, the wise one should develop the bright,",
+      "id": "dhp87:1",
+      "pali": "Kaṇhaṁ dhammaṁ vippahāya,",
+      "start": 127.593
+    },
+    {
+      "end": 131.517,
+      "english": "",
+      "id": "dhp87:2",
+      "pali": "Sukkaṁ bhāvetha paṇḍito;",
+      "start": 129.805
+    },
+    {
+      "end": 133.921,
+      "english": "having gone forth to homelessness from home; in solitude, where it is hard to delight.",
+      "id": "dhp87:3",
+      "pali": "Okā anokamāgamma,",
+      "start": 132.299
+    },
+    {
+      "end": 135.768,
+      "english": "",
+      "id": "dhp87:4",
+      "pali": "Viveke yattha dūramaṁ.",
+      "start": 134.237
+    },
+    {
+      "end": 138.355,
+      "english": "One should desire to delight in that place, having given up sense pleasures, and having no possessions,",
+      "id": "dhp88:1",
+      "pali": "Tatrābhiratimiccheyya,",
+      "start": 136.707
+    },
+    {
+      "end": 140.375,
+      "english": "",
+      "id": "dhp88:2",
+      "pali": "hitvā kāme akiñcano;",
+      "start": 138.697
+    },
+    {
+      "end": 142.629,
+      "english": "the wise one should purify the self of defilements of mind.",
+      "id": "dhp88:3",
+      "pali": "Pariyodapeyya attānaṁ,",
+      "start": 141.057
+    },
+    {
+      "end": 144.483,
+      "english": "",
+      "id": "dhp88:4",
+      "pali": "cittaklesehi paṇḍito.",
+      "start": 142.978
+    },
+    {
+      "end": 147.256,
+      "english": "For those who have well developed with right mind the factors of complete awakening,",
+      "id": "dhp89:1",
+      "pali": "Yesaṁ sambodhiyaṅgesu,",
+      "start": 145.367
+    },
+    {
+      "end": 149.267,
+      "english": "",
+      "id": "dhp89:2",
+      "pali": "sammā cittaṁ subhāvitaṁ;",
+      "start": 147.511
+    },
+    {
+      "end": 151.373,
+      "english": "having given up grasping, those who delight in being unattached,",
+      "id": "dhp89:3",
+      "pali": "Ādānapaṭinissagge,",
+      "start": 149.904
+    },
+    {
+      "end": 153.079,
+      "english": "",
+      "id": "dhp89:4",
+      "pali": "anupādāya ye ratā;",
+      "start": 151.702
+    },
+    {
+      "end": 155.174,
+      "english": "pollutant-free, shining forth, are emancipated in the world.",
+      "id": "dhp89:5",
+      "pali": "Khīṇāsavā jutimanto,",
+      "start": 153.676
+    },
+    {
+      "end": 156.941,
+      "english": "",
+      "id": "dhp89:6",
+      "pali": "te loke parinibbutā.",
+      "start": 155.537
+    },
+    {
+      "end": 158.971,
+      "english": "The Chapter about the Wise, the Sixth",
+      "id": "dhp89:7",
+      "pali": "Paṇḍitavaggo chaṭṭho.",
+      "start": 157.623
+    }
+  ]
+}

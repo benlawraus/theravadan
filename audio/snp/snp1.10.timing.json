@@ -1,0 +1,450 @@
+{
+  "audio": "snp1.10_root-pli-ms.mp3",
+  "audio_duration": 195.897,
+  "segments": [
+    {
+      "id": "snp1.10:0.2",
+      "start": 0.0,
+      "end": 1.239,
+      "text": "Āḷavakasutta"
+    },
+    {
+      "id": "snp1.10:1.1",
+      "start": 2.265,
+      "end": 3.382,
+      "text": "Evaṁ me sutaṁ—"
+    },
+    {
+      "id": "snp1.10:1.2",
+      "start": 3.79,
+      "end": 8.708,
+      "text": "ekaṁ samayaṁ bhagavā āḷaviyaṁ viharati āḷavakassa yakkhassa bhavane."
+    },
+    {
+      "id": "snp1.10:1.3",
+      "start": 9.164,
+      "end": 16.35,
+      "text": "Atha kho āḷavako yakkho yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ etadavoca:"
+    },
+    {
+      "id": "snp1.10:1.4",
+      "start": 16.797,
+      "end": 18.26,
+      "text": "“nikkhama, samaṇā”ti."
+    },
+    {
+      "id": "snp1.10:1.5",
+      "start": 18.617,
+      "end": 20.768,
+      "text": "“Sādhāvuso”ti bhagavā nikkhami."
+    },
+    {
+      "id": "snp1.10:1.6",
+      "start": 21.309,
+      "end": 22.608,
+      "text": "“Pavisa, samaṇā”ti."
+    },
+    {
+      "id": "snp1.10:1.7",
+      "start": 22.913,
+      "end": 25.089,
+      "text": "“Sādhāvuso”ti bhagavā pāvisi."
+    },
+    {
+      "id": "snp1.10:2.1",
+      "start": 25.663,
+      "end": 27.14,
+      "text": "Dutiyampi kho …pe…"
+    },
+    {
+      "id": "snp1.10:2.2",
+      "start": 27.337,
+      "end": 31.363,
+      "text": "tatiyampi kho āḷavako yakkho bhagavantaṁ etadavoca:"
+    },
+    {
+      "id": "snp1.10:2.3",
+      "start": 31.79,
+      "end": 33.168,
+      "text": "“nikkhama, samaṇā”ti."
+    },
+    {
+      "id": "snp1.10:2.4",
+      "start": 33.436,
+      "end": 35.478,
+      "text": "“Sādhāvuso”ti bhagavā nikkhami."
+    },
+    {
+      "id": "snp1.10:2.5",
+      "start": 35.942,
+      "end": 37.168,
+      "text": "“Pavisa, samaṇā”ti."
+    },
+    {
+      "id": "snp1.10:2.6",
+      "start": 37.378,
+      "end": 39.486,
+      "text": "“Sādhāvuso”ti bhagavā pāvisi."
+    },
+    {
+      "id": "snp1.10:3.1",
+      "start": 39.889,
+      "end": 44.035,
+      "text": "Catutthampi kho āḷavako yakkho bhagavantaṁ etadavoca:"
+    },
+    {
+      "id": "snp1.10:3.2",
+      "start": 44.429,
+      "end": 45.785,
+      "text": "“nikkhama, samaṇā”ti."
+    },
+    {
+      "id": "snp1.10:3.3",
+      "start": 46.115,
+      "end": 48.963,
+      "text": "“Na khvāhaṁ taṁ, āvuso, nikkhamissāmi."
+    },
+    {
+      "id": "snp1.10:3.4",
+      "start": 49.289,
+      "end": 51.436,
+      "text": "Yaṁ te karaṇīyaṁ, taṁ karohī”ti."
+    },
+    {
+      "id": "snp1.10:4.1",
+      "start": 51.915,
+      "end": 53.978,
+      "text": "“Pañhaṁ taṁ, samaṇa, pucchissāmi."
+    },
+    {
+      "id": "snp1.10:4.2",
+      "start": 54.299,
+      "end": 63.662,
+      "text": "Sace me na byākarissasi, cittaṁ vā te khipissāmi, hadayaṁ vā te phālessāmi, pādesu vā gahetvā pāragaṅgāya khipissāmī”ti."
+    },
+    {
+      "id": "snp1.10:5.1",
+      "start": 64.061,
+      "end": 80.601,
+      "text": "“Na khvāhaṁ taṁ, āvuso, passāmi sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya yo me cittaṁ vā khipeyya hadayaṁ vā phāleyya pādesu vā gahetvā pāragaṅgāya khipeyya."
+    },
+    {
+      "id": "snp1.10:5.2",
+      "start": 81.077,
+      "end": 84.529,
+      "text": "Api ca tvaṁ, āvuso, puccha yadākaṅkhasī”ti."
+    },
+    {
+      "id": "snp1.10:5.3",
+      "start": 85.008,
+      "end": 88.89,
+      "text": "Atha kho āḷavako yakkho bhagavantaṁ gāthāya ajjhabhāsi:"
+    },
+    {
+      "id": "snp1.10:6.1",
+      "start": 89.504,
+      "end": 91.714,
+      "text": "“Kiṁ sūdha vittaṁ purisassa seṭṭhaṁ,"
+    },
+    {
+      "id": "snp1.10:6.2",
+      "start": 92.091,
+      "end": 94.097,
+      "text": "Kiṁ su suciṇṇaṁ sukhamāvahāti;"
+    },
+    {
+      "id": "snp1.10:6.3",
+      "start": 94.565,
+      "end": 96.513,
+      "text": "Kiṁ su have sādutaraṁ rasānaṁ,"
+    },
+    {
+      "id": "snp1.10:6.4",
+      "start": 96.805,
+      "end": 98.723,
+      "text": "Kathaṁjīviṁ jīvitamāhu seṭṭhaṁ”."
+    },
+    {
+      "id": "snp1.10:7.1",
+      "start": 99.489,
+      "end": 101.768,
+      "text": "“Saddhīdha vittaṁ purisassa seṭṭhaṁ,"
+    },
+    {
+      "id": "snp1.10:7.2",
+      "start": 102.126,
+      "end": 104.153,
+      "text": "Dhammo suciṇṇo sukhamāvahāti;"
+    },
+    {
+      "id": "snp1.10:7.3",
+      "start": 104.602,
+      "end": 106.646,
+      "text": "Saccaṁ have sādutaraṁ rasānaṁ,"
+    },
+    {
+      "id": "snp1.10:7.4",
+      "start": 106.988,
+      "end": 108.98,
+      "text": "Paññājīviṁ jīvitamāhu seṭṭhaṁ”."
+    },
+    {
+      "id": "snp1.10:8.1",
+      "start": 109.641,
+      "end": 111.115,
+      "text": "“Kathaṁ su tarati oghaṁ,"
+    },
+    {
+      "id": "snp1.10:8.2",
+      "start": 111.402,
+      "end": 112.973,
+      "text": "kathaṁ su tarati aṇṇavaṁ;"
+    },
+    {
+      "id": "snp1.10:8.3",
+      "start": 113.362,
+      "end": 114.893,
+      "text": "Kathaṁ su dukkhamacceti,"
+    },
+    {
+      "id": "snp1.10:8.4",
+      "start": 115.135,
+      "end": 116.478,
+      "text": "kathaṁ su parisujjhati”."
+    },
+    {
+      "id": "snp1.10:9.1",
+      "start": 117.149,
+      "end": 118.707,
+      "text": "“Saddhāya tarati oghaṁ,"
+    },
+    {
+      "id": "snp1.10:9.2",
+      "start": 119.033,
+      "end": 120.457,
+      "text": "appamādena aṇṇavaṁ;"
+    },
+    {
+      "id": "snp1.10:9.3",
+      "start": 120.797,
+      "end": 122.437,
+      "text": "Vīriyena dukkhamacceti,"
+    },
+    {
+      "id": "snp1.10:9.4",
+      "start": 122.647,
+      "end": 123.934,
+      "text": "paññāya parisujjhati”."
+    },
+    {
+      "id": "snp1.10:10.1",
+      "start": 124.607,
+      "end": 126.1,
+      "text": "“Kathaṁ su labhate paññaṁ,"
+    },
+    {
+      "id": "snp1.10:10.2",
+      "start": 126.4,
+      "end": 127.895,
+      "text": "kathaṁ su vindate dhanaṁ;"
+    },
+    {
+      "id": "snp1.10:10.3",
+      "start": 128.263,
+      "end": 129.914,
+      "text": "Kathaṁ su kittiṁ pappoti,"
+    },
+    {
+      "id": "snp1.10:10.4",
+      "start": 130.163,
+      "end": 131.572,
+      "text": "kathaṁ mittāni ganthati;"
+    },
+    {
+      "id": "snp1.10:10.5",
+      "start": 131.939,
+      "end": 133.662,
+      "text": "Asmā lokā paraṁ lokaṁ,"
+    },
+    {
+      "id": "snp1.10:10.6",
+      "start": 133.919,
+      "end": 135.271,
+      "text": "kathaṁ pecca na socati”."
+    },
+    {
+      "id": "snp1.10:11.1",
+      "start": 135.553,
+      "end": 137.247,
+      "text": "“Saddahāno arahataṁ,"
+    },
+    {
+      "id": "snp1.10:11.2",
+      "start": 137.646,
+      "end": 139.398,
+      "text": "dhammaṁ nibbānapattiyā;"
+    },
+    {
+      "id": "snp1.10:11.3",
+      "start": 140.007,
+      "end": 141.864,
+      "text": "Sussūsaṁ labhate paññaṁ,"
+    },
+    {
+      "id": "snp1.10:11.4",
+      "start": 142.27,
+      "end": 143.777,
+      "text": "appamatto vicakkhaṇo."
+    },
+    {
+      "id": "snp1.10:12.1",
+      "start": 144.427,
+      "end": 145.843,
+      "text": "Patirūpakārī dhuravā,"
+    },
+    {
+      "id": "snp1.10:12.2",
+      "start": 146.259,
+      "end": 147.89,
+      "text": "uṭṭhātā vindate dhanaṁ;"
+    },
+    {
+      "id": "snp1.10:12.3",
+      "start": 148.344,
+      "end": 150.166,
+      "text": "Saccena kittiṁ pappoti,"
+    },
+    {
+      "id": "snp1.10:12.4",
+      "start": 150.527,
+      "end": 152.1,
+      "text": "dadaṁ mittāni ganthati."
+    },
+    {
+      "id": "snp1.10:13.1",
+      "start": 152.706,
+      "end": 154.339,
+      "text": "Yassete caturo dhammā,"
+    },
+    {
+      "id": "snp1.10:13.2",
+      "start": 154.689,
+      "end": 156.168,
+      "text": "saddhassa gharamesino;"
+    },
+    {
+      "id": "snp1.10:13.3",
+      "start": 156.712,
+      "end": 158.459,
+      "text": "Saccaṁ dhammo dhiti cāgo,"
+    },
+    {
+      "id": "snp1.10:13.4",
+      "start": 158.768,
+      "end": 160.37,
+      "text": "sa ve pecca na socati."
+    },
+    {
+      "id": "snp1.10:14.1",
+      "start": 160.944,
+      "end": 162.609,
+      "text": "Iṅgha aññepi pucchassu,"
+    },
+    {
+      "id": "snp1.10:14.2",
+      "start": 162.965,
+      "end": 164.262,
+      "text": "puthū samaṇabrāhmaṇe;"
+    },
+    {
+      "id": "snp1.10:14.3",
+      "start": 164.705,
+      "end": 166.298,
+      "text": "Yadi saccā damā cāgā,"
+    },
+    {
+      "id": "snp1.10:14.4",
+      "start": 166.625,
+      "end": 168.274,
+      "text": "khantyā bhiyyodha vijjati”."
+    },
+    {
+      "id": "snp1.10:15.1",
+      "start": 169.185,
+      "end": 170.783,
+      "text": "“Kathaṁ nu dāni puccheyyaṁ,"
+    },
+    {
+      "id": "snp1.10:15.2",
+      "start": 171.083,
+      "end": 172.339,
+      "text": "Puthū samaṇabrāhmaṇe;"
+    },
+    {
+      "id": "snp1.10:15.3",
+      "start": 172.858,
+      "end": 174.472,
+      "text": "Yohaṁ ajja pajānāmi,"
+    },
+    {
+      "id": "snp1.10:15.4",
+      "start": 174.753,
+      "end": 176.372,
+      "text": "Yo attho samparāyiko."
+    },
+    {
+      "id": "snp1.10:16.1",
+      "start": 176.956,
+      "end": 178.459,
+      "text": "Atthāya vata me buddho,"
+    },
+    {
+      "id": "snp1.10:16.2",
+      "start": 178.728,
+      "end": 180.126,
+      "text": "Vāsāyāḷavimāgamā;"
+    },
+    {
+      "id": "snp1.10:16.3",
+      "start": 180.619,
+      "end": 182.225,
+      "text": "Yohaṁ ajja pajānāmi,"
+    },
+    {
+      "id": "snp1.10:16.4",
+      "start": 182.515,
+      "end": 184.075,
+      "text": "Yattha dinnaṁ mahapphalaṁ."
+    },
+    {
+      "id": "snp1.10:17.1",
+      "start": 184.564,
+      "end": 186.114,
+      "text": "So ahaṁ vicarissāmi,"
+    },
+    {
+      "id": "snp1.10:17.2",
+      "start": 186.369,
+      "end": 188.021,
+      "text": "Gāmā gāmaṁ purā puraṁ;"
+    },
+    {
+      "id": "snp1.10:17.3",
+      "start": 188.499,
+      "end": 190.103,
+      "text": "Namassamāno sambuddhaṁ,"
+    },
+    {
+      "id": "snp1.10:17.4",
+      "start": 190.376,
+      "end": 192.197,
+      "text": "Dhammassa ca sudhammatan”ti."
+    },
+    {
+      "id": "snp1.10:17.5",
+      "start": 192.8,
+      "end": 194.403,
+      "text": "Āḷavakasuttaṁ dasamaṁ."
+    }
+  ]
+}
