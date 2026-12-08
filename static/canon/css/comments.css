@@ -19,6 +19,15 @@ button[type=button].comment-ref {
   border: 0;
   background: none;
   box-shadow: none;
+  position: relative;
+}
+
+/* An invisible margin around the number that still counts as the button, so a
+   near miss opens the comment rather than playing the verse's audio. */
+button[type=button].comment-ref::before {
+  content: '';
+  position: absolute;
+  inset: -0.6em -0.5em;
 }
 
 button[type=button].comment-ref:hover,

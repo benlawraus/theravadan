@@ -7,15 +7,22 @@
   display: flex;
   align-items: center;
   gap: 0.5rem;
+  padding: 0.5rem 0;
+  background: var(--pico-background-color);
 }
 
-.page-audio {
-  flex: 1;
-}
-
+/* The toggle and the speed select share one size. */
+.page-audio-bar .audio-toggle,
 .page-audio-bar select.audio-speed {
   width: auto;
   margin: 0;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.page-audio-bar select.audio-speed {
+  padding-right: 2rem;
 }
 
 /* A bar in the margin to the left of the verse; the text itself is untouched. */

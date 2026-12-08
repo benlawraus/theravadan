@@ -52,10 +52,30 @@
     }
   }
 
+  // The one control: pauses while playing, otherwise resumes where it stopped.
+  const toggle = document.querySelector('button.audio-toggle');
+  if (toggle) {
+    toggle.addEventListener('click', () => (audio.paused ? audio.play() : audio.pause()));
+    const label = () => {
+      toggle.textContent = audio.paused ? 'Click verse to play' : 'Pause';
+    };
+    audio.addEventListener('play', label);
+    audio.addEventListener('pause', label);
+    audio.addEventListener('ended', label);
+  }
+
   audio.addEventListener('timeupdate', () => highlight(segmentAt(audio.currentTime)));
   audio.addEventListener('ended', () => highlight(null));
 
+  // A click while a comment is open only closes the comment. The popover is
+  // already closed by the time the click arrives, so note it on pointerdown.
+  let closingComment = false;
+  document.addEventListener('pointerdown', () => {
+    closingComment = !!document.querySelector('.comment-popover:popover-open');
+  }, true);
+
   document.addEventListener('click', event => {
+    if (closingComment) return;
     // Leave links, comment buttons, toggles and text selection alone.
     if (event.target.closest('a, button, input, label, [popover]')) return;
     if (!window.getSelection().isCollapsed) return;
